@@ -1,0 +1,5 @@
+# Set which add-ons to use
+
+use_consumer_fairness: false
+use_producer_fairness: false
+use_item_score: false

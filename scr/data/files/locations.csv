@@ -1,0 +1,501 @@
+locationID,location,genre,sustainableScore
+1,Krakow Center,Nature,3
+2,Bordeaux New District,Shopping|Romantic|Nature,4
+3,Geneva Old Town,Relaxation|Winter Sports|Eco-Tourism,8
+4,Dresden Center,Winter Sports|Beach|Relaxation,6
+5,Brno Downtown,Luxury,8
+6,Munich Valley,Eco-Tourism|Party,1
+7,Granada,Great Food,8
+8,Bordeaux Center,Relaxation|Hiking,4
+9,Ghent Old Town,Luxury|Nightlife|Winter Sports,1
+10,Naples Valley,Relaxation|Luxury|Adventure,8
+11,Bordeaux Downtown,History,4
+12,Brussels Downtown,Shopping,6
+13,Seville Old Town,Family Friendly|Nature,8
+14,Toledo Valley,History|Hiking,4
+15,Vienna,Luxury,3
+16,Zagreb Suburb,Luxury|Beach,9
+17,Debrecen Hills,History,3
+18,Birmingham New District,Winter Sports|Beach,9
+19,Hanover Old Town,Culture,2
+20,Zagreb Bay,Shopping,2
+21,Cologne Center,Luxury,2
+22,Cambridge Center,Nature|Hiking,6
+23,Liverpool Bay,Nature|Adventure,3
+24,Reykjavik New District,Winter Sports|Romantic,9
+25,Athens,Family Friendly,4
+26,Sofia Riverside,Culture|Luxury,1
+27,Verona Center,Relaxation|Culture,4
+28,Copenhagen New District,Hiking,1
+29,Luxembourg Valley,Romantic|Great Food|Luxury,5
+30,Vaduz Bay,Budget,4
+31,Oslo Old Town,Nightlife|Party,8
+32,Szeged Center,Adventure,8
+33,Toulouse Old Town,Romantic|Hiking|Winter Sports,7
+34,Sarajevo New District,Party,3
+35,Berlin Old Town,Winter Sports|Shopping,1
+36,Vaduz Center,Luxury|Budget|Family Friendly,1
+37,Cambridge New District,Relaxation|Great Food,3
+38,Zaragoza Bay,Romantic|Nature|History,6
+39,Amsterdam Bay,Eco-Tourism|Hiking|Great Food,7
+40,Liverpool Old Town,History,6
+41,Prague New District,Beach,6
+42,Debrecen Center,Winter Sports|Family Friendly,6
+43,Reykjavik Suburb,Relaxation,3
+44,Verona Old Town,Hiking,6
+45,Amsterdam Riverside,Winter Sports|History|Hiking,8
+46,Krakow Downtown,Family Friendly,2
+47,Bruges Bay,Nature|Shopping|Beach,5
+48,Monaco,Eco-Tourism|Budget|Nature,1
+49,Liege,Great Food|Relaxation|Luxury,1
+50,Athens Bay,Nightlife|Family Friendly,5
+51,Barcelona New District,Romantic|Culture,3
+52,Strasbourg Old Town,Culture|Luxury,4
+53,Gothenburg Bay,Shopping|Family Friendly|Wellness,3
+54,Ghent Riverside,Nature|Romantic,1
+55,Madrid Riverside,History|Relaxation,1
+56,Leipzig New District,Hiking,5
+57,Dresden Old Town,Eco-Tourism|Nightlife,6
+58,Plovdiv Downtown,Romantic|Nightlife,3
+59,Verona New District,Family Friendly|Shopping|Nightlife,9
+60,Plovdiv Valley,Winter Sports|Culture|Hiking,5
+61,Granada Valley,Adventure|Relaxation|Wellness,8
+62,Barcelona Bay,Nature|Hiking|Family Friendly,1
+63,Bruges Suburb,Hiking|Eco-Tourism|Culture,5
+64,Turin Riverside,History|Winter Sports|Adventure,3
+65,Munich,Family Friendly|Relaxation,1
+66,Hanover Suburb,Great Food|Adventure|Beach,4
+67,Lisbon Hills,Culture|Budget|Nature,5
+68,Tampere Center,Romantic,7
+69,Oxford Hills,Adventure|Great Food,1
+70,Tampere Riverside,Eco-Tourism|Adventure,3
+71,Genoa New District,Adventure|Nature,2
+72,Copenhagen,Budget|Romantic|Beach,9
+73,Ostrava Center,Winter Sports|Romantic|Wellness,10
+74,Ostrava Downtown,Eco-Tourism|Winter Sports|Party,6
+75,Belgrade New District,Family Friendly,10
+76,Sarajevo Bay,Beach|Romantic|Eco-Tourism,3
+77,Frankfurt New District,Hiking,8
+78,Malaga Suburb,Nature|Budget,8
+79,Zaragoza,Beach|Party|Winter Sports,2
+80,Cluj-Napoca New District,Culture,6
+81,Naples Suburb,Romantic,7
+82,Naples Center,Nightlife|Wellness|Family Friendly,2
+83,Warsaw New District,Great Food|Shopping,10
+84,Monaco Downtown,Relaxation|Hiking,2
+85,Reykjavik Old Town,Wellness|Family Friendly,10
+86,Hanover Bay,Relaxation,1
+87,Palermo Downtown,Wellness,8
+88,Paris Valley,Nature,1
+89,Manchester Riverside,Culture,9
+90,Marseille Center,Wellness|Luxury,6
+91,Bristol New District,Relaxation|Beach|Culture,7
+92,Zurich,Shopping,10
+93,Zurich Valley,History,7
+94,Berlin Center,Nightlife|Family Friendly,10
+95,Thessaloniki Center,Shopping|Relaxation|Great Food,3
+96,Zagreb Downtown,Great Food|Budget|Romantic,2
+97,Sarajevo Suburb,Great Food|Romantic,9
+98,Dusseldorf Riverside,Winter Sports|Budget,8
+99,Copenhagen Suburb,History|Wellness|Luxury,10
+100,Bern Downtown,Relaxation,7
+101,Reykjavik Hills,Wellness|Nightlife|Family Friendly,9
+102,Ghent Downtown,Family Friendly|Adventure,4
+103,Belgrade Old Town,Nightlife,4
+104,Bucharest New District,Relaxation,1
+105,Bilbao Downtown,Nature|Nightlife,8
+106,Toledo Center,Budget|Relaxation,3
+107,Strasbourg Bay,History|Nightlife,7
+108,Marseille Valley,Family Friendly|Budget|Nightlife,2
+109,Copenhagen Old Town,Budget|Winter Sports|Hiking,2
+110,Helsinki Old Town,Romantic,7
+111,Paris Center,Shopping|Great Food,6
+112,Szeged,Great Food,3
+113,Liege Center,Great Food,9
+114,Nice Bay,Great Food,10
+115,Montpellier Downtown,Nightlife,6
+116,Zurich New District,Family Friendly|Hiking,10
+117,Prague Riverside,Romantic,10
+118,Dusseldorf Valley,Eco-Tourism|Culture,6
+119,Oslo Riverside,Eco-Tourism|Budget,1
+120,Geneva Riverside,Family Friendly|Nightlife|Hiking,4
+121,Athens Hills,Nightlife|Culture,10
+122,Eindhoven Center,Luxury|Eco-Tourism|Hiking,6
+123,Hamburg Hills,Family Friendly|Wellness,6
+124,Liverpool Hills,Adventure|Romantic,5
+125,Valencia Riverside,Shopping|Nature,1
+126,Vaduz,Family Friendly|Hiking|Wellness,8
+127,Brno Center,Family Friendly|Winter Sports|Nature,5
+128,Lille Hills,Nightlife,5
+129,Sofia Bay,Eco-Tourism|Beach|Winter Sports,7
+130,Porto Center,Beach|Party|Winter Sports,4
+131,Eindhoven Downtown,Luxury|Budget|Hiking,6
+132,Toledo Suburb,Beach|Party|Romantic,4
+133,Granada Suburb,History,3
+134,Vienna Riverside,Great Food|Romantic|Beach,7
+135,Geneva Center,Great Food|Wellness,8
+136,Hamburg,Adventure|History,4
+137,Gdansk Downtown,Nightlife|Relaxation|Budget,2
+138,Munich Old Town,Party|Hiking|Luxury,10
+139,Rotterdam Hills,Budget|Great Food,3
+140,Florence Riverside,Culture|Romantic,1
+141,Ghent Hills,Party,8
+142,Lille Suburb,Culture|Great Food,3
+143,Cambridge,Winter Sports|Relaxation,10
+144,Oxford New District,Nightlife|Shopping|Relaxation,7
+145,Tirana Riverside,Nightlife|Winter Sports,10
+146,Salzburg Hills,Adventure,5
+147,Debrecen Downtown,Wellness|Family Friendly,10
+148,Poznan Riverside,Hiking|Nightlife|Family Friendly,5
+149,Innsbruck Old Town,Luxury|Shopping|Eco-Tourism,7
+150,Lille Valley,Culture|Nature,9
+151,Varna Downtown,History|Culture|Beach,5
+152,Lille Bay,Adventure,1
+153,Lille,Luxury,10
+154,Bergen Riverside,Adventure|Romantic,10
+155,Naples Downtown,Winter Sports|Luxury,1
+156,Amsterdam,Budget|Family Friendly,2
+157,Turin Center,Beach|Shopping|Nightlife,6
+158,San Marino Suburb,Party,9
+159,Strasbourg Valley,Romantic,8
+160,Barcelona Center,History|Nature|Hiking,5
+161,Gothenburg Old Town,Great Food,1
+162,Bergen Valley,History|Culture,7
+163,Toulouse Valley,Nightlife|Beach,5
+164,Berlin Hills,Relaxation|Great Food,6
+165,Poznan Valley,Budget,7
+166,Gothenburg Downtown,Nightlife|History,3
+167,London New District,Nightlife|Luxury|Family Friendly,10
+168,Antwerp Bay,History|Beach|Budget,3
+169,Madrid Suburb,Party,5
+170,Belgrade Center,Relaxation|Hiking|Great Food,6
+171,Lyon Riverside,Nightlife|Family Friendly|Nature,9
+172,Odense Valley,Nightlife,5
+173,Hamburg Center,History|Wellness,1
+174,Naples New District,Great Food|History,4
+175,Dusseldorf Bay,Luxury|Budget,5
+176,Leeds New District,Nature,10
+177,Luxembourg Downtown,Budget|Party|Great Food,10
+178,Szeged New District,Wellness|Family Friendly,5
+179,Aarhus Downtown,Wellness|Eco-Tourism,7
+180,Lyon Downtown,Adventure,4
+181,Graz Center,Hiking|Eco-Tourism,1
+182,Dresden New District,Romantic,5
+183,Frankfurt Center,Nature|Family Friendly|Romantic,7
+184,Hanover New District,Winter Sports,10
+185,Salzburg Valley,Adventure,10
+186,Antwerp New District,Party,6
+187,Naples Riverside,Romantic,5
+188,Basel,Great Food|Party|Shopping,4
+189,Munich Hills,Relaxation|Eco-Tourism|Budget,2
+190,Luxembourg New District,Budget|Romantic,4
+191,Toulouse,Relaxation|Great Food|Shopping,10
+192,Edinburgh Suburb,Relaxation|Luxury|Winter Sports,10
+193,Krakow New District,Culture|Hiking,3
+194,Copenhagen Hills,Wellness|Great Food|Luxury,10
+195,Stockholm,Relaxation,1
+196,Budapest Suburb,Relaxation,8
+197,Palermo,Culture|Eco-Tourism,5
+198,Luxembourg Bay,Hiking|Luxury,4
+199,Bergen Downtown,Great Food|Eco-Tourism,8
+200,Leipzig Hills,Wellness,7
+201,Dusseldorf,History|Relaxation|Culture,2
+202,Linz Bay,Relaxation,1
+203,Lisbon,Adventure|Budget,4
+204,Ostrava Old Town,Shopping|Wellness|Romantic,8
+205,Prague Center,Culture|Relaxation|Family Friendly,2
+206,Liverpool Downtown,Budget,3
+207,Valencia Valley,Great Food|Wellness,1
+208,Plovdiv Suburb,Party,1
+209,Zurich Suburb,Culture|Nature|Relaxation,3
+210,Porto Suburb,Relaxation,5
+211,Valencia,Wellness,3
+212,The Hague Bay,Wellness|Party,1
+213,Tirana Hills,Hiking|Eco-Tourism,1
+214,Porto Old Town,Luxury|History|Nightlife,8
+215,Lausanne Suburb,Budget,10
+216,Tirana Center,Culture,2
+217,Andorra la Vella Riverside,Budget,3
+218,Bruges Old Town,Great Food|Budget|Family Friendly,2
+219,Thessaloniki Riverside,Eco-Tourism|History|Luxury,3
+220,Glasgow New District,Winter Sports|Romantic,7
+221,Valletta Old Town,Budget|Great Food,1
+222,Bruges,Romantic|Hiking,10
+223,Poznan Old Town,Luxury,8
+224,Vienna Center,History,10
+225,Glasgow Downtown,Romantic|Great Food,10
+226,Barcelona Downtown,Luxury,10
+227,Edinburgh,Eco-Tourism|History,2
+228,The Hague Valley,Budget|Romantic|Great Food,3
+229,Bern,Nightlife|Wellness,9
+230,Cologne Valley,Hiking|Beach|Eco-Tourism,7
+231,Malaga Bay,Luxury,4
+232,Malaga Valley,Party|Adventure,10
+233,Oxford Valley,Budget,5
+234,Eindhoven New District,Shopping|Adventure|Nature,2
+235,Toulouse Hills,Romantic|Eco-Tourism|Great Food,8
+236,Paris Downtown,Luxury|Family Friendly|Culture,4
+237,Athens Downtown,Budget,9
+238,Bristol Hills,Romantic,5
+239,Odense Bay,History,9
+240,Poznan Center,Romantic,4
+241,Prague Hills,Party|Eco-Tourism|Wellness,10
+242,Manchester Hills,Relaxation|Culture|Nightlife,5
+243,Debrecen New District,Hiking|Nature,9
+244,Eindhoven Hills,Relaxation|Luxury,8
+245,Brno Suburb,Relaxation,3
+246,Aarhus Valley,Nature|Eco-Tourism|Luxury,1
+247,Graz Hills,Shopping|Adventure|Hiking,3
+248,Graz New District,Relaxation|Eco-Tourism|Luxury,4
+249,Antwerp Hills,History|Wellness,2
+250,Tirana Valley,Wellness|Nightlife,1
+251,Reykjavik Bay,Party|Adventure|Romantic,7
+252,San Sebastian Riverside,Winter Sports|Culture|Shopping,8
+253,Bilbao Old Town,Hiking|Family Friendly|Wellness,7
+254,Lisbon Suburb,Luxury|Great Food,5
+255,Salzburg Downtown,Party|Winter Sports|Relaxation,1
+256,Edinburgh Center,Wellness|Romantic|Nightlife,7
+257,Thessaloniki Old Town,Great Food,7
+258,Brno New District,Nature,9
+259,Leipzig,Relaxation|Hiking,3
+260,Rome Valley,Beach|Nightlife|Culture,9
+261,San Marino Center,History|Wellness|Hiking,1
+262,Zaragoza Hills,Nature,1
+263,Warsaw Valley,History|Great Food,4
+264,Venice Hills,Hiking,9
+265,Geneva Suburb,Nature,6
+266,Gdansk,Beach,3
+267,Ljubljana Hills,Budget,1
+268,Porto Downtown,Family Friendly|Budget|Romantic,4
+269,San Sebastian,Romantic|Culture|Luxury,9
+270,Stockholm Old Town,Shopping,3
+271,Zaragoza Suburb,Romantic|Shopping,9
+272,Porto Riverside,Relaxation|Beach,7
+273,Prague Downtown,Great Food|Beach,4
+274,Stockholm Valley,Winter Sports|Adventure,3
+275,London Riverside,Romantic,10
+276,Granada Downtown,Eco-Tourism|Wellness|Nightlife,5
+277,Plovdiv Riverside,Family Friendly|Luxury,5
+278,Toledo New District,Nature,3
+279,Monaco New District,Luxury|Family Friendly,9
+280,Sarajevo Downtown,Culture|Nature,4
+281,Florence Old Town,Nightlife,5
+282,Montpellier New District,Relaxation|Great Food|Family Friendly,4
+283,Edinburgh Bay,Shopping|Beach|Nature,5
+284,Palermo Center,Romantic,7
+285,Dresden Suburb,Luxury|Nightlife|Beach,9
+286,Liege Hills,Hiking,7
+287,Szeged Old Town,Nature,5
+288,Strasbourg Hills,Nightlife,10
+289,Valencia Bay,Party|Great Food|Hiking,10
+290,Palermo Riverside,Great Food,7
+291,Seville,Wellness|Eco-Tourism,10
+292,Debrecen,Wellness|Beach|History,5
+293,Andorra la Vella Valley,Shopping|Culture|History,3
+294,Cambridge Riverside,Hiking|Winter Sports|Beach,7
+295,Paris Bay,Hiking|Great Food|Eco-Tourism,2
+296,Andorra la Vella Hills,Nature|Family Friendly,9
+297,Verona Downtown,Budget|Romantic|Culture,10
+298,Porto Valley,Hiking|Budget|Party,10
+299,Bruges Riverside,Relaxation,1
+300,Bruges New District,Shopping|Party|Romantic,6
+301,Malaga Riverside,Great Food|Relaxation,7
+302,Bordeaux Hills,Culture|Luxury,8
+303,Birmingham Hills,Adventure|Culture,10
+304,Cluj-Napoca Suburb,Adventure|Culture,9
+305,Monaco Riverside,Budget|Luxury|History,2
+306,Verona,Eco-Tourism|Shopping|Winter Sports,10
+307,Madrid Valley,Culture|Adventure,2
+308,Gothenburg,Luxury|Hiking,5
+309,Dresden Riverside,Culture|Budget|Winter Sports,5
+310,Utrecht,Family Friendly|Hiking,6
+311,Bern Hills,Nightlife,3
+312,Manchester Old Town,History|Relaxation,8
+313,Vienna Hills,History|Budget,1
+314,Basel Center,Party,6
+315,Rome,Shopping,4
+316,Nantes Bay,Shopping|Hiking|Winter Sports,1
+317,Bruges Center,Great Food|Nightlife|Eco-Tourism,7
+318,Ljubljana,Nightlife,9
+319,Belgrade,Party,4
+320,Odense Suburb,Eco-Tourism|Luxury|Budget,4
+321,Rome Center,Family Friendly|Great Food,6
+322,San Sebastian New District,Budget,3
+323,Rotterdam Valley,Luxury|Eco-Tourism|Relaxation,6
+324,Reykjavik Center,Nightlife|Party,7
+325,Ljubljana Suburb,Relaxation,10
+326,Linz Center,Hiking|Relaxation,10
+327,Bergen,Culture|Hiking|Nightlife,3
+328,Linz Valley,Winter Sports,7
+329,Brno Hills,Culture|Great Food,3
+330,Madrid Old Town,History,2
+331,Montpellier Valley,Hiking|Wellness,10
+332,Budapest Old Town,Party|Beach|Romantic,4
+333,Cologne New District,Relaxation|Culture|Romantic,8
+334,San Marino Valley,Great Food,9
+335,Athens Center,Nature|Hiking,7
+336,Lisbon Valley,Hiking,1
+337,Tirana,History,3
+338,Granada Bay,Culture|Romantic,9
+339,Strasbourg Downtown,Relaxation|Hiking,1
+340,Wroclaw Bay,Hiking|Relaxation,9
+341,Lyon Hills,Great Food|Romantic|Hiking,8
+342,Valletta Riverside,History,1
+343,Cologne Hills,Budget,6
+344,Bristol Riverside,Winter Sports|Nature|Family Friendly,5
+345,Szeged Suburb,Beach|Party,6
+346,Sofia Downtown,Shopping|Wellness|History,10
+347,Gdansk New District,Eco-Tourism|Family Friendly|Winter Sports,5
+348,Ljubljana Riverside,Winter Sports|Relaxation|Adventure,6
+349,San Sebastian Hills,Luxury,5
+350,Valletta Valley,Shopping|Adventure|Family Friendly,5
+351,Lausanne Bay,Romantic,4
+352,Andorra la Vella Old Town,Great Food,3
+353,Luxembourg Center,Relaxation,3
+354,Gothenburg Valley,Party|Relaxation,4
+355,Birmingham,Great Food,9
+356,Venice Bay,Budget,2
+357,Utrecht Riverside,Hiking|Great Food,9
+358,Ghent Bay,Eco-Tourism,1
+359,Porto New District,Eco-Tourism|Luxury|Wellness,1
+360,Tampere New District,Party|Eco-Tourism|Hiking,5
+361,Bologna Old Town,Wellness,6
+362,Cluj-Napoca Hills,Nature|Family Friendly,6
+363,Florence Downtown,Adventure|Romantic|Nature,3
+364,Zagreb Old Town,Shopping|Beach,7
+365,Budapest Riverside,Hiking|Eco-Tourism,9
+366,Wroclaw Riverside,Relaxation|Romantic|Great Food,10
+367,Toledo,Great Food|Luxury,8
+368,Munich New District,History|Shopping|Nightlife,6
+369,Bruges Hills,Nightlife|Great Food,8
+370,Leeds Riverside,Romantic|Budget|Great Food,5
+371,Copenhagen Downtown,Relaxation,8
+372,Glasgow Hills,Relaxation|Wellness|Hiking,10
+373,Debrecen Riverside,Romantic|Party|Eco-Tourism,4
+374,Lausanne New District,Nightlife|Wellness|Culture,10
+375,Basel Old Town,Family Friendly|Wellness|Romantic,8
+376,Stuttgart Old Town,Luxury|Party,10
+377,London Center,Party,2
+378,Eindhoven Old Town,Budget|Nature|Hiking,5
+379,Varna Riverside,Wellness|Luxury,9
+380,Vienna Valley,Great Food,4
+381,Hamburg Old Town,Winter Sports,6
+382,Bristol Suburb,Adventure,1
+383,Graz,Eco-Tourism,9
+384,Szeged Downtown,Winter Sports|Romantic|Luxury,1
+385,Dusseldorf New District,Eco-Tourism|Great Food|Party,5
+386,Debrecen Suburb,Romantic|Party,4
+387,Krakow Riverside,Budget|Culture,3
+388,Cologne,Beach|Great Food,6
+389,Oslo New District,Culture,2
+390,Rome Riverside,Winter Sports,3
+391,Bilbao Bay,Adventure|Nightlife|Beach,5
+392,Basel Riverside,Shopping,9
+393,Barcelona Riverside,Eco-Tourism,2
+394,Warsaw,Luxury,10
+395,Athens Valley,Luxury|Shopping,8
+396,Stockholm Hills,Nature|History,2
+397,Reykjavik Valley,Luxury|Relaxation|Great Food,5
+398,Bruges Downtown,Culture,7
+399,Bilbao New District,Party,8
+400,Vaduz Valley,Relaxation|Nightlife|Shopping,1
+401,Granada New District,Relaxation,6
+402,Varna Center,Adventure,1
+403,Warsaw Old Town,Budget|Romantic,2
+404,Bern Center,Budget|Eco-Tourism|Hiking,1
+405,Amsterdam Old Town,History|Romantic|Hiking,5
+406,The Hague Downtown,Wellness|Family Friendly|Budget,10
+407,Montpellier Suburb,Nature|Relaxation|Family Friendly,9
+408,Paris Hills,Winter Sports|Relaxation,6
+409,Rome New District,Nature|Romantic,1
+410,Nice Old Town,Family Friendly,1
+411,Salzburg New District,Culture,2
+412,Montpellier Old Town,Luxury,9
+413,Bern Valley,History,3
+414,Granada Center,Nightlife|Nature,1
+415,Palermo Old Town,Party|Budget|Wellness,5
+416,Wroclaw Suburb,Adventure|Party,7
+417,Montpellier,Shopping,6
+418,Rotterdam New District,Wellness|Relaxation,1
+419,Tampere Valley,Shopping|Luxury|Eco-Tourism,5
+420,Salzburg Riverside,Beach|Great Food|History,5
+421,Stuttgart Riverside,Wellness|Relaxation,6
+422,Budapest New District,Nature|Adventure,3
+423,Lausanne Downtown,Hiking|Culture,5
+424,Bilbao Center,Culture,7
+425,Tampere,Luxury|Shopping,5
+426,Liege Valley,Shopping|Luxury,5
+427,Helsinki,Eco-Tourism|Beach,5
+428,Zagreb New District,Family Friendly|Nightlife|Romantic,10
+429,Oslo,Winter Sports|Hiking|History,10
+430,Rome Downtown,Hiking,3
+431,Gdansk Riverside,Culture,1
+432,Vienna Suburb,History|Culture|Adventure,5
+433,Bergen Hills,Hiking|Luxury|Great Food,9
+434,Munich Riverside,History|Wellness|Relaxation,1
+435,Andorra la Vella Suburb,Eco-Tourism|Winter Sports,3
+436,Edinburgh Hills,Family Friendly|Romantic,4
+437,Thessaloniki Downtown,Family Friendly|History|Hiking,1
+438,Nice Riverside,Budget|Hiking,1
+439,Munich Bay,Romantic|Adventure,8
+440,Basel Bay,Wellness,2
+441,Frankfurt Hills,History|Wellness|Culture,8
+442,Vaduz Downtown,Culture|Eco-Tourism|Romantic,7
+443,Valletta,Budget|Shopping,10
+444,Poznan Downtown,Wellness|Relaxation|Romantic,10
+445,Nantes Old Town,Wellness,2
+446,Bologna Bay,Romantic,6
+447,Odense Riverside,Budget,6
+448,Warsaw Riverside,Budget|Party|History,3
+449,Zagreb,Luxury|Budget|Shopping,2
+450,Stuttgart,Luxury|Shopping|Beach,1
+451,Linz Downtown,Hiking|Budget|Family Friendly,6
+452,Valencia Center,Nightlife|Luxury|Beach,5
+453,San Sebastian Center,Shopping,9
+454,Venice New District,Winter Sports|Nature,1
+455,Turin New District,Culture,7
+456,Seville Riverside,Shopping|Party|History,5
+457,Rome Old Town,Romantic,5
+458,Zaragoza Downtown,Nature|Culture|Family Friendly,2
+459,Eindhoven Valley,Adventure|Beach|Relaxation,3
+460,Turin Suburb,Budget,7
+461,Birmingham Downtown,Nightlife|Romantic|Eco-Tourism,6
+462,Lausanne,Adventure|Nightlife,2
+463,Monaco Valley,Wellness|Shopping|Culture,6
+464,Vaduz Suburb,Romantic|Wellness,2
+465,Toledo Downtown,Adventure|Budget,2
+466,Milan Bay,Shopping|Wellness|History,2
+467,Edinburgh Downtown,Budget,3
+468,Debrecen Old Town,Party|Relaxation,2
+469,Oslo Hills,Eco-Tourism,4
+470,Toulouse Bay,Budget|Hiking,9
+471,Szeged Hills,Winter Sports|Shopping|Adventure,6
+472,Oxford Suburb,Nature|Winter Sports|Luxury,1
+473,Venice,Nature|Luxury,8
+474,Dusseldorf Downtown,Luxury|Adventure|Shopping,7
+475,Helsinki Bay,Budget|Shopping,10
+476,Hamburg Riverside,Hiking|Winter Sports|Luxury,3
+477,Hamburg Downtown,Family Friendly,1
+478,Valencia Suburb,Eco-Tourism|History|Wellness,5
+479,Montpellier Riverside,Hiking,4
+480,Tirana New District,Romantic|Luxury|Culture,10
+481,Birmingham Valley,Luxury,8
+482,Budapest Hills,Great Food|Hiking|Relaxation,1
+483,Gdansk Center,Winter Sports,10
+484,Andorra la Vella Bay,Shopping|Adventure,1
+485,Andorra la Vella Downtown,Adventure|Winter Sports,4
+486,Cambridge Bay,Eco-Tourism,8
+487,Odense Center,Winter Sports|Romantic|Family Friendly,5
+488,Malaga Center,Nature,2
+489,Zagreb Center,Nature|Culture|Eco-Tourism,6
+490,Bilbao Suburb,Nature|Culture,5
+491,Bordeaux,Family Friendly|Nightlife|Budget,2
+492,Manchester,Shopping|Family Friendly,3
+493,Innsbruck Bay,Romantic|Beach|Party,9
+494,Leeds Hills,Nightlife|Shopping|Wellness,7
+495,Leipzig Old Town,Adventure|Luxury|Budget,7
+496,Genoa Hills,Luxury,6
+497,Gothenburg Suburb,Culture,8
+498,Rotterdam Suburb,Great Food|Nature,4
+499,Berlin Valley,Eco-Tourism|Culture,8
+500,Cambridge Valley,Party,4
