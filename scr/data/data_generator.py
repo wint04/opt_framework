@@ -3,17 +3,17 @@ import numpy as np
 import random
 import os
 
-# reproducibility
+
 np.random.seed(42)
 random.seed(42)
 
-# --- PARAMETERS ---
+# parameters
 NUM_USERS = 100
-NUM_LOCATIONS = 500
-MIN_REVIEWS = 20
-MAX_REVIEWS = 50
+NUM_LOCATIONS = 300
+MIN_REVIEWS = 50
+MAX_REVIEWS = 100
 
-# --- 1. USERS TABLE ---
+# 1. USERS TABLE 
 genders = ['M', 'F']
 home_cities = [
     'Paris', 'Berlin', 'Rome', 'Madrid', 'Vienna', 'Prague', 'Lisbon', 'Warsaw', 'Copenhagen',
@@ -30,9 +30,8 @@ user_data = {
 }
 users_df = pd.DataFrame(user_data)
 
-# --- 2. LOCATIONS TABLE ---
+# 2. LOCATIONS TABLE
 european_cities = [
-    # Western Europe
     'Paris', 'Lyon', 'Marseille', 'Bordeaux', 'Nice', 'Toulouse', 'Nantes', 'Lille', 'Strasbourg', 'Montpellier',
     'Berlin', 'Munich', 'Hamburg', 'Cologne', 'Frankfurt', 'Stuttgart', 'Dusseldorf', 'Dresden', 'Leipzig', 'Hanover',
     'Amsterdam', 'Rotterdam', 'The Hague', 'Utrecht', 'Eindhoven',
@@ -42,17 +41,13 @@ european_cities = [
     'London', 'Manchester', 'Edinburgh', 'Birmingham', 'Glasgow', 'Liverpool', 'Bristol', 'Leeds', 'Cambridge', 'Oxford',
     'Madrid', 'Barcelona', 'Valencia', 'Seville', 'Granada', 'Malaga', 'Bilbao', 'Toledo', 'Zaragoza', 'San Sebastian',
     'Rome', 'Milan', 'Florence', 'Venice', 'Naples', 'Turin', 'Bologna', 'Genoa', 'Verona', 'Palermo',
-    # Northern Europe
     'Copenhagen', 'Stockholm', 'Gothenburg', 'Oslo', 'Bergen', 'Helsinki', 'Tampere', 'Reykjavik', 'Aarhus', 'Odense',
-    # Eastern Europe
     'Warsaw', 'Krakow', 'Wroclaw', 'Gdansk', 'Poznan',
     'Prague', 'Brno', 'Ostrava', 'Budapest', 'Debrecen', 'Szeged',
     'Bucharest', 'Cluj-Napoca', 'Sofia', 'Varna', 'Plovdiv', 'Belgrade', 'Zagreb', 'Sarajevo', 'Ljubljana', 'Tirana',
-    # Southern & Other
     'Lisbon', 'Porto', 'Athens', 'Thessaloniki', 'Valletta', 'Luxembourg', 'Monaco', 'San Marino', 'Andorra la Vella', 'Vaduz'
 ]
 
-# expand to reach 500 unique-ish cities by adding suffixes
 locations = []
 while len(locations) < NUM_LOCATIONS:
     base_city = random.choice(european_cities)
@@ -63,7 +58,6 @@ while len(locations) < NUM_LOCATIONS:
 
 sustainable_scores = np.random.randint(1, 11, size=NUM_LOCATIONS)
 
-# --- ADD GENRES ---
 vacation_genres = [
     'Beach', 'Culture', 'Great Food', 'Family Friendly', 'Romantic', 'Party',
     'Adventure', 'Nature', 'Winter Sports', 'Luxury', 'Budget', 'Hiking',
@@ -71,7 +65,7 @@ vacation_genres = [
 ]
 
 def random_genres():
-    n = np.random.randint(1, 4)  # 1–3 genres per city
+    n = np.random.randint(1, 4)
     return '|'.join(random.sample(vacation_genres, n))
 
 genres = [random_genres() for _ in range(NUM_LOCATIONS)]
@@ -83,7 +77,7 @@ locations_df = pd.DataFrame({
     'sustainableScore': sustainable_scores
 })
 
-# --- 3. REVIEWS TABLE ---
+# 3. REVIEWS TABLE
 reviews = []
 for uid in user_ids:
     n_reviews = np.random.randint(MIN_REVIEWS, MAX_REVIEWS + 1)
@@ -94,7 +88,7 @@ for uid in user_ids:
 
 reviews_df = pd.DataFrame(reviews, columns=['userID', 'locationID', 'rating'])
 
-# --- SAVE FILES ---
+
 save_dir = "files"
 os.makedirs(save_dir, exist_ok=True)
 

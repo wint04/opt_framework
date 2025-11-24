@@ -2,12 +2,13 @@ import torch
 from torch.utils.data import Dataset
 import numpy as np
 
+    
 class BPRDataset(Dataset):
-    def __init__(self, train_df, n_items):
+    def __init__(self, train_df, n_items, n_negatives=5):
         self.train_df = train_df.reset_index(drop=True)
         self.n_items = n_items
+        self.n_negatives = n_negatives
 
-        # build fast lookup of items each user interacted with
         self.user_pos_items = (
             train_df.groupby('user_idx')['item_idx']
                     .apply(set)
@@ -22,14 +23,17 @@ class BPRDataset(Dataset):
         user = int(row.user_idx)
         pos = int(row.item_idx)
 
-        # Sample negative item
-        while True:
-            neg = np.random.randint(0, self.n_items)
-            if neg not in self.user_pos_items[user]:
-                break
+        negs = []
+        for _ in range(self.n_negatives):
+            while True:
+                neg = np.random.randint(0, self.n_items)
+                if neg not in self.user_pos_items[user]:
+                    negs.append(neg)
+                    break
 
-        return (
-            torch.tensor(user, dtype=torch.long),
-            torch.tensor(pos, dtype=torch.long),
-            torch.tensor(neg, dtype=torch.long),
-        )
+        users = torch.tensor([user] * self.n_negatives, dtype=torch.long)
+        pos_items = torch.tensor([pos] * self.n_negatives, dtype=torch.long)
+        neg_items = torch.tensor(negs, dtype=torch.long)
+
+        return users, pos_items, neg_items
+

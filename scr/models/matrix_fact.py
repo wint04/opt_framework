@@ -16,6 +16,5 @@ class MF(nn.Module):
         return (u * i).sum(dim=-1)          # (B,) dot product
 
     def all_scores(self, user_ids):
-        # return scores for all items for each user (u @ item_emb.T)
         u = self.user_emb(user_ids)         # (B, d)
         return u @ self.item_emb.weight.T   # (B, n_items)
