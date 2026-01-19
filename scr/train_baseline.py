@@ -178,8 +178,10 @@ def baseline(logger):
     test_df = data.get_test_data()
     val_df = data.get_val_data()
 
-    valid_items = data.get_valid_items()
+    valid_items = data.get_valid_items() #other gone
     n_users, n_items = data.get_counts()
+    # item_counts = train_df['item_idx'].value_counts() #other
+    # valid_items = set(item_counts[item_counts >= 5].index.tolist())
 
     device = "cuda" if torch.cuda.is_available() else "cpu"
 
@@ -210,7 +212,7 @@ def baseline(logger):
     # max_epochs = 50
     # total_epochs = 50
     eval_every = 5
-    patience = 3 #50          
+    patience = 10          
     no_improve = 0
     best_val_recall = -1
     best_state = None
@@ -280,10 +282,14 @@ def baseline(logger):
         model.train()
         total_loss = 0.0
 
-        for user, pos, neg in loader:
+        for user, pos, neg in loader: ##old
             users = user.to(device)
             pos_items = pos.to(device)
             neg_items = neg.to(device)
+        # for users, pos_items, neg_items in loader:
+        #     users = users.view(-1).to(device)
+        #     pos_items = pos_items.view(-1).to(device)
+        #     neg_items = neg_items.view(-1).to(device)
 
             opt.zero_grad()
 
@@ -300,6 +306,7 @@ def baseline(logger):
             )
 
             loss.backward()
+            torch.nn.utils.clip_grad_norm_(model.parameters(), 5.0) #new
             opt.step()
             total_loss += loss.item()
 
@@ -316,10 +323,12 @@ def baseline(logger):
                 k=20
             )
 
+            save_epoch_result(run_number, epoch, avg_loss, val_recall, val_ndcg)
             logger.info(
                 f"Epoch {epoch:03d} | Loss={avg_loss:.4f} | "
                 f"Val Recall@20={val_recall:.4f} | Val NDCG@20={val_ndcg:.4f}"
             )
+            last_epoch = epoch
 
             if val_recall > best_val_recall:
                 best_val_recall = val_recall
@@ -345,6 +354,7 @@ def baseline(logger):
         k=20
     )
 
+    save_run_result(run_number, last_epoch, avg_loss, test_recall, test_ndcg)
     logger.info(
         f"FINAL TEST RESULTS | Recall@20={test_recall:.4f} | NDCG@20={test_ndcg:.4f}"
     )
