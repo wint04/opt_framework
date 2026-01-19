@@ -13,55 +13,6 @@ import utilities
 import copy
 
 
-def save_epoch_result(run_number, epoch, loss, recall, ndcg, path="data/output/results.csv"):
-    run_id = f"{run_number}.{epoch}"
-
-    new_row = {
-        "run_id": run_id,
-        "run_number": run_number,
-        "epoch": epoch,
-        "loss": loss,
-        "recall10": recall,
-        "ndcg10": ndcg
-    }
-
-    if os.path.isfile(path):
-        df = pd.read_csv(path)
-        df = pd.concat([df, pd.DataFrame([new_row])], ignore_index=True)
-    else:
-        df = pd.DataFrame([new_row])
-
-    df.to_csv(path, index=False)
-
-def save_run_result(run_number, total_epochs, last_loss, best_recall, best_ndcg, path="data/output/end_results.csv"):
-
-    new_row = {
-        "run_number": run_number,
-        "epochs": total_epochs,
-        "loss": last_loss,
-        "recall10": best_recall,
-        "ndcg10": best_ndcg
-    }
-
-    if os.path.isfile(path):
-        df = pd.read_csv(path)
-        df = pd.concat([df, pd.DataFrame([new_row])], ignore_index=True)
-    else:
-        df = pd.DataFrame([new_row])
-
-    df.to_csv(path, index=False)
-
-def get_next_run_number(path="data/output/results.csv"):
-    if not os.path.isfile(path):
-        return 1
-
-    df = pd.read_csv(path)
-    if len(df) == 0:
-        return 1
-
-    return int(df["run_number"].max()) + 1
-
-
 def evaluate_model(model, train_df, test_df, n_items, device="cpu", k=20):
     model.eval()
 
@@ -147,7 +98,7 @@ def baseline(logger):
 
     lambda_reg = 1e-3  # (λΘ in paper)
 
-    run_number = get_next_run_number()
+    run_number = utilities.get_next_run_number()
     logger.info(f"Starting RUN {run_number}")
 
     # Settings:
@@ -204,7 +155,7 @@ def baseline(logger):
                 k=20
             )
 
-            save_epoch_result(run_number, epoch, avg_loss, val_recall, val_ndcg)
+            utilities.save_epoch_result(run_number, epoch, avg_loss, val_recall, val_ndcg)
             logger.info(
                 f"Epoch {epoch:03d} | Loss={avg_loss:.4f} | "
                 f"Val Recall@20={val_recall:.4f} | Val NDCG@20={val_ndcg:.4f}"
@@ -235,7 +186,7 @@ def baseline(logger):
         k=20
     )
 
-    save_run_result(run_number, last_epoch, avg_loss, test_recall, test_ndcg)
+    utilities.save_run_result(run_number, last_epoch, avg_loss, test_recall, test_ndcg)
     logger.info(
         f"FINAL TEST RESULTS | Recall@20={test_recall:.4f} | NDCG@20={test_ndcg:.4f}"
     )

@@ -1,5 +1,7 @@
 import torch
 import logging
+import os
+import pandas as pd
 
 def params_to_vector(params):
     vecs = []
@@ -31,5 +33,53 @@ def get_logger():
     logger.addHandler(fh)
 
     return logger
+
+def save_epoch_result(run_number, epoch, loss, recall, ndcg, path="data/output/results.csv"):
+    run_id = f"{run_number}.{epoch}"
+
+    new_row = {
+        "run_id": run_id,
+        "run_number": run_number,
+        "epoch": epoch,
+        "loss": loss,
+        "recall10": recall,
+        "ndcg10": ndcg
+    }
+
+    if os.path.isfile(path):
+        df = pd.read_csv(path)
+        df = pd.concat([df, pd.DataFrame([new_row])], ignore_index=True)
+    else:
+        df = pd.DataFrame([new_row])
+
+    df.to_csv(path, index=False)
+
+def save_run_result(run_number, total_epochs, last_loss, best_recall, best_ndcg, path="data/output/end_results.csv"):
+
+    new_row = {
+        "run_number": run_number,
+        "epochs": total_epochs,
+        "loss": last_loss,
+        "recall10": best_recall,
+        "ndcg10": best_ndcg
+    }
+
+    if os.path.isfile(path):
+        df = pd.read_csv(path)
+        df = pd.concat([df, pd.DataFrame([new_row])], ignore_index=True)
+    else:
+        df = pd.DataFrame([new_row])
+
+    df.to_csv(path, index=False)
+
+def get_next_run_number(path="data/output/results.csv"):
+    if not os.path.isfile(path):
+        return 1
+
+    df = pd.read_csv(path)
+    if len(df) == 0:
+        return 1
+
+    return int(df["run_number"].max()) + 1
 
 

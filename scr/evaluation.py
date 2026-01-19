@@ -1,38 +1,63 @@
 import torch
 import numpy as np
 
-def recall_at_k(pred_scores, ground_truth_items, k=10):
-    # pred_scores: (n_users, n_items)
-    # ground_truth_items: list or tensor of true items for each user
-    topk = torch.topk(pred_scores, k=k, dim=1).indices
-    hits = (topk == ground_truth_items.unsqueeze(1)).any(dim=1).float()
-    return hits.mean().item()
+def evaluate_model(model, train_df, test_df, n_items, device="cpu", k=20):
+    model.eval()
 
-# def ndcg_at_k(pred_scores, ground_truth_items, k=10):
-#     topk = torch.topk(pred_scores, k=k, dim=1).indices
-#     denom = torch.log2(torch.arange(2, k + 2, device=pred_scores.device).float())
-#     ndcgs = []
-#     for i, true_item in enumerate(ground_truth_items):
-#         idx = (topk[i] == true_item).nonzero(as_tuple=True)[0]
-#         if len(idx) > 0:
-#             rank = idx[0].item() + 1
-#             ndcgs.append(1.0 / torch.log2(torch.tensor(rank + 1.0)))
-#         else:
-#             ndcgs.append(torch.tensor(0.0))
-#     return torch.stack(ndcgs).mean().item()
+    # User → items
+    train_user_items = train_df.groupby("user_idx")["item_idx"].apply(set).to_dict()
+    test_user_items = test_df.groupby("user_idx")["item_idx"].apply(set).to_dict()
 
+    #  item popularity filter (≥ 5 interactions)
+    item_popularity = train_df.groupby("item_idx").size()
+    valid_items = set(item_popularity[item_popularity >= 5].index.tolist())
 
-def ndcg_at_k(scores, true_items, k=10):
-    topk = torch.topk(scores, k=k, dim=1).indices
-    ndcgs = []
+    users = list(test_user_items.keys())
+    user_tensor = torch.tensor(users, dtype=torch.long, device=device)
 
-    for i, ti in enumerate(true_items):
-        ranks = (topk[i] == ti).nonzero(as_tuple=True)[0]
-        if len(ranks) > 0:
-            rank = ranks[0].item() + 1
-            ndcgs.append(1 / np.log2(rank + 1))
-        else:
-            ndcgs.append(0)
+    with torch.no_grad():
+        user_vecs = model.user_emb(user_tensor)
+        all_item_vecs = model.item_emb.weight
+        scores = user_vecs @ all_item_vecs.t()
 
-    return float(np.mean(ndcgs))
+    recalls, ndcgs = [], []
+
+    for i, user in enumerate(users):
+        gt_items = test_user_items[user]
+
+        #  skip users with no test data
+        if len(gt_items) == 0:
+            continue
+
+        seen_items = train_user_items.get(user, set())
+
+        # restrict candidate set
+        candidates = list(valid_items - seen_items)
+
+        if len(candidates) < k:
+            continue
+
+        user_scores = scores[i, candidates]
+
+        topk_idx = torch.topk(user_scores, k=k).indices.cpu().numpy()
+        topk_items = [candidates[j] for j in topk_idx]
+
+        # Recall@k
+        hits = len(set(topk_items) & gt_items)
+        recalls.append(hits / len(gt_items))
+
+        # NDCG@k
+        dcg = 0.0
+        for rank, item in enumerate(topk_items):
+            if item in gt_items:
+                dcg += 1.0 / np.log2(rank + 2)
+
+        idcg = sum(
+            1.0 / np.log2(i + 2)
+            for i in range(min(len(gt_items), k))
+        )
+
+        ndcgs.append(dcg / idcg if idcg > 0 else 0.0)
+
+    return float(np.mean(recalls)), float(np.mean(ndcgs))
 
