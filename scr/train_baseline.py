@@ -62,50 +62,6 @@ def get_next_run_number(path="data/output/results.csv"):
     return int(df["run_number"].max()) + 1
 
 
-def evaluate_model_old(model, train_df, test_df, n_items, device="cpu", k=20):
-    """
-    Evaluate Recall@k and NDCG@k for all users at the user level.
-    """
-    model.eval()
-    
-    train_user_items = train_df.groupby("user_idx")["item_idx"].apply(set).to_dict()
-    test_user_items = test_df.groupby("user_idx")["item_idx"].apply(set).to_dict()
-    
-    users = list(test_user_items.keys())
-    user_tensor = torch.tensor(users, dtype=torch.long, device=device)
-    
-    user_vecs = model.user_emb(user_tensor)       # (num_users, dim)
-    all_items = model.item_emb.weight            # (n_items, dim)
-    scores = user_vecs @ all_items.t()           # (num_users, n_items)
-    
-    recalls = []
-    ndcgs = []
-    
-    for i, user in enumerate(users):
-        user_scores = scores[i].clone()
-        seen_items = train_user_items.get(user, set())
-        if seen_items:
-            user_scores[list(seen_items)] = -np.inf
-        topk_items = torch.topk(user_scores, k=k).indices.cpu().numpy()
-        gt_items = test_user_items[user]
-        
-        # Recall@k
-        hits = sum([1 for item in gt_items if item in topk_items])
-        recall = hits / len(gt_items)
-        recalls.append(recall)
-        
-        # NDCG@k
-        dcg = 0.0
-        for rank, item in enumerate(topk_items):
-            if item in gt_items:
-                dcg += 1.0 / np.log2(rank + 2)
-
-        idcg = sum([1.0 / np.log2(i + 2) for i in range(min(len(gt_items), k))])
-        ndcg = dcg / idcg if idcg > 0 else 0.0
-        ndcgs.append(ndcg)
-    
-    return float(np.mean(recalls)), float(np.mean(ndcgs))
-
 def evaluate_model(model, train_df, test_df, n_items, device="cpu", k=20):
     model.eval()
 
@@ -170,9 +126,6 @@ def evaluate_model(model, train_df, test_df, n_items, device="cpu", k=20):
 def baseline(logger):
     logger.info("Loading data from Dataset")
     data = TravelDataset()
-    # train_df = data.get_train_data() ##old
-    # test_df = data.get_test_data()
-    # n_users, n_items = data.get_counts()
 
     train_df = data.get_train_data()
     test_df = data.get_test_data()
@@ -186,12 +139,6 @@ def baseline(logger):
     device = "cuda" if torch.cuda.is_available() else "cpu"
 
     logger.info("Setting up BPR-Dataset and MF-Model")
-    # dataset = BPRDataset(train_df, n_items, n_negatives=5) ##old
-    # loader = DataLoader(dataset, batch_size=512, shuffle=True)
-
-    # model = MF(n_users, n_items, dim=256).to(device)
-    # opt = torch.optim.Adam(model.parameters(), lr=1e-3)
-
     dataset = BPRDataset(train_df, valid_items)
     loader = DataLoader(dataset, batch_size=1024, shuffle=True)
 
