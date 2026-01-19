@@ -204,13 +204,6 @@ def baseline(logger):
     logger.info(f"Starting RUN {run_number}")
 
     # Settings:
-    # patience = 15 ##old
-    # best_ndcg = -1
-    # best_recall = -1
-    # last_loss = 1
-    # epochs_no_improve = 0
-    # max_epochs = 50
-    # total_epochs = 50
     eval_every = 5
     patience = 10          
     no_improve = 0
@@ -219,65 +212,6 @@ def baseline(logger):
     max_epochs = 500
 
     logger.info("Starting Training:")
-    # for epoch in range(1, max_epochs + 1): ##old
-    #     model.train()
-    #     total_loss = 0
-
-    #     for user, pos, neg in loader:
-    #         users = user.view(-1).to(device)
-    #         pos_items = pos.view(-1).to(device)
-    #         neg_items = neg.view(-1).to(device)
-
-    #         opt.zero_grad()
-    #         pos_scores = model(users, pos_items)
-    #         neg_scores = model(users, neg_items)
-
-    #         #loss = bpr_loss(pos_scores, neg_scores) ##old
-            
-    #         loss = bpr_loss(
-    #             pos_scores,
-    #             neg_scores,
-    #             model.user_emb(users),
-    #             model.item_emb(pos_items),
-    #             model.item_emb(neg_items),
-    #             lambda_reg
-    #         )
-    #         loss.backward()
-    #         opt.step()
-
-    #         total_loss += loss.item()
-
-    #     avg_loss = total_loss / len(loader)
-
-    #     recall, ndcg = evaluate_model(model, train_df, test_df, n_items, device=device, k=20)
-
-    #     last_loss = avg_loss
-
-    #     if recall > best_recall:
-    #         best_recall = recall
-
-    #     save_epoch_result(run_number, epoch, avg_loss, recall, ndcg)
-
-    #     logger.info(f"Epoch {epoch:02d} | Loss={avg_loss:.4f} | Recall@10={recall:.4f} | NDCG@10={ndcg:.4f}")
-
-    #     if ndcg > best_ndcg:
-    #         best_ndcg = ndcg
-    #         epochs_no_improve = 0
-    #     else:
-    #         epochs_no_improve += 1
-
-    #     if epochs_no_improve >= patience:
-    #         logger.info(f"\nEarly stopping triggered at epoch {epoch}")
-    #         total_epochs = epoch
-    #         break
-
-    # save_run_result(run_number, total_epochs, last_loss, best_recall, best_ndcg)
-    # logger.info(f"FINAL RESULTS: Run_Num - {run_number}, Best Recall@10 - {best_recall:.4f}, Best NDCG@10:   {best_ndcg:.4f}")
-    # print("\n======= FINAL RESULTS =======")
-    # print(f"Best NDCG@10:   {best_ndcg:.4f}")
-    # print(f"Best Recall@10: {best_recall:.4f}")
-    # print(f"Run number:     {run_number}")
-
     for epoch in range(1, max_epochs + 1):
         model.train()
         total_loss = 0.0
