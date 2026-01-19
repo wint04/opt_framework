@@ -1,301 +1,751 @@
 locationID,location,genre,sustainableScore
-1,Krakow Center,Nightlife|Shopping|Beach,3
-2,Bordeaux New District,History|Budget,4
-3,Geneva Old Town,History,8
-4,Dresden Center,Party|Relaxation,6
-5,Brno Downtown,Romantic,8
-6,Munich Valley,Eco-Tourism|Beach,1
-7,Granada,History|Beach|Great Food,8
-8,Bordeaux Center,Nightlife|Romantic,4
-9,Ghent Old Town,Relaxation|Party,1
-10,Naples Valley,Culture,8
-11,Bordeaux Downtown,Winter Sports,4
-12,Brussels Downtown,History,6
-13,Seville Old Town,Budget|Adventure,8
-14,Toledo Valley,Relaxation|Budget|Wellness,4
-15,Vienna,History,3
-16,Zagreb Suburb,Winter Sports,9
-17,Debrecen Hills,Nightlife|Winter Sports,3
-18,Birmingham New District,Great Food,9
-19,Hanover Old Town,Shopping|Beach|Culture,2
-20,Zagreb Bay,Hiking|Nature|Great Food,2
-21,Cologne Center,Culture,2
-22,Cambridge Center,Beach,6
-23,Liverpool Bay,Nature|Adventure,3
-24,Reykjavik New District,Beach|Romantic|Nature,9
-25,Athens,Romantic|Shopping|Family Friendly,4
-26,Sofia Riverside,Adventure,1
-27,Verona Center,Relaxation|Winter Sports,4
-28,Copenhagen New District,Hiking|Party|Family Friendly,1
-29,Luxembourg Valley,Party|Luxury|Family Friendly,5
-30,Vaduz Bay,Beach|Luxury,4
-31,Oslo Old Town,History|Eco-Tourism,8
-32,Szeged Center,Adventure|Great Food|Nature,8
-33,Toulouse Old Town,Family Friendly|Luxury|Eco-Tourism,7
-34,Sarajevo New District,Culture|Hiking,3
-35,Berlin Old Town,Eco-Tourism|Nightlife|Hiking,1
-36,Vaduz Center,Great Food,1
-37,Cambridge New District,Wellness,3
-38,Zaragoza Bay,Budget|Beach,6
-39,Amsterdam Bay,Nightlife|Shopping,7
-40,Liverpool Old Town,Family Friendly|Nightlife,6
-41,Prague New District,Hiking,6
-42,Debrecen Center,Relaxation|Romantic|Nightlife,6
-43,Reykjavik Suburb,Party,3
-44,Verona Old Town,Wellness|Winter Sports|Shopping,6
-45,Amsterdam Riverside,Relaxation,8
-46,Krakow Downtown,Nightlife|Winter Sports|Budget,2
-47,Bruges Bay,Nature,5
-48,Monaco,Great Food|Winter Sports,1
-49,Liege,Relaxation,1
-50,Athens Bay,Nature|Relaxation|History,5
-51,Barcelona New District,Budget,3
-52,Strasbourg Old Town,Beach,4
-53,Gothenburg Bay,Shopping,3
-54,Ghent Riverside,Budget|Party,1
-55,Madrid Riverside,Shopping,1
-56,Leipzig New District,Adventure|Hiking,5
-57,Dresden Old Town,Winter Sports|Budget,6
-58,Plovdiv Downtown,Winter Sports,3
-59,Verona New District,Winter Sports,9
-60,Plovdiv Valley,Eco-Tourism,5
-61,Granada Valley,Beach|Wellness|Adventure,8
-62,Barcelona Bay,Great Food,1
-63,Bruges Suburb,Nature|Nightlife,5
-64,Turin Riverside,Shopping,3
-65,Munich,Eco-Tourism|Nature|Shopping,1
-66,Hanover Suburb,Shopping,4
-67,Lisbon Hills,Relaxation|Beach|Great Food,5
-68,Tampere Center,Luxury|Nature|History,7
-69,Oxford Hills,Nature,1
-70,Tampere Riverside,Luxury|Hiking,3
-71,Genoa New District,Shopping|Wellness|Hiking,2
-72,Copenhagen,Nightlife,9
-73,Ostrava Center,Eco-Tourism,10
-74,Ostrava Downtown,Budget|Hiking,6
-75,Belgrade New District,Relaxation|Winter Sports|Luxury,10
-76,Sarajevo Bay,Winter Sports|Nature|Family Friendly,3
-77,Frankfurt New District,Adventure,8
-78,Malaga Suburb,Budget,8
-79,Zaragoza,Family Friendly|Party,2
-80,Cluj-Napoca New District,Adventure|Eco-Tourism,6
-81,Naples Suburb,Shopping|Winter Sports|Luxury,7
-82,Naples Center,Family Friendly|Adventure|Luxury,2
-83,Warsaw New District,Nature,10
-84,Monaco Downtown,Hiking|Party|Luxury,2
-85,Reykjavik Old Town,Beach|Romantic,10
-86,Hanover Bay,Winter Sports|Culture,1
-87,Palermo Downtown,Culture,8
-88,Paris Valley,Eco-Tourism|Luxury,1
-89,Manchester Riverside,Romantic|Shopping,9
-90,Marseille Center,Family Friendly|Beach,6
-91,Bristol New District,Luxury|Shopping,7
-92,Zurich,Shopping,10
-93,Zurich Valley,Relaxation,7
-94,Berlin Center,Budget|Party|Culture,10
-95,Thessaloniki Center,Winter Sports|Shopping,3
-96,Zagreb Downtown,Family Friendly|Great Food|History,2
-97,Sarajevo Suburb,Shopping,9
-98,Dusseldorf Riverside,Great Food,8
-99,Copenhagen Suburb,Culture,10
-100,Bern Downtown,Romantic,7
-101,Reykjavik Hills,Romantic,9
-102,Ghent Downtown,Luxury,4
-103,Belgrade Old Town,Great Food,4
-104,Bucharest New District,Nature|Family Friendly,1
-105,Bilbao Downtown,Eco-Tourism|Nightlife|Nature,8
-106,Toledo Center,Wellness,3
-107,Strasbourg Bay,History|Relaxation,7
-108,Marseille Valley,Relaxation|Luxury,2
-109,Copenhagen Old Town,Nightlife|Luxury|Culture,2
-110,Helsinki Old Town,Family Friendly,7
-111,Paris Center,Adventure|Eco-Tourism|Winter Sports,6
-112,Szeged,Great Food,3
-113,Liege Center,Party|Nature,9
-114,Nice Bay,Party|Great Food,10
-115,Montpellier Downtown,Party|Beach,6
-116,Zurich New District,Nightlife|Relaxation,10
-117,Prague Riverside,Shopping|Luxury|Culture,10
-118,Dusseldorf Valley,Nature,6
-119,Oslo Riverside,Luxury,1
-120,Geneva Riverside,Luxury|Relaxation|Great Food,4
-121,Athens Hills,Nature,10
-122,Eindhoven Center,Winter Sports|Adventure,6
-123,Hamburg Hills,Nightlife,6
-124,Liverpool Hills,Family Friendly|Nature,5
-125,Valencia Riverside,Romantic|Winter Sports|Eco-Tourism,1
-126,Vaduz,Great Food,8
-127,Brno Center,Culture|Party|Luxury,5
-128,Lille Hills,Luxury,5
-129,Sofia Bay,Relaxation|Family Friendly,7
-130,Porto Center,Relaxation|Luxury|History,4
-131,Eindhoven Downtown,Winter Sports,6
-132,Toledo Suburb,Wellness|Shopping,4
-133,Granada Suburb,Relaxation|Great Food|Culture,3
-134,Vienna Riverside,Nightlife|Budget|Winter Sports,7
-135,Geneva Center,Beach,8
-136,Hamburg,Great Food,4
-137,Gdansk Downtown,Nature,2
-138,Munich Old Town,Beach|Winter Sports,10
-139,Rotterdam Hills,Culture,3
-140,Florence Riverside,Party|Shopping|Relaxation,1
-141,Ghent Hills,Winter Sports|Party|Nightlife,8
-142,Lille Suburb,Shopping,3
-143,Cambridge,Great Food,10
-144,Oxford New District,Shopping|Hiking|Nightlife,7
-145,Tirana Riverside,Budget|Eco-Tourism,10
-146,Salzburg Hills,Family Friendly,5
-147,Debrecen Downtown,Party,10
-148,Poznan Riverside,Budget|Nightlife|Shopping,5
-149,Innsbruck Old Town,Luxury,7
-150,Lille Valley,History|Culture,9
-151,Varna Downtown,Relaxation|Great Food|Budget,5
-152,Lille Bay,Winter Sports,1
-153,Lille,Budget|Family Friendly|History,10
-154,Bergen Riverside,Wellness,10
-155,Naples Downtown,Beach,1
-156,Amsterdam,Eco-Tourism,2
-157,Turin Center,Relaxation|Nightlife,6
-158,San Marino Suburb,Culture|Adventure,9
-159,Strasbourg Valley,Wellness|Hiking|Shopping,8
-160,Barcelona Center,Relaxation,5
-161,Gothenburg Old Town,Culture,1
-162,Bergen Valley,Adventure|Winter Sports,7
-163,Toulouse Valley,Eco-Tourism,5
-164,Berlin Hills,Romantic|Luxury,6
-165,Poznan Valley,Relaxation,7
-166,Gothenburg Downtown,Shopping|Family Friendly|Beach,3
-167,London New District,Nature,10
-168,Antwerp Bay,Party,3
-169,Madrid Suburb,Luxury|Beach,5
-170,Belgrade Center,Eco-Tourism,6
-171,Lyon Riverside,Nightlife,9
-172,Odense Valley,Great Food|Nature,5
-173,Hamburg Center,Family Friendly|Relaxation|Eco-Tourism,1
-174,Naples New District,Romantic|Shopping|Luxury,4
-175,Dusseldorf Bay,Wellness|Winter Sports,5
-176,Leeds New District,Nightlife|Shopping,10
-177,Luxembourg Downtown,Shopping|Nature,10
-178,Szeged New District,Relaxation|Romantic,5
-179,Aarhus Downtown,History|Adventure,7
-180,Lyon Downtown,Wellness|Romantic|Great Food,4
-181,Graz Center,Winter Sports|Nightlife|Budget,1
-182,Dresden New District,Wellness|Winter Sports,5
-183,Frankfurt Center,Beach,7
-184,Hanover New District,Luxury|Eco-Tourism,10
-185,Salzburg Valley,Shopping,10
-186,Antwerp New District,Romantic|Relaxation,6
-187,Naples Riverside,Eco-Tourism|Shopping,5
-188,Basel,Hiking|Budget|History,4
-189,Munich Hills,Relaxation,2
-190,Luxembourg New District,Budget,4
-191,Toulouse,Adventure|Nature|History,10
-192,Edinburgh Suburb,Nature|Nightlife|Culture,10
-193,Krakow New District,Budget|Shopping|History,3
-194,Copenhagen Hills,History|Romantic|Shopping,10
-195,Stockholm,Culture,1
-196,Budapest Suburb,Romantic,8
-197,Palermo,Wellness|Budget,5
-198,Luxembourg Bay,Family Friendly|Relaxation,4
-199,Bergen Downtown,Family Friendly|Wellness|Relaxation,8
-200,Leipzig Hills,Beach|Romantic|Nightlife,7
-201,Dusseldorf,Romantic|Great Food|Shopping,2
-202,Linz Bay,Winter Sports|Budget,1
-203,Lisbon,History|Great Food,4
-204,Ostrava Old Town,Budget|History,8
-205,Prague Center,Budget|Shopping,2
-206,Liverpool Downtown,Eco-Tourism|Culture,3
-207,Valencia Valley,Great Food|Nature,1
-208,Plovdiv Suburb,Luxury|Nature,1
-209,Zurich Suburb,Great Food|Nightlife|Family Friendly,3
-210,Porto Suburb,Family Friendly|Relaxation|Party,5
-211,Valencia,Luxury|Beach|Culture,3
-212,The Hague Bay,Budget|Culture|Luxury,1
-213,Tirana Hills,Hiking|Eco-Tourism,1
-214,Porto Old Town,Nightlife,8
-215,Lausanne Suburb,Romantic|Nature,10
-216,Tirana Center,Wellness,2
-217,Andorra la Vella Riverside,Nightlife|Party|Wellness,3
-218,Bruges Old Town,Party|Great Food,2
-219,Thessaloniki Riverside,History|Nature|Shopping,3
-220,Glasgow New District,Romantic|Nature,7
-221,Valletta Old Town,Relaxation|Winter Sports|Eco-Tourism,1
-222,Bruges,Winter Sports,10
-223,Poznan Old Town,Beach,8
-224,Vienna Center,Relaxation,10
-225,Glasgow Downtown,Luxury|Party,10
-226,Barcelona Downtown,Great Food,10
-227,Edinburgh,Relaxation|Hiking,2
-228,The Hague Valley,Luxury,3
-229,Bern,Nightlife,9
-230,Cologne Valley,Winter Sports|Relaxation,7
-231,Malaga Bay,Luxury|Adventure,4
-232,Malaga Valley,History,10
-233,Oxford Valley,Shopping|Family Friendly,5
-234,Eindhoven New District,Nature,2
-235,Toulouse Hills,History|Hiking,8
-236,Paris Downtown,Luxury|Eco-Tourism|Beach,4
-237,Athens Downtown,History|Winter Sports|Beach,9
-238,Bristol Hills,Culture|Shopping|Luxury,5
-239,Odense Bay,Nature|Hiking|Eco-Tourism,9
-240,Poznan Center,Adventure|Winter Sports|Romantic,4
-241,Prague Hills,Family Friendly,10
-242,Manchester Hills,Culture|Luxury|Relaxation,5
-243,Debrecen New District,Culture|Hiking|Romantic,9
-244,Eindhoven Hills,Great Food|Luxury|Budget,8
-245,Brno Suburb,Nightlife|Party|Adventure,3
-246,Aarhus Valley,Romantic|Hiking,1
-247,Graz Hills,Wellness,3
-248,Graz New District,Wellness|Winter Sports|Party,4
-249,Antwerp Hills,Winter Sports|Shopping|Luxury,2
-250,Tirana Valley,Budget|Family Friendly|Relaxation,1
-251,Reykjavik Bay,Great Food,7
-252,San Sebastian Riverside,Romantic|Nature,8
-253,Bilbao Old Town,History,7
-254,Lisbon Suburb,Eco-Tourism|Hiking,5
-255,Salzburg Downtown,Great Food|History|Beach,1
-256,Edinburgh Center,Winter Sports|Family Friendly|Relaxation,7
-257,Thessaloniki Old Town,Hiking,7
-258,Brno New District,Winter Sports,9
-259,Leipzig,History|Hiking,3
-260,Rome Valley,Family Friendly|Nature,9
-261,San Marino Center,Shopping,1
-262,Zaragoza Hills,Beach|Budget,1
-263,Warsaw Valley,Nature,4
-264,Venice Hills,Great Food|Relaxation,9
-265,Geneva Suburb,Luxury,6
-266,Gdansk,Nightlife,3
-267,Ljubljana Hills,Family Friendly,1
-268,Porto Downtown,Romantic|Culture,4
-269,San Sebastian,Culture|Luxury,9
-270,Stockholm Old Town,Shopping|Family Friendly,3
-271,Zaragoza Suburb,Family Friendly,9
-272,Porto Riverside,Nature|Romantic,7
-273,Prague Downtown,History|Relaxation,4
-274,Stockholm Valley,Hiking,3
-275,London Riverside,Eco-Tourism|Nightlife|Romantic,10
-276,Granada Downtown,Nightlife,5
-277,Plovdiv Riverside,Family Friendly|Shopping,5
-278,Toledo New District,Nightlife,3
-279,Monaco New District,Winter Sports|Culture|Hiking,9
-280,Sarajevo Downtown,Adventure,4
-281,Florence Old Town,Relaxation|Eco-Tourism,5
-282,Montpellier New District,Nature|Hiking|Family Friendly,4
-283,Edinburgh Bay,Hiking|Eco-Tourism,5
-284,Palermo Center,Culture|History|Winter Sports,7
-285,Dresden Suburb,Adventure|Family Friendly|Relaxation,9
-286,Liege Hills,Great Food,7
-287,Szeged Old Town,Adventure,5
-288,Strasbourg Hills,Beach|Culture,10
-289,Valencia Bay,Budget,10
-290,Palermo Riverside,Nature,7
-291,Seville,Romantic|Adventure|Great Food,10
-292,Debrecen,Eco-Tourism,5
-293,Andorra la Vella Valley,Adventure|Eco-Tourism|Nature,3
-294,Cambridge Riverside,Budget|Romantic|Beach,7
-295,Paris Bay,Winter Sports|Romantic|Wellness,2
-296,Andorra la Vella Hills,Eco-Tourism|Winter Sports,9
-297,Verona Downtown,Party|Family Friendly,10
-298,Porto Valley,Beach|Romantic,10
-299,Bruges Riverside,Beach|Hiking|Nature,1
-300,Bruges New District,Budget|Beach,6
+1,Location_1,Luxury,4
+2,Location_2,Eco,5
+3,Location_3,Wellness,8
+4,Location_4,Luxury,6
+5,Location_5,Luxury,4
+6,Location_6,Eco,7
+7,Location_7,Eco,8
+8,Location_8,Budget,2
+9,Location_9,Nature,7
+10,Location_10,Party,2
+11,Location_11,Party,2
+12,Location_12,Luxury,8
+13,Location_13,Adventure,2
+14,Location_14,Budget,9
+15,Location_15,Luxury,1
+16,Location_16,Culture,9
+17,Location_17,Wellness,1
+18,Location_18,Eco,10
+19,Location_19,Nature,10
+20,Location_20,History,2
+21,Location_21,Eco,6
+22,Location_22,Culture,6
+23,Location_23,Adventure,1
+24,Location_24,Food,7
+25,Location_25,Food,8
+26,Location_26,Shopping,2
+27,Location_27,Culture,8
+28,Location_28,Shopping,9
+29,Location_29,Luxury,6
+30,Location_30,History,5
+31,Location_31,Beach,9
+32,Location_32,Eco,9
+33,Location_33,Beach,1
+34,Location_34,Adventure,3
+35,Location_35,Luxury,9
+36,Location_36,Party,2
+37,Location_37,Eco,4
+38,Location_38,Shopping,4
+39,Location_39,Party,2
+40,Location_40,Nature,3
+41,Location_41,History,3
+42,Location_42,History,1
+43,Location_43,Food,6
+44,Location_44,Budget,8
+45,Location_45,Eco,3
+46,Location_46,Shopping,5
+47,Location_47,Adventure,1
+48,Location_48,Beach,10
+49,Location_49,Adventure,7
+50,Location_50,Party,10
+51,Location_51,Party,1
+52,Location_52,Culture,9
+53,Location_53,Nature,8
+54,Location_54,Eco,7
+55,Location_55,History,10
+56,Location_56,Wellness,7
+57,Location_57,Shopping,5
+58,Location_58,Adventure,5
+59,Location_59,Shopping,5
+60,Location_60,Party,1
+61,Location_61,Budget,8
+62,Location_62,Food,1
+63,Location_63,Beach,4
+64,Location_64,Nature,9
+65,Location_65,Budget,9
+66,Location_66,Nature,5
+67,Location_67,Culture,4
+68,Location_68,Wellness,3
+69,Location_69,Party,3
+70,Location_70,Food,5
+71,Location_71,Eco,10
+72,Location_72,Budget,1
+73,Location_73,Nature,5
+74,Location_74,History,6
+75,Location_75,Culture,7
+76,Location_76,History,9
+77,Location_77,Food,3
+78,Location_78,Eco,2
+79,Location_79,Eco,3
+80,Location_80,Budget,9
+81,Location_81,Shopping,7
+82,Location_82,Culture,9
+83,Location_83,Eco,2
+84,Location_84,Eco,5
+85,Location_85,Budget,4
+86,Location_86,Party,2
+87,Location_87,Luxury,9
+88,Location_88,Culture,9
+89,Location_89,History,6
+90,Location_90,Food,6
+91,Location_91,Eco,8
+92,Location_92,Eco,6
+93,Location_93,Wellness,1
+94,Location_94,Party,4
+95,Location_95,Eco,7
+96,Location_96,Luxury,2
+97,Location_97,Wellness,9
+98,Location_98,Beach,8
+99,Location_99,Party,8
+100,Location_100,Food,7
+101,Location_101,Nature,4
+102,Location_102,Culture,2
+103,Location_103,Budget,3
+104,Location_104,Food,6
+105,Location_105,Culture,5
+106,Location_106,Wellness,8
+107,Location_107,Shopping,6
+108,Location_108,Budget,6
+109,Location_109,Adventure,1
+110,Location_110,History,4
+111,Location_111,Beach,5
+112,Location_112,Party,3
+113,Location_113,Eco,9
+114,Location_114,Shopping,1
+115,Location_115,Shopping,6
+116,Location_116,Food,6
+117,Location_117,Beach,10
+118,Location_118,Nature,5
+119,Location_119,Culture,5
+120,Location_120,Culture,10
+121,Location_121,Food,5
+122,Location_122,Luxury,6
+123,Location_123,Luxury,8
+124,Location_124,Eco,2
+125,Location_125,Adventure,6
+126,Location_126,History,1
+127,Location_127,Budget,4
+128,Location_128,Nature,10
+129,Location_129,Eco,3
+130,Location_130,Beach,9
+131,Location_131,Luxury,3
+132,Location_132,Adventure,6
+133,Location_133,Adventure,1
+134,Location_134,Food,6
+135,Location_135,Nature,4
+136,Location_136,Wellness,8
+137,Location_137,Budget,9
+138,Location_138,History,4
+139,Location_139,Party,10
+140,Location_140,Food,10
+141,Location_141,Budget,6
+142,Location_142,Party,1
+143,Location_143,Party,4
+144,Location_144,Nature,7
+145,Location_145,Nature,1
+146,Location_146,Eco,8
+147,Location_147,Beach,10
+148,Location_148,Adventure,6
+149,Location_149,Budget,5
+150,Location_150,Food,10
+151,Location_151,Eco,9
+152,Location_152,Culture,2
+153,Location_153,Food,5
+154,Location_154,Beach,6
+155,Location_155,History,7
+156,Location_156,Shopping,5
+157,Location_157,Shopping,9
+158,Location_158,Adventure,1
+159,Location_159,Shopping,7
+160,Location_160,Shopping,10
+161,Location_161,Culture,7
+162,Location_162,Luxury,4
+163,Location_163,History,9
+164,Location_164,Nature,5
+165,Location_165,Party,4
+166,Location_166,Luxury,7
+167,Location_167,Food,4
+168,Location_168,Food,3
+169,Location_169,Shopping,9
+170,Location_170,Nature,8
+171,Location_171,Beach,1
+172,Location_172,Budget,7
+173,Location_173,Luxury,9
+174,Location_174,Luxury,8
+175,Location_175,Wellness,8
+176,Location_176,History,6
+177,Location_177,Adventure,4
+178,Location_178,History,8
+179,Location_179,Budget,3
+180,Location_180,Food,9
+181,Location_181,Food,2
+182,Location_182,Food,2
+183,Location_183,Wellness,7
+184,Location_184,Food,10
+185,Location_185,Budget,4
+186,Location_186,Eco,10
+187,Location_187,Nature,8
+188,Location_188,Adventure,9
+189,Location_189,Budget,7
+190,Location_190,Shopping,5
+191,Location_191,Eco,8
+192,Location_192,Adventure,4
+193,Location_193,Budget,2
+194,Location_194,Eco,6
+195,Location_195,Food,9
+196,Location_196,Nature,1
+197,Location_197,Luxury,10
+198,Location_198,History,7
+199,Location_199,Party,10
+200,Location_200,Nature,9
+201,Location_201,Luxury,10
+202,Location_202,Beach,9
+203,Location_203,Budget,10
+204,Location_204,Beach,3
+205,Location_205,Luxury,5
+206,Location_206,Nature,8
+207,Location_207,Budget,8
+208,Location_208,Shopping,4
+209,Location_209,Party,1
+210,Location_210,Food,1
+211,Location_211,Budget,4
+212,Location_212,Shopping,6
+213,Location_213,Budget,8
+214,Location_214,Nature,6
+215,Location_215,Shopping,9
+216,Location_216,Nature,9
+217,Location_217,Eco,2
+218,Location_218,Luxury,10
+219,Location_219,Culture,1
+220,Location_220,Budget,2
+221,Location_221,History,5
+222,Location_222,Budget,4
+223,Location_223,Luxury,4
+224,Location_224,Adventure,9
+225,Location_225,Beach,8
+226,Location_226,Eco,6
+227,Location_227,Food,1
+228,Location_228,Shopping,2
+229,Location_229,Culture,6
+230,Location_230,Party,2
+231,Location_231,Party,10
+232,Location_232,Party,5
+233,Location_233,Nature,5
+234,Location_234,Party,6
+235,Location_235,Food,6
+236,Location_236,Eco,6
+237,Location_237,Beach,2
+238,Location_238,Party,10
+239,Location_239,Budget,3
+240,Location_240,Budget,6
+241,Location_241,Nature,8
+242,Location_242,Food,1
+243,Location_243,Beach,1
+244,Location_244,Culture,2
+245,Location_245,Luxury,6
+246,Location_246,Beach,9
+247,Location_247,Luxury,4
+248,Location_248,Adventure,3
+249,Location_249,Luxury,8
+250,Location_250,Eco,10
+251,Location_251,History,9
+252,Location_252,Eco,5
+253,Location_253,Budget,9
+254,Location_254,Food,2
+255,Location_255,Wellness,3
+256,Location_256,Nature,7
+257,Location_257,History,7
+258,Location_258,Luxury,6
+259,Location_259,Party,6
+260,Location_260,Food,2
+261,Location_261,History,10
+262,Location_262,Nature,6
+263,Location_263,Budget,4
+264,Location_264,Food,3
+265,Location_265,Nature,2
+266,Location_266,Adventure,1
+267,Location_267,Adventure,5
+268,Location_268,Eco,2
+269,Location_269,Eco,2
+270,Location_270,Nature,7
+271,Location_271,History,8
+272,Location_272,Eco,10
+273,Location_273,Food,8
+274,Location_274,History,4
+275,Location_275,Eco,1
+276,Location_276,Culture,7
+277,Location_277,Luxury,1
+278,Location_278,Culture,4
+279,Location_279,Shopping,8
+280,Location_280,Adventure,2
+281,Location_281,Budget,6
+282,Location_282,Beach,6
+283,Location_283,Luxury,9
+284,Location_284,Adventure,5
+285,Location_285,History,10
+286,Location_286,History,4
+287,Location_287,History,5
+288,Location_288,Budget,10
+289,Location_289,Culture,5
+290,Location_290,Beach,8
+291,Location_291,Eco,10
+292,Location_292,History,8
+293,Location_293,Wellness,2
+294,Location_294,Shopping,7
+295,Location_295,Luxury,8
+296,Location_296,Food,6
+297,Location_297,Eco,5
+298,Location_298,Wellness,9
+299,Location_299,Beach,3
+300,Location_300,Budget,10
+301,Location_301,Beach,4
+302,Location_302,Food,9
+303,Location_303,Luxury,6
+304,Location_304,Food,8
+305,Location_305,Nature,7
+306,Location_306,Luxury,2
+307,Location_307,Beach,3
+308,Location_308,History,1
+309,Location_309,Beach,9
+310,Location_310,Beach,7
+311,Location_311,Luxury,1
+312,Location_312,Shopping,3
+313,Location_313,Nature,4
+314,Location_314,Eco,4
+315,Location_315,Beach,5
+316,Location_316,Wellness,3
+317,Location_317,Adventure,3
+318,Location_318,Party,1
+319,Location_319,Party,7
+320,Location_320,Beach,10
+321,Location_321,Wellness,1
+322,Location_322,Shopping,2
+323,Location_323,History,4
+324,Location_324,Budget,4
+325,Location_325,Budget,5
+326,Location_326,Luxury,2
+327,Location_327,Party,4
+328,Location_328,Beach,1
+329,Location_329,Budget,2
+330,Location_330,Beach,1
+331,Location_331,Luxury,10
+332,Location_332,Party,10
+333,Location_333,Food,4
+334,Location_334,Shopping,4
+335,Location_335,Adventure,7
+336,Location_336,Adventure,10
+337,Location_337,Budget,9
+338,Location_338,Adventure,9
+339,Location_339,Shopping,5
+340,Location_340,Food,10
+341,Location_341,Shopping,1
+342,Location_342,Beach,1
+343,Location_343,Luxury,6
+344,Location_344,Eco,2
+345,Location_345,Food,8
+346,Location_346,Eco,9
+347,Location_347,Luxury,4
+348,Location_348,Luxury,5
+349,Location_349,Party,8
+350,Location_350,Eco,3
+351,Location_351,Beach,5
+352,Location_352,Wellness,3
+353,Location_353,Adventure,10
+354,Location_354,Eco,3
+355,Location_355,Wellness,3
+356,Location_356,Party,7
+357,Location_357,Luxury,7
+358,Location_358,Budget,7
+359,Location_359,Shopping,10
+360,Location_360,Adventure,8
+361,Location_361,Adventure,5
+362,Location_362,Beach,5
+363,Location_363,Nature,4
+364,Location_364,Culture,7
+365,Location_365,Culture,10
+366,Location_366,Culture,4
+367,Location_367,Nature,2
+368,Location_368,Beach,4
+369,Location_369,Nature,8
+370,Location_370,Culture,9
+371,Location_371,Party,3
+372,Location_372,Food,7
+373,Location_373,Eco,9
+374,Location_374,Luxury,4
+375,Location_375,Nature,10
+376,Location_376,Beach,3
+377,Location_377,Beach,5
+378,Location_378,Eco,1
+379,Location_379,Wellness,3
+380,Location_380,Food,8
+381,Location_381,Budget,8
+382,Location_382,Adventure,4
+383,Location_383,Culture,2
+384,Location_384,Budget,8
+385,Location_385,Wellness,8
+386,Location_386,Culture,10
+387,Location_387,Food,4
+388,Location_388,Shopping,3
+389,Location_389,Wellness,2
+390,Location_390,Culture,9
+391,Location_391,Food,1
+392,Location_392,History,7
+393,Location_393,Budget,5
+394,Location_394,Budget,8
+395,Location_395,Adventure,4
+396,Location_396,Eco,7
+397,Location_397,Food,5
+398,Location_398,Nature,5
+399,Location_399,History,9
+400,Location_400,Shopping,9
+401,Location_401,Party,9
+402,Location_402,Culture,6
+403,Location_403,History,6
+404,Location_404,Food,5
+405,Location_405,Luxury,9
+406,Location_406,Culture,10
+407,Location_407,Beach,8
+408,Location_408,Budget,7
+409,Location_409,Eco,7
+410,Location_410,Food,6
+411,Location_411,Shopping,5
+412,Location_412,Beach,4
+413,Location_413,Adventure,3
+414,Location_414,Wellness,3
+415,Location_415,Party,6
+416,Location_416,Party,4
+417,Location_417,Beach,6
+418,Location_418,Budget,3
+419,Location_419,Adventure,4
+420,Location_420,Luxury,9
+421,Location_421,Budget,5
+422,Location_422,History,7
+423,Location_423,Eco,10
+424,Location_424,Party,2
+425,Location_425,History,5
+426,Location_426,Shopping,9
+427,Location_427,Culture,3
+428,Location_428,Nature,9
+429,Location_429,Food,6
+430,Location_430,Adventure,4
+431,Location_431,Budget,7
+432,Location_432,Party,8
+433,Location_433,History,6
+434,Location_434,Wellness,5
+435,Location_435,Eco,6
+436,Location_436,Eco,5
+437,Location_437,Culture,8
+438,Location_438,Food,1
+439,Location_439,Food,7
+440,Location_440,Eco,10
+441,Location_441,Eco,10
+442,Location_442,Budget,2
+443,Location_443,Adventure,9
+444,Location_444,Luxury,1
+445,Location_445,Shopping,10
+446,Location_446,Wellness,6
+447,Location_447,Shopping,9
+448,Location_448,Budget,1
+449,Location_449,History,4
+450,Location_450,Nature,4
+451,Location_451,Eco,9
+452,Location_452,Beach,5
+453,Location_453,Luxury,5
+454,Location_454,Adventure,6
+455,Location_455,Culture,1
+456,Location_456,Luxury,1
+457,Location_457,Eco,9
+458,Location_458,Party,3
+459,Location_459,Adventure,4
+460,Location_460,Nature,1
+461,Location_461,Party,9
+462,Location_462,Luxury,8
+463,Location_463,Beach,2
+464,Location_464,Beach,8
+465,Location_465,Nature,7
+466,Location_466,Food,6
+467,Location_467,Wellness,1
+468,Location_468,Eco,7
+469,Location_469,Culture,10
+470,Location_470,Eco,7
+471,Location_471,Food,9
+472,Location_472,Shopping,1
+473,Location_473,Shopping,2
+474,Location_474,Shopping,9
+475,Location_475,Beach,9
+476,Location_476,Beach,6
+477,Location_477,History,6
+478,Location_478,Party,4
+479,Location_479,Luxury,4
+480,Location_480,Culture,5
+481,Location_481,Nature,3
+482,Location_482,Luxury,1
+483,Location_483,Eco,1
+484,Location_484,History,7
+485,Location_485,Beach,1
+486,Location_486,Nature,1
+487,Location_487,Beach,3
+488,Location_488,Culture,10
+489,Location_489,Party,4
+490,Location_490,Luxury,4
+491,Location_491,Luxury,2
+492,Location_492,Shopping,1
+493,Location_493,Food,3
+494,Location_494,Shopping,4
+495,Location_495,Nature,3
+496,Location_496,Wellness,8
+497,Location_497,Shopping,10
+498,Location_498,History,1
+499,Location_499,Shopping,2
+500,Location_500,Shopping,7
+501,Location_501,Wellness,4
+502,Location_502,Food,8
+503,Location_503,Culture,3
+504,Location_504,History,6
+505,Location_505,Shopping,9
+506,Location_506,Party,1
+507,Location_507,Wellness,1
+508,Location_508,Party,8
+509,Location_509,Wellness,3
+510,Location_510,Party,5
+511,Location_511,Wellness,1
+512,Location_512,Eco,5
+513,Location_513,Party,6
+514,Location_514,Food,8
+515,Location_515,Adventure,3
+516,Location_516,History,3
+517,Location_517,Nature,10
+518,Location_518,Culture,9
+519,Location_519,Eco,4
+520,Location_520,Budget,4
+521,Location_521,Beach,7
+522,Location_522,Shopping,2
+523,Location_523,Nature,8
+524,Location_524,Beach,6
+525,Location_525,History,3
+526,Location_526,Nature,9
+527,Location_527,Party,5
+528,Location_528,Party,8
+529,Location_529,Budget,7
+530,Location_530,Beach,8
+531,Location_531,Culture,7
+532,Location_532,History,3
+533,Location_533,Party,2
+534,Location_534,Shopping,7
+535,Location_535,Adventure,3
+536,Location_536,Food,3
+537,Location_537,Food,2
+538,Location_538,Wellness,4
+539,Location_539,Culture,8
+540,Location_540,Food,1
+541,Location_541,Wellness,1
+542,Location_542,Beach,5
+543,Location_543,Party,5
+544,Location_544,Eco,1
+545,Location_545,Party,6
+546,Location_546,Eco,1
+547,Location_547,Shopping,5
+548,Location_548,Adventure,9
+549,Location_549,Nature,5
+550,Location_550,Food,6
+551,Location_551,Beach,8
+552,Location_552,Eco,1
+553,Location_553,Luxury,2
+554,Location_554,Food,9
+555,Location_555,Culture,3
+556,Location_556,Shopping,6
+557,Location_557,Nature,5
+558,Location_558,Food,2
+559,Location_559,Beach,7
+560,Location_560,Food,4
+561,Location_561,Eco,1
+562,Location_562,Culture,4
+563,Location_563,Luxury,6
+564,Location_564,History,7
+565,Location_565,Budget,7
+566,Location_566,Luxury,7
+567,Location_567,Wellness,3
+568,Location_568,Food,6
+569,Location_569,Party,8
+570,Location_570,Adventure,4
+571,Location_571,Party,8
+572,Location_572,Luxury,2
+573,Location_573,Eco,10
+574,Location_574,Party,9
+575,Location_575,Beach,9
+576,Location_576,Party,8
+577,Location_577,Nature,10
+578,Location_578,History,10
+579,Location_579,Food,1
+580,Location_580,Shopping,2
+581,Location_581,Party,6
+582,Location_582,Culture,10
+583,Location_583,Shopping,5
+584,Location_584,History,9
+585,Location_585,Eco,5
+586,Location_586,History,2
+587,Location_587,Party,10
+588,Location_588,History,4
+589,Location_589,Shopping,9
+590,Location_590,Adventure,1
+591,Location_591,Eco,1
+592,Location_592,Party,7
+593,Location_593,Beach,3
+594,Location_594,Luxury,10
+595,Location_595,Nature,2
+596,Location_596,Budget,9
+597,Location_597,Wellness,3
+598,Location_598,Eco,2
+599,Location_599,History,8
+600,Location_600,Beach,10
+601,Location_601,Food,6
+602,Location_602,Food,6
+603,Location_603,Wellness,10
+604,Location_604,Eco,7
+605,Location_605,Eco,7
+606,Location_606,Nature,6
+607,Location_607,History,4
+608,Location_608,Adventure,9
+609,Location_609,Wellness,6
+610,Location_610,Nature,4
+611,Location_611,History,3
+612,Location_612,Shopping,4
+613,Location_613,Beach,3
+614,Location_614,Luxury,2
+615,Location_615,Adventure,5
+616,Location_616,Shopping,2
+617,Location_617,Shopping,6
+618,Location_618,Budget,3
+619,Location_619,Food,6
+620,Location_620,Culture,10
+621,Location_621,Beach,9
+622,Location_622,Food,1
+623,Location_623,Party,6
+624,Location_624,Shopping,9
+625,Location_625,Culture,4
+626,Location_626,Eco,2
+627,Location_627,Food,4
+628,Location_628,Nature,1
+629,Location_629,Adventure,3
+630,Location_630,Food,10
+631,Location_631,Budget,9
+632,Location_632,Luxury,10
+633,Location_633,Nature,5
+634,Location_634,Beach,6
+635,Location_635,Beach,3
+636,Location_636,Beach,5
+637,Location_637,Beach,8
+638,Location_638,Luxury,6
+639,Location_639,Food,4
+640,Location_640,History,2
+641,Location_641,Food,9
+642,Location_642,Shopping,1
+643,Location_643,Party,1
+644,Location_644,Adventure,4
+645,Location_645,Culture,7
+646,Location_646,History,1
+647,Location_647,History,9
+648,Location_648,Shopping,4
+649,Location_649,Food,3
+650,Location_650,History,1
+651,Location_651,Wellness,10
+652,Location_652,Wellness,4
+653,Location_653,Party,9
+654,Location_654,Eco,10
+655,Location_655,Culture,6
+656,Location_656,Budget,6
+657,Location_657,Luxury,1
+658,Location_658,Food,10
+659,Location_659,Luxury,2
+660,Location_660,Budget,6
+661,Location_661,Food,2
+662,Location_662,Food,3
+663,Location_663,Culture,4
+664,Location_664,Luxury,5
+665,Location_665,Wellness,9
+666,Location_666,Beach,4
+667,Location_667,Luxury,9
+668,Location_668,Adventure,10
+669,Location_669,Adventure,3
+670,Location_670,Food,8
+671,Location_671,Beach,1
+672,Location_672,Nature,9
+673,Location_673,Budget,9
+674,Location_674,Party,10
+675,Location_675,Beach,2
+676,Location_676,Party,4
+677,Location_677,Luxury,8
+678,Location_678,Luxury,7
+679,Location_679,Party,1
+680,Location_680,Eco,5
+681,Location_681,Budget,7
+682,Location_682,Beach,4
+683,Location_683,Nature,1
+684,Location_684,Food,9
+685,Location_685,Culture,5
+686,Location_686,Luxury,2
+687,Location_687,Adventure,8
+688,Location_688,Budget,2
+689,Location_689,Culture,3
+690,Location_690,Nature,10
+691,Location_691,History,1
+692,Location_692,Shopping,2
+693,Location_693,Food,7
+694,Location_694,Luxury,10
+695,Location_695,Food,2
+696,Location_696,Eco,6
+697,Location_697,Culture,3
+698,Location_698,Food,4
+699,Location_699,Shopping,8
+700,Location_700,History,3
+701,Location_701,Culture,10
+702,Location_702,Luxury,6
+703,Location_703,Beach,1
+704,Location_704,Adventure,7
+705,Location_705,Culture,8
+706,Location_706,Wellness,8
+707,Location_707,Eco,3
+708,Location_708,History,10
+709,Location_709,Eco,1
+710,Location_710,Culture,9
+711,Location_711,Culture,6
+712,Location_712,Wellness,9
+713,Location_713,Luxury,7
+714,Location_714,Eco,1
+715,Location_715,Culture,1
+716,Location_716,Adventure,6
+717,Location_717,Food,5
+718,Location_718,Luxury,9
+719,Location_719,Adventure,2
+720,Location_720,Luxury,8
+721,Location_721,Adventure,5
+722,Location_722,Shopping,2
+723,Location_723,History,10
+724,Location_724,Adventure,6
+725,Location_725,Party,10
+726,Location_726,Adventure,8
+727,Location_727,Beach,4
+728,Location_728,Beach,2
+729,Location_729,Budget,5
+730,Location_730,Party,2
+731,Location_731,Party,2
+732,Location_732,Food,6
+733,Location_733,Party,10
+734,Location_734,Food,9
+735,Location_735,Budget,4
+736,Location_736,Budget,6
+737,Location_737,History,7
+738,Location_738,Beach,6
+739,Location_739,Adventure,8
+740,Location_740,Adventure,4
+741,Location_741,Wellness,1
+742,Location_742,Wellness,7
+743,Location_743,Nature,3
+744,Location_744,Luxury,6
+745,Location_745,History,2
+746,Location_746,Nature,9
+747,Location_747,Nature,1
+748,Location_748,Culture,6
+749,Location_749,Culture,6
+750,Location_750,Eco,5

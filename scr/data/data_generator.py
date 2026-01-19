@@ -2,18 +2,29 @@ import pandas as pd
 import numpy as np
 import random
 import os
+from collections import defaultdict
 
 
 np.random.seed(42)
 random.seed(42)
 
 # parameters
-NUM_USERS = 100
-NUM_LOCATIONS = 300
-MIN_REVIEWS = 50
-MAX_REVIEWS = 100
+# NUM_USERS = 100 ##old
+# NUM_LOCATIONS = 300
+# MIN_REVIEWS = 50
+# MAX_REVIEWS = 100
+
+NUM_USERS = 500 #200 #1000
+NUM_LOCATIONS = 750 #375 #1500
+
+MIN_REV_PER_USER = 10
+MEAN_REV_PER_USER = 100
+USER_REVIEW_RANGE = (80, 120)
+
+MIN_REV_PER_ITEM = 5
 
 # 1. USERS TABLE 
+print("Starting to generate users")
 genders = ['M', 'F']
 home_cities = [
     'Paris', 'Berlin', 'Rome', 'Madrid', 'Vienna', 'Prague', 'Lisbon', 'Warsaw', 'Copenhagen',
@@ -31,6 +42,7 @@ user_data = {
 users_df = pd.DataFrame(user_data)
 
 # 2. LOCATIONS TABLE
+print("Starting to generate locations")
 european_cities = [
     'Paris', 'Lyon', 'Marseille', 'Bordeaux', 'Nice', 'Toulouse', 'Nantes', 'Lille', 'Strasbourg', 'Montpellier',
     'Berlin', 'Munich', 'Hamburg', 'Cologne', 'Frankfurt', 'Stuttgart', 'Dusseldorf', 'Dresden', 'Leipzig', 'Hanover',
@@ -70,25 +82,76 @@ def random_genres():
 
 genres = [random_genres() for _ in range(NUM_LOCATIONS)]
 
+# locations_df = pd.DataFrame({ ##old
+#     'locationID': np.arange(1, NUM_LOCATIONS + 1),
+#     'location': locations,
+#     'genre': genres,
+#     'sustainableScore': sustainable_scores
+# })
+
 locations_df = pd.DataFrame({
     'locationID': np.arange(1, NUM_LOCATIONS + 1),
-    'location': locations,
-    'genre': genres,
-    'sustainableScore': sustainable_scores
+    'location': [f"Location_{i}" for i in range(1, NUM_LOCATIONS + 1)],
+    'genre': np.random.choice(
+        ['Beach','Culture','Food','Nature','Party','History',
+         'Adventure','Luxury','Budget','Wellness','Shopping','Eco'],
+        NUM_LOCATIONS
+    ),
+    'sustainableScore': np.random.randint(1, 11, NUM_LOCATIONS)
 })
 
 # 3. REVIEWS TABLE
+print("Starting to generate reviews")
+# reviews = [] ##old
+# for uid in user_ids:
+#     n_reviews = np.random.randint(MIN_REVIEWS, MAX_REVIEWS + 1)
+#     reviewed_locations = np.random.choice(np.arange(1, NUM_LOCATIONS + 1), size=n_reviews, replace=False)
+#     ratings = np.random.randint(1, 6, size=n_reviews)  # ratings 1–5 like MovieLens
+#     for lid, rating in zip(reviewed_locations, ratings):
+#         reviews.append((uid, lid, rating))
+
+# reviews_df = pd.DataFrame(reviews, columns=['userID', 'locationID', 'rating'])
+
 reviews = []
-for uid in user_ids:
-    n_reviews = np.random.randint(MIN_REVIEWS, MAX_REVIEWS + 1)
-    reviewed_locations = np.random.choice(np.arange(1, NUM_LOCATIONS + 1), size=n_reviews, replace=False)
-    ratings = np.random.randint(1, 6, size=n_reviews)  # ratings 1–5 like MovieLens
-    for lid, rating in zip(reviewed_locations, ratings):
-        reviews.append((uid, lid, rating))
+user_reviews = defaultdict(set)
+item_counts = defaultdict(int)
+
+# ---- Phase A: ensure min reviews per item ----
+for item_id in range(1, NUM_LOCATIONS + 1):
+    users_for_item = random.sample(range(1, NUM_USERS + 1), MIN_REV_PER_ITEM)
+    for uid in users_for_item:
+        rating = np.random.randint(1, 6)
+        reviews.append((uid, item_id, rating))
+        user_reviews[uid].add(item_id)
+        item_counts[item_id] += 1
+
+# ---- Phase B: user quotas ----
+user_targets = {
+    uid: np.random.randint(*USER_REVIEW_RANGE)
+    for uid in range(1, NUM_USERS + 1)
+}
+
+# ---- Phase C: popularity-biased filling ----
+items = np.arange(1, NUM_LOCATIONS + 1)
+popularity = np.ones(NUM_LOCATIONS)
+
+def sample_item():
+    probs = popularity / popularity.sum()
+    return np.random.choice(items, p=probs)
+
+for uid in range(1, NUM_USERS + 1):
+    while len(user_reviews[uid]) < user_targets[uid]:
+        item_id = sample_item()
+        if item_id not in user_reviews[uid]:
+            rating = np.random.randint(1, 6)
+            reviews.append((uid, item_id, rating))
+            user_reviews[uid].add(item_id)
+            item_counts[item_id] += 1
+            popularity[item_id - 1] += 1  # reinforce popularity
 
 reviews_df = pd.DataFrame(reviews, columns=['userID', 'locationID', 'rating'])
 
-
+# 4. SAVE
 save_dir = "files"
 os.makedirs(save_dir, exist_ok=True)
 
@@ -104,3 +167,19 @@ print(f"Synthetic travel dataset created in '{save_dir}/'")
 print(f"users.csv -> {len(users_df)} rows")
 print(f"locations.csv -> {len(locations_df)} rows")
 print(f"reviews.csv -> {len(reviews_df)} rows")
+
+print("Mean reviews per user:",
+      reviews_df.groupby('userID').size().mean())
+
+print("Min reviews per user:",
+      reviews_df.groupby('userID').size().min())
+
+print("Mean reviews per item:",
+      reviews_df.groupby('locationID').size().mean())
+
+print("Min reviews per item:",
+      reviews_df.groupby('locationID').size().min())
+
+density = len(reviews_df) / (NUM_USERS * NUM_LOCATIONS)
+print("Density:", round(density * 100, 2), "%")
+
