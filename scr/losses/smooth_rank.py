@@ -2,40 +2,73 @@
 import torch
 import torch.nn.functional as F
 
-def smooth_pairwise_rank(scores, tau=1.0):
-    # scores: (n_items,) or (batch, n_items)
-    # returns smooth rank approximations r_i ~ 1 + sum_j sigmoid((s_j - s_i)/tau)
-    # We'll compute for batch shape
-    s = scores
-    if s.dim() == 1:
-        s = s.unsqueeze(0)  # 1 x n
-    diff = (s.unsqueeze(2) - s.unsqueeze(1))  # B x n x n, s_i - s_j
-    # pairwise sigmoid: sigmoid((s_j - s_i)/tau) -> using negative diff
-    P = torch.sigmoid(-diff / tau)  # B x n x n
-    # rank = 1 + sum_j P_ij
-    ranks = 1 + P.sum(dim=2)
-    return ranks.squeeze(0) if ranks.size(0) == 1 else ranks  # same shape as s
+import torch
+import torch.nn.functional as F
 
-def smooth_dcg(scores, gains, k=None, tau=1.0):
-    # scores: (batch, n_items) predicted
-    # gains: (batch, n_items) ground-truth relevance (binary or graded)
-    # compute smooth DCG: sum_j gain_j / log2(rank_j + 1)
-    ranks = smooth_pairwise_rank(scores, tau=tau)  # (batch, n)
-    denom = torch.log2(ranks + 1.0)
-    dcg = (gains / denom).sum(dim=1)   # per-user
-    return dcg
 
-def ndcg_smooth(scores, gains, k=None, tau=1.0):
-    # normalize by ideal DCG (computed using sorted gains)
-    # gains expected as binary or graded; compute ideal DCG per user
-    if scores.dim() == 1:
-        scores = scores.unsqueeze(0); gains = gains.unsqueeze(0)
-    # ideal DCG
-    if k is None:
-        k = gains.size(1)
-    topg, _ = torch.sort(gains, dim=1, descending=True)
-    ideal_positions = torch.arange(1, gains.size(1) + 1, device=gains.device, dtype=gains.dtype)
-    ideal_denom = torch.log2(ideal_positions + 1.0)
-    ideal_dcg = (topg / ideal_denom).sum(dim=1).clamp_min(1e-8)
-    dcg = smooth_dcg(scores, gains, k=k, tau=tau)
-    return dcg / ideal_dcg
+def smooth_rank(scores, tau=0.1):
+    """
+    scores: [B, n_items]
+    returns: smooth ranks [B, n_items]
+    """
+    # pairwise differences: (s_j - s_i) / tau
+    diff = (scores.unsqueeze(2) - scores.unsqueeze(1)) / tau
+    P = torch.sigmoid(diff)              # [B, n_items, n_items]
+    smooth_r = P.sum(dim=1)              # sum over j → rank of i
+    return smooth_r                      # [B, n_items]
+
+def smooth_ndcg(model, users, train_df, n_items, device, k=20, tau=0.1):
+    """
+    Computes differentiable NDCG@K for each user in the batch.
+    Uses ALL items (Option A) to avoid dimension mismatch.
+    """
+
+    batch_size = users.size(0)
+
+    # ---------------------------------------------------------
+    # 1. Compute scores for ALL items
+    # ---------------------------------------------------------
+    all_items = torch.arange(n_items, device=device).unsqueeze(0).repeat(batch_size, 1)
+    scores = model(users.unsqueeze(1).repeat(1, n_items), all_items)  # [B, n_items]
+
+    # ---------------------------------------------------------
+    # 2. Smooth ranks
+    # ---------------------------------------------------------
+    smooth_r = smooth_rank(scores, tau=tau)  # [B, n_items]
+
+    # ---------------------------------------------------------
+    # 3. Build relevance matrix (binary)
+    # ---------------------------------------------------------
+    rel = torch.zeros((batch_size, n_items), device=device)
+
+    # Fill relevance for each user
+    for idx, u in enumerate(users.cpu().numpy()):
+        interacted = train_df[train_df["user_idx"] == u]["item_idx"].values
+        rel[idx, interacted] = 1.0
+
+    # ---------------------------------------------------------
+    # 4. Compute DCG using smooth ranks
+    # ---------------------------------------------------------
+    denom = torch.log2(1.0 + smooth_r + 1e-9)  # [B, n_items]
+
+    # print("scores:", scores.shape) 
+    # print("smooth_r:", smooth_r.shape) 
+    # print("rel:", rel.shape) 
+    # print("denom:", denom.shape)
+    # print("all_items inside smooth_ndcg:", all_items.shape)
+    
+    dcg = (rel / denom).topk(k, dim=1).values.sum(dim=1)  # [B]
+
+    # ---------------------------------------------------------
+    # 5. Compute ideal DCG (IDCG)
+    # ---------------------------------------------------------
+    ideal_rel = torch.sort(rel, dim=1, descending=True).values
+    ideal_denom = torch.log2(1.0 + torch.arange(1, n_items + 1, device=device))
+    idcg = (ideal_rel / ideal_denom).topk(k, dim=1).values.sum(dim=1) + 1e-9
+
+    # ---------------------------------------------------------
+    # 6. NDCG
+    # ---------------------------------------------------------
+    ndcg = dcg / idcg
+    return ndcg
+

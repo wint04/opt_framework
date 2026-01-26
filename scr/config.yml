@@ -1,5 +1,10 @@
 # Set which add-ons to use
 
-use_consumer_fairness: false
-use_producer_fairness: false
-use_item_score: false
+user_fairness: 
+  enabled: true 
+  fairness_weight: 0.1 
+  fairness_k: 20 
+  fairness_tau: 0.1 
+  
+learning_rate: 0.0001 
+embedding_dim: 50

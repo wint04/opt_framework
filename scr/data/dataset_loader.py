@@ -32,6 +32,8 @@ class TravelDataset:
         # ---------- REINDEX USERS & ITEMS ----------
         user_mapping = {u: i for i, u in enumerate(sorted(reviews['user_idx'].unique()))}
         item_mapping = {i: j for j, i in enumerate(sorted(reviews['item_idx'].unique()))}
+        self.user_mapping = user_mapping 
+        self.item_mapping = item_mapping
 
         reviews['user_idx'] = reviews['user_idx'].map(user_mapping)
         reviews['item_idx'] = reviews['item_idx'].map(item_mapping)
@@ -74,4 +76,78 @@ class TravelDataset:
 
     def get_valid_items(self):
         return self.valid_items
+    
+    def get_user_groups_old(self, attribute="userCluster"):
+        """
+        Returns a dict: user_idx -> group_id
+        based on a sensitive attribute in users.csv.
+        """
+
+        # Load original users.csv
+        users = pd.read_csv(f"{self.path}/users.csv")
+
+        # The dataset reindexed users using user_mapping in load()
+        # We need to reconstruct the same mapping here.
+        # ---------------------------------------------------------
+        # Step 1: Filter users to only those that survived preprocessing
+        # ---------------------------------------------------------
+        # Keep only users that appear in the final train/val/test splits
+        used_user_ids = set(self.train["user_idx"]).union(
+                            set(self.val["user_idx"])).union(
+                            set(self.test["user_idx"]))
+
+        # users.csv originally had userID starting at 1
+        # Convert to zero-based to match reviews before mapping
+        users["user_idx"] = users["userID"] - 1
+
+        # Filter to valid users
+        users = users[users["user_idx"].isin(used_user_ids)]
+
+        # ---------------------------------------------------------
+        # Step 2: Reindex users using the same mapping as in load()
+        # ---------------------------------------------------------
+        # Build mapping again (same logic as load())
+        sorted_ids = sorted(users["user_idx"].unique())
+        user_mapping = {u: i for i, u in enumerate(sorted_ids)}
+
+        users["user_idx"] = users["user_idx"].map(user_mapping)
+
+        # ---------------------------------------------------------
+        # Step 3: Extract the sensitive attribute
+        # ---------------------------------------------------------
+        if attribute not in users.columns:
+            raise ValueError(f"Attribute '{attribute}' not found in users.csv")
+
+        # Convert categorical attribute to integer group IDs
+        users["group_id"] = users[attribute].astype("category").cat.codes
+
+        # ---------------------------------------------------------
+        # Step 4: Build final mapping user_idx → group_id
+        # ---------------------------------------------------------
+        user_groups = dict(zip(users["user_idx"], users["group_id"]))
+
+        return user_groups
+    
+    def get_user_groups(self, attribute="userCluster"):
+        users = pd.read_csv(f"{self.path}/users.csv")
+
+        # Convert to zero-based to match original reviews before mapping
+        users["user_idx"] = users["userID"] - 1
+
+        # Keep only users that survived filtering
+        users = users[users["user_idx"].isin(self.user_mapping.keys())]
+
+        # Apply EXACT SAME mapping used in load()
+        users["user_idx"] = users["user_idx"].map(self.user_mapping)
+
+        # Convert sensitive attribute to group IDs
+        users["group_id"] = users[attribute].astype("category").cat.codes
+
+        # Build final mapping
+        user_groups = dict(zip(users["user_idx"], users["group_id"]))
+
+        return user_groups
+
+
+
 

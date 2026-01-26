@@ -1,13 +1,10 @@
 import torch
 from models.matrix_fact import MF
 from losses.bpr import bpr_loss
-from evaluation import recall_at_k, ndcg_at_k
 from torch.utils.data import DataLoader
 from tqdm import tqdm
 from data.dataset_loader import TravelDataset
 from data.bpr_dataset import BPRDataset
-import os
-import pandas as pd
 import numpy as np
 import utilities
 import copy
@@ -155,7 +152,7 @@ def baseline(logger):
                 k=20
             )
 
-            utilities.save_epoch_result(run_number, epoch, avg_loss, val_recall, val_ndcg)
+            utilities.save_epoch_result(run_number, epoch, avg_loss, val_recall, val_ndcg, -1)
             logger.info(
                 f"Epoch {epoch:03d} | Loss={avg_loss:.4f} | "
                 f"Val Recall@20={val_recall:.4f} | Val NDCG@20={val_ndcg:.4f}"
@@ -186,7 +183,7 @@ def baseline(logger):
         k=20
     )
 
-    utilities.save_run_result(run_number, last_epoch, avg_loss, test_recall, test_ndcg)
+    utilities.save_run_result(run_number, last_epoch, avg_loss, test_recall, test_ndcg, -1)
     logger.info(
         f"FINAL TEST RESULTS | Recall@20={test_recall:.4f} | NDCG@20={test_ndcg:.4f}"
     )

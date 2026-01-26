@@ -476,3 +476,948 @@ Early stopping triggered at epoch 21
 2026-01-19 14:22:09,745 - INFO - Epoch 220 | Loss=0.2059 | Val Recall@20=0.2731 | Val NDCG@20=0.2281
 2026-01-19 14:22:09,746 - INFO - Early stopping triggered
 2026-01-19 14:22:09,884 - INFO - FINAL TEST RESULTS | Recall@20=0.2525 | NDCG@20=0.2875
+2026-01-26 10:54:33,172 - INFO - Loading data from Dataset
+2026-01-26 10:54:33,429 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-26 10:54:35,293 - INFO - Starting RUN 21
+2026-01-26 10:54:35,293 - INFO - Starting Training:
+2026-01-26 10:54:40,183 - INFO - Epoch 005 | Loss=0.6930 | Val Recall@20=0.0529 | Val NDCG@20=0.0411
+2026-01-26 10:54:45,145 - INFO - Epoch 010 | Loss=0.6921 | Val Recall@20=0.0563 | Val NDCG@20=0.0443
+2026-01-26 10:54:50,103 - INFO - Epoch 015 | Loss=0.6907 | Val Recall@20=0.0663 | Val NDCG@20=0.0515
+2026-01-26 10:54:55,095 - INFO - Epoch 020 | Loss=0.6882 | Val Recall@20=0.0881 | Val NDCG@20=0.0705
+2026-01-26 10:54:59,936 - INFO - Epoch 025 | Loss=0.6829 | Val Recall@20=0.1289 | Val NDCG@20=0.1030
+2026-01-26 10:55:04,916 - INFO - Epoch 030 | Loss=0.6726 | Val Recall@20=0.1860 | Val NDCG@20=0.1444
+2026-01-26 10:55:09,888 - INFO - Epoch 035 | Loss=0.6537 | Val Recall@20=0.2166 | Val NDCG@20=0.1691
+2026-01-26 10:55:14,839 - INFO - Epoch 040 | Loss=0.6221 | Val Recall@20=0.2396 | Val NDCG@20=0.1895
+2026-01-26 10:55:19,848 - INFO - Epoch 045 | Loss=0.5780 | Val Recall@20=0.2526 | Val NDCG@20=0.2007
+2026-01-26 10:55:24,797 - INFO - Epoch 050 | Loss=0.5248 | Val Recall@20=0.2580 | Val NDCG@20=0.2108
+2026-01-26 10:55:29,681 - INFO - Epoch 055 | Loss=0.4671 | Val Recall@20=0.2608 | Val NDCG@20=0.2148
+2026-01-26 10:55:34,547 - INFO - Epoch 060 | Loss=0.4136 | Val Recall@20=0.2658 | Val NDCG@20=0.2198
+2026-01-26 10:55:39,487 - INFO - Epoch 065 | Loss=0.3669 | Val Recall@20=0.2654 | Val NDCG@20=0.2206
+2026-01-26 10:55:44,353 - INFO - Epoch 070 | Loss=0.3305 | Val Recall@20=0.2706 | Val NDCG@20=0.2236
+2026-01-26 10:55:49,335 - INFO - Epoch 075 | Loss=0.3010 | Val Recall@20=0.2720 | Val NDCG@20=0.2251
+2026-01-26 10:55:54,287 - INFO - Epoch 080 | Loss=0.2794 | Val Recall@20=0.2727 | Val NDCG@20=0.2265
+2026-01-26 10:55:59,480 - INFO - Epoch 085 | Loss=0.2657 | Val Recall@20=0.2707 | Val NDCG@20=0.2264
+2026-01-26 10:56:04,709 - INFO - Epoch 090 | Loss=0.2529 | Val Recall@20=0.2705 | Val NDCG@20=0.2263
+2026-01-26 10:56:09,936 - INFO - Epoch 095 | Loss=0.2420 | Val Recall@20=0.2733 | Val NDCG@20=0.2281
+2026-01-26 10:56:15,008 - INFO - Epoch 100 | Loss=0.2347 | Val Recall@20=0.2739 | Val NDCG@20=0.2288
+2026-01-26 10:56:20,249 - INFO - Epoch 105 | Loss=0.2312 | Val Recall@20=0.2743 | Val NDCG@20=0.2285
+2026-01-26 10:56:25,519 - INFO - Epoch 110 | Loss=0.2291 | Val Recall@20=0.2728 | Val NDCG@20=0.2278
+2026-01-26 10:56:30,805 - INFO - Epoch 115 | Loss=0.2231 | Val Recall@20=0.2721 | Val NDCG@20=0.2278
+2026-01-26 10:56:36,038 - INFO - Epoch 120 | Loss=0.2231 | Val Recall@20=0.2722 | Val NDCG@20=0.2282
+2026-01-26 10:56:41,294 - INFO - Epoch 125 | Loss=0.2174 | Val Recall@20=0.2721 | Val NDCG@20=0.2279
+2026-01-26 10:56:46,558 - INFO - Epoch 130 | Loss=0.2180 | Val Recall@20=0.2717 | Val NDCG@20=0.2274
+2026-01-26 10:56:52,013 - INFO - Epoch 135 | Loss=0.2161 | Val Recall@20=0.2732 | Val NDCG@20=0.2273
+2026-01-26 10:56:57,239 - INFO - Epoch 140 | Loss=0.2159 | Val Recall@20=0.2718 | Val NDCG@20=0.2278
+2026-01-26 10:57:02,577 - INFO - Epoch 145 | Loss=0.2144 | Val Recall@20=0.2722 | Val NDCG@20=0.2279
+2026-01-26 10:57:07,857 - INFO - Epoch 150 | Loss=0.2094 | Val Recall@20=0.2720 | Val NDCG@20=0.2280
+2026-01-26 10:57:13,303 - INFO - Epoch 155 | Loss=0.2136 | Val Recall@20=0.2715 | Val NDCG@20=0.2284
+2026-01-26 10:57:13,303 - INFO - Early stopping triggered
+2026-01-26 10:57:13,433 - INFO - FINAL TEST RESULTS | Recall@20=0.2527 | NDCG@20=0.2886
+2026-01-26 11:11:53,782 - INFO - Loading data from Dataset
+2026-01-26 11:11:54,031 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-26 11:11:55,264 - INFO - Starting RUN 22
+2026-01-26 11:11:55,264 - INFO - Starting Training:
+2026-01-26 11:18:41,677 - INFO - Loading data from Dataset
+2026-01-26 11:18:41,932 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-26 11:18:43,135 - INFO - Starting RUN 22
+2026-01-26 11:18:43,135 - INFO - Starting Training:
+2026-01-26 11:19:09,301 - INFO - Loading data from Dataset
+2026-01-26 11:19:09,548 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-26 11:19:10,783 - INFO - Starting RUN 22
+2026-01-26 11:19:10,784 - INFO - Starting Training:
+2026-01-26 11:22:59,730 - INFO - Loading data from Dataset
+2026-01-26 11:22:59,990 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-26 11:23:01,254 - INFO - Starting RUN 22
+2026-01-26 11:23:01,255 - INFO - Starting Training:
+2026-01-26 11:24:38,823 - INFO - Loading data from Dataset
+2026-01-26 11:24:39,071 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-26 11:24:40,292 - INFO - Starting RUN 22
+2026-01-26 11:24:40,292 - INFO - Starting Training:
+2026-01-26 11:38:59,374 - INFO - Loading data from Dataset
+2026-01-26 11:38:59,666 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-26 11:39:01,154 - INFO - Starting RUN 22
+2026-01-26 11:39:01,154 - INFO - Starting Training:
+2026-01-26 11:39:05,800 - INFO - Epoch 005 | Loss=0.6932 | Val Recall@20=0.0580 | Val NDCG@20=0.0430
+2026-01-26 11:39:10,220 - INFO - Epoch 010 | Loss=0.6922 | Val Recall@20=0.0620 | Val NDCG@20=0.0460
+2026-01-26 11:39:14,733 - INFO - Epoch 015 | Loss=0.6911 | Val Recall@20=0.0680 | Val NDCG@20=0.0520
+2026-01-26 11:39:20,557 - INFO - Epoch 020 | Loss=0.6889 | Val Recall@20=0.0850 | Val NDCG@20=0.0670
+2026-01-26 11:39:26,355 - INFO - Epoch 025 | Loss=0.6847 | Val Recall@20=0.1200 | Val NDCG@20=0.0970
+2026-01-26 11:39:32,277 - INFO - Epoch 030 | Loss=0.6763 | Val Recall@20=0.1750 | Val NDCG@20=0.1400
+2026-01-26 11:39:37,834 - INFO - Epoch 035 | Loss=0.6602 | Val Recall@20=0.2170 | Val NDCG@20=0.1740
+2026-01-26 11:39:43,408 - INFO - Epoch 040 | Loss=0.6322 | Val Recall@20=0.2420 | Val NDCG@20=0.1940
+2026-01-26 11:39:48,951 - INFO - Epoch 045 | Loss=0.5903 | Val Recall@20=0.2570 | Val NDCG@20=0.2060
+2026-01-26 11:39:54,584 - INFO - Epoch 050 | Loss=0.5364 | Val Recall@20=0.2630 | Val NDCG@20=0.2140
+2026-01-26 11:40:00,183 - INFO - Epoch 055 | Loss=0.4763 | Val Recall@20=0.2660 | Val NDCG@20=0.2180
+2026-01-26 11:40:05,821 - INFO - Epoch 060 | Loss=0.4204 | Val Recall@20=0.2690 | Val NDCG@20=0.2200
+2026-01-26 11:40:11,441 - INFO - Epoch 065 | Loss=0.3724 | Val Recall@20=0.2710 | Val NDCG@20=0.2230
+2026-01-26 11:40:17,035 - INFO - Epoch 070 | Loss=0.3316 | Val Recall@20=0.2760 | Val NDCG@20=0.2250
+2026-01-26 11:40:22,719 - INFO - Epoch 075 | Loss=0.3010 | Val Recall@20=0.2760 | Val NDCG@20=0.2260
+2026-01-26 11:40:28,389 - INFO - Epoch 080 | Loss=0.2775 | Val Recall@20=0.2760 | Val NDCG@20=0.2260
+2026-01-26 11:40:33,990 - INFO - Epoch 085 | Loss=0.2619 | Val Recall@20=0.2780 | Val NDCG@20=0.2290
+2026-01-26 11:40:39,583 - INFO - Epoch 090 | Loss=0.2506 | Val Recall@20=0.2800 | Val NDCG@20=0.2310
+2026-01-26 11:40:45,262 - INFO - Epoch 095 | Loss=0.2427 | Val Recall@20=0.2770 | Val NDCG@20=0.2280
+2026-01-26 11:40:51,187 - INFO - Epoch 100 | Loss=0.2373 | Val Recall@20=0.2750 | Val NDCG@20=0.2270
+2026-01-26 11:40:56,787 - INFO - Epoch 105 | Loss=0.2286 | Val Recall@20=0.2730 | Val NDCG@20=0.2250
+2026-01-26 11:41:02,342 - INFO - Epoch 110 | Loss=0.2207 | Val Recall@20=0.2750 | Val NDCG@20=0.2280
+2026-01-26 11:41:08,002 - INFO - Epoch 115 | Loss=0.2255 | Val Recall@20=0.2760 | Val NDCG@20=0.2280
+2026-01-26 11:41:13,515 - INFO - Epoch 120 | Loss=0.2212 | Val Recall@20=0.2760 | Val NDCG@20=0.2290
+2026-01-26 11:41:19,135 - INFO - Epoch 125 | Loss=0.2144 | Val Recall@20=0.2760 | Val NDCG@20=0.2290
+2026-01-26 11:41:24,740 - INFO - Epoch 130 | Loss=0.2147 | Val Recall@20=0.2750 | Val NDCG@20=0.2280
+2026-01-26 11:41:30,417 - INFO - Epoch 135 | Loss=0.2101 | Val Recall@20=0.2760 | Val NDCG@20=0.2290
+2026-01-26 11:41:35,914 - INFO - Epoch 140 | Loss=0.2105 | Val Recall@20=0.2740 | Val NDCG@20=0.2270
+2026-01-26 11:41:35,914 - INFO - Early stopping triggered
+2026-01-26 11:41:35,914 - INFO - Final Test Evaluation
+2026-01-26 11:41:36,089 - INFO - FINAL TEST RESULTS | Recall@20=0.2490 | NDCG@20=0.2840
+2026-01-26 11:54:56,215 - INFO - Loading data from Dataset
+2026-01-26 11:54:56,458 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-26 11:54:57,559 - INFO - Starting RUN 23
+2026-01-26 11:54:57,559 - INFO - Starting Training:
+2026-01-26 12:06:17,202 - INFO - Loading data from Dataset
+2026-01-26 12:06:17,430 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-26 12:06:18,509 - INFO - Starting RUN 23
+2026-01-26 12:06:18,510 - INFO - Starting Training:
+2026-01-26 12:10:08,022 - INFO - Loading data from Dataset
+2026-01-26 12:10:08,251 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-26 12:10:09,340 - INFO - Starting RUN 23
+2026-01-26 12:10:09,341 - INFO - Starting Training:
+2026-01-26 12:13:35,519 - INFO - Loading data from Dataset
+2026-01-26 12:13:35,749 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-26 12:13:36,797 - INFO - Starting RUN 23
+2026-01-26 12:13:36,798 - INFO - Starting Training:
+2026-01-26 12:27:52,363 - INFO - Loading data from Dataset
+2026-01-26 12:27:52,597 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-26 12:27:53,624 - INFO - Starting RUN 23
+2026-01-26 12:27:53,624 - INFO - Starting Training:
+2026-01-26 12:30:24,709 - INFO - Loading data from Dataset
+2026-01-26 12:30:24,979 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-26 12:30:26,004 - INFO - Starting RUN 23
+2026-01-26 12:30:26,005 - INFO - Starting Training:
+2026-01-26 12:33:50,991 - INFO - Loading data from Dataset
+2026-01-26 12:33:51,255 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-26 12:33:52,292 - INFO - Starting RUN 23
+2026-01-26 12:33:52,292 - INFO - Starting Training:
+2026-01-26 12:37:40,549 - INFO - Loading data from Dataset
+2026-01-26 12:37:40,822 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-26 12:37:42,134 - INFO - Starting RUN 23
+2026-01-26 12:37:42,134 - INFO - Starting Training:
+2026-01-26 12:43:32,153 - INFO - Loading data from Dataset
+2026-01-26 12:43:32,381 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-26 12:43:33,448 - INFO - Starting RUN 23
+2026-01-26 12:43:33,449 - INFO - Starting Training:
+2026-01-26 12:46:55,687 - INFO - Loading data from Dataset
+2026-01-26 12:48:26,322 - INFO - Loading data from Dataset
+2026-01-26 12:48:26,555 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-26 12:48:27,611 - INFO - Starting RUN 23
+2026-01-26 12:48:27,612 - INFO - Starting Training:
+2026-01-26 12:49:24,719 - INFO - Loading data from Dataset
+2026-01-26 12:49:24,956 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-26 12:49:25,999 - INFO - Starting RUN 23
+2026-01-26 12:49:25,999 - INFO - Starting Training:
+2026-01-26 12:52:13,943 - INFO - Loading data from Dataset
+2026-01-26 12:52:14,172 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-26 12:52:15,231 - INFO - Starting RUN 23
+2026-01-26 12:52:15,233 - INFO - Starting Training:
+2026-01-26 12:54:51,850 - INFO - Loading data from Dataset
+2026-01-26 12:54:52,091 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-26 12:54:53,144 - INFO - Starting RUN 23
+2026-01-26 12:54:53,144 - INFO - Starting Training:
+2026-01-26 12:54:57,432 - INFO - Epoch 005 | Loss=0.6931 | Val Recall@20=0.0520 | Val NDCG@20=0.0400
+2026-01-26 12:55:01,798 - INFO - Epoch 010 | Loss=0.6924 | Val Recall@20=0.0540 | Val NDCG@20=0.0410
+2026-01-26 12:55:06,155 - INFO - Epoch 015 | Loss=0.6912 | Val Recall@20=0.0630 | Val NDCG@20=0.0480
+2026-01-26 12:55:10,591 - INFO - Epoch 020 | Loss=0.6891 | Val Recall@20=0.0860 | Val NDCG@20=0.0650
+2026-01-26 12:55:18,065 - INFO - Epoch 025 | Loss=0.6849 | Val Recall@20=0.1220 | Val NDCG@20=0.0950
+2026-01-26 12:55:28,338 - INFO - Epoch 030 | Loss=0.6766 | Val Recall@20=0.1740 | Val NDCG@20=0.1350
+2026-01-26 12:55:38,170 - INFO - Epoch 035 | Loss=0.6611 | Val Recall@20=0.2130 | Val NDCG@20=0.1670
+2026-01-26 12:55:47,484 - INFO - Epoch 040 | Loss=0.6349 | Val Recall@20=0.2340 | Val NDCG@20=0.1840
+2026-01-26 12:55:56,934 - INFO - Epoch 045 | Loss=0.5960 | Val Recall@20=0.2460 | Val NDCG@20=0.1940
+2026-01-26 12:56:04,465 - INFO - Epoch 050 | Loss=0.5466 | Val Recall@20=0.2550 | Val NDCG@20=0.2010
+2026-01-26 12:56:15,100 - INFO - Epoch 055 | Loss=0.4913 | Val Recall@20=0.2620 | Val NDCG@20=0.2090
+2026-01-26 12:56:27,348 - INFO - Epoch 060 | Loss=0.4366 | Val Recall@20=0.2670 | Val NDCG@20=0.2150
+2026-01-26 12:56:37,434 - INFO - Epoch 065 | Loss=0.3905 | Val Recall@20=0.2680 | Val NDCG@20=0.2170
+2026-01-26 12:56:47,289 - INFO - Epoch 070 | Loss=0.3482 | Val Recall@20=0.2670 | Val NDCG@20=0.2200
+2026-01-26 12:56:57,894 - INFO - Epoch 075 | Loss=0.3176 | Val Recall@20=0.2690 | Val NDCG@20=0.2210
+2026-01-26 12:57:07,469 - INFO - Epoch 080 | Loss=0.2919 | Val Recall@20=0.2730 | Val NDCG@20=0.2240
+2026-01-26 12:57:16,069 - INFO - Epoch 085 | Loss=0.2729 | Val Recall@20=0.2730 | Val NDCG@20=0.2240
+2026-01-26 12:57:25,740 - INFO - Epoch 090 | Loss=0.2583 | Val Recall@20=0.2730 | Val NDCG@20=0.2250
+2026-01-26 12:57:36,658 - INFO - Epoch 095 | Loss=0.2476 | Val Recall@20=0.2740 | Val NDCG@20=0.2270
+2026-01-26 12:57:44,598 - INFO - Epoch 100 | Loss=0.2402 | Val Recall@20=0.2760 | Val NDCG@20=0.2280
+2026-01-26 12:57:48,967 - INFO - Epoch 105 | Loss=0.2329 | Val Recall@20=0.2780 | Val NDCG@20=0.2290
+2026-01-26 12:57:53,271 - INFO - Epoch 110 | Loss=0.2289 | Val Recall@20=0.2760 | Val NDCG@20=0.2280
+2026-01-26 12:57:58,692 - INFO - Epoch 115 | Loss=0.2253 | Val Recall@20=0.2750 | Val NDCG@20=0.2270
+2026-01-26 12:58:04,263 - INFO - Epoch 120 | Loss=0.2217 | Val Recall@20=0.2740 | Val NDCG@20=0.2260
+2026-01-26 12:58:09,831 - INFO - Epoch 125 | Loss=0.2180 | Val Recall@20=0.2750 | Val NDCG@20=0.2280
+2026-01-26 12:58:15,336 - INFO - Epoch 130 | Loss=0.2160 | Val Recall@20=0.2770 | Val NDCG@20=0.2280
+2026-01-26 12:58:21,009 - INFO - Epoch 135 | Loss=0.2150 | Val Recall@20=0.2760 | Val NDCG@20=0.2280
+2026-01-26 12:58:26,662 - INFO - Epoch 140 | Loss=0.2136 | Val Recall@20=0.2740 | Val NDCG@20=0.2270
+2026-01-26 12:58:32,350 - INFO - Epoch 145 | Loss=0.2143 | Val Recall@20=0.2750 | Val NDCG@20=0.2280
+2026-01-26 12:58:38,092 - INFO - Epoch 150 | Loss=0.2161 | Val Recall@20=0.2740 | Val NDCG@20=0.2270
+2026-01-26 12:58:43,757 - INFO - Epoch 155 | Loss=0.2155 | Val Recall@20=0.2740 | Val NDCG@20=0.2260
+2026-01-26 12:58:43,757 - INFO - Early stopping triggered
+2026-01-26 12:58:43,758 - INFO - Final Test Evaluation
+2026-01-26 12:58:43,879 - INFO - FINAL TEST RESULTS | Recall@20=0.2520 | NDCG@20=0.2850
+2026-01-26 13:00:59,383 - INFO - Loading data from Dataset
+2026-01-26 13:00:59,619 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-26 13:01:00,695 - INFO - Starting RUN 24
+2026-01-26 13:01:00,695 - INFO - Starting Training:
+2026-01-26 13:01:20,445 - INFO - Epoch 005 | Loss=0.0204 | Val Recall@20=0.0550 | Val NDCG@20=0.0410
+2026-01-26 13:01:41,103 - INFO - Epoch 010 | Loss=0.0204 | Val Recall@20=0.0550 | Val NDCG@20=0.0410
+2026-01-26 13:02:01,551 - INFO - Epoch 015 | Loss=0.0204 | Val Recall@20=0.0560 | Val NDCG@20=0.0410
+2026-01-26 13:02:22,447 - INFO - Epoch 020 | Loss=0.0204 | Val Recall@20=0.0550 | Val NDCG@20=0.0410
+2026-01-26 13:02:45,475 - INFO - Epoch 025 | Loss=0.0204 | Val Recall@20=0.0550 | Val NDCG@20=0.0410
+2026-01-26 14:32:15,499 - INFO - Loading data from Dataset
+2026-01-26 14:32:15,788 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-26 14:32:17,131 - INFO - Starting RUN 25
+2026-01-26 14:32:17,132 - INFO - Starting Training:
+2026-01-26 14:32:29,466 - INFO - Epoch 005 | Loss=0.0204 | Val Recall@20=0.0630 | Val NDCG@20=0.0480
+2026-01-26 14:32:42,888 - INFO - Epoch 010 | Loss=0.0204 | Val Recall@20=0.0640 | Val NDCG@20=0.0500
+2026-01-26 14:32:55,600 - INFO - Epoch 015 | Loss=0.0203 | Val Recall@20=0.0700 | Val NDCG@20=0.0560
+2026-01-26 14:33:08,245 - INFO - Epoch 020 | Loss=0.0203 | Val Recall@20=0.0870 | Val NDCG@20=0.0720
+2026-01-26 14:33:21,306 - INFO - Epoch 025 | Loss=0.0201 | Val Recall@20=0.1230 | Val NDCG@20=0.1020
+2026-01-26 14:33:34,495 - INFO - Epoch 030 | Loss=0.0198 | Val Recall@20=0.1750 | Val NDCG@20=0.1440
+2026-01-26 14:33:47,113 - INFO - Epoch 035 | Loss=0.0192 | Val Recall@20=0.2090 | Val NDCG@20=0.1710
+2026-01-26 14:33:59,765 - INFO - Epoch 040 | Loss=0.0184 | Val Recall@20=0.2300 | Val NDCG@20=0.1870
+2026-01-26 14:34:13,387 - INFO - Epoch 045 | Loss=0.0171 | Val Recall@20=0.2390 | Val NDCG@20=0.1950
+2026-01-26 14:34:28,220 - INFO - Epoch 050 | Loss=0.0155 | Val Recall@20=0.2500 | Val NDCG@20=0.2040
+2026-01-26 14:34:41,573 - INFO - Epoch 055 | Loss=0.0137 | Val Recall@20=0.2590 | Val NDCG@20=0.2120
+2026-01-26 14:34:54,579 - INFO - Epoch 060 | Loss=0.0120 | Val Recall@20=0.2650 | Val NDCG@20=0.2150
+2026-01-26 14:35:07,111 - INFO - Epoch 065 | Loss=0.0109 | Val Recall@20=0.2670 | Val NDCG@20=0.2190
+2026-01-26 14:35:19,194 - INFO - Epoch 070 | Loss=0.0099 | Val Recall@20=0.2720 | Val NDCG@20=0.2220
+2026-01-26 14:35:31,050 - INFO - Epoch 075 | Loss=0.0086 | Val Recall@20=0.2750 | Val NDCG@20=0.2250
+2026-01-26 14:35:42,969 - INFO - Epoch 080 | Loss=0.0084 | Val Recall@20=0.2730 | Val NDCG@20=0.2260
+2026-01-26 14:35:55,519 - INFO - Epoch 085 | Loss=0.0078 | Val Recall@20=0.2780 | Val NDCG@20=0.2280
+2026-01-26 14:36:13,485 - INFO - Epoch 090 | Loss=0.0075 | Val Recall@20=0.2780 | Val NDCG@20=0.2280
+2026-01-26 14:36:34,814 - INFO - Epoch 095 | Loss=0.0073 | Val Recall@20=0.2770 | Val NDCG@20=0.2280
+2026-01-26 14:36:56,017 - INFO - Epoch 100 | Loss=0.0064 | Val Recall@20=0.2760 | Val NDCG@20=0.2270
+2026-01-26 14:37:11,475 - INFO - Epoch 105 | Loss=0.0062 | Val Recall@20=0.2780 | Val NDCG@20=0.2280
+2026-01-26 14:37:26,990 - INFO - Epoch 110 | Loss=0.0075 | Val Recall@20=0.2770 | Val NDCG@20=0.2270
+2026-01-26 14:37:45,462 - INFO - Epoch 115 | Loss=0.0065 | Val Recall@20=0.2790 | Val NDCG@20=0.2260
+2026-01-26 14:38:03,490 - INFO - Epoch 120 | Loss=0.0066 | Val Recall@20=0.2780 | Val NDCG@20=0.2270
+2026-01-26 14:38:14,469 - INFO - Epoch 125 | Loss=0.0067 | Val Recall@20=0.2780 | Val NDCG@20=0.2270
+2026-01-26 14:38:26,742 - INFO - Epoch 130 | Loss=0.0062 | Val Recall@20=0.2760 | Val NDCG@20=0.2250
+2026-01-26 14:38:39,293 - INFO - Epoch 135 | Loss=0.0070 | Val Recall@20=0.2760 | Val NDCG@20=0.2250
+2026-01-26 14:38:53,428 - INFO - Epoch 140 | Loss=0.0059 | Val Recall@20=0.2750 | Val NDCG@20=0.2260
+2026-01-26 14:39:08,017 - INFO - Epoch 145 | Loss=0.0062 | Val Recall@20=0.2770 | Val NDCG@20=0.2260
+2026-01-26 14:39:25,160 - INFO - Epoch 150 | Loss=0.0062 | Val Recall@20=0.2750 | Val NDCG@20=0.2250
+2026-01-26 14:39:40,361 - INFO - Epoch 155 | Loss=0.0059 | Val Recall@20=0.2750 | Val NDCG@20=0.2270
+2026-01-26 14:39:54,660 - INFO - Epoch 160 | Loss=0.0063 | Val Recall@20=0.2780 | Val NDCG@20=0.2280
+2026-01-26 14:40:08,652 - INFO - Epoch 165 | Loss=0.0062 | Val Recall@20=0.2770 | Val NDCG@20=0.2260
+2026-01-26 14:40:08,652 - INFO - Early stopping triggered
+2026-01-26 14:40:08,654 - INFO - Final Test Evaluation
+2026-01-26 14:40:08,869 - INFO - FINAL TEST RESULTS | Recall@20=0.2500 | NDCG@20=0.2840
+2026-01-26 15:10:35,206 - INFO - Loading data from Dataset
+2026-01-26 15:10:35,439 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-26 15:10:36,660 - INFO - Starting RUN 26
+2026-01-26 15:10:36,660 - INFO - Starting Training:
+2026-01-26 15:10:40,823 - DEBUG - Epoch 1: MGDA alpha=0.000, L_rec=0.6932, L_fair=0.0000
+2026-01-26 15:10:43,808 - DEBUG - Epoch 2: MGDA alpha=0.000, L_rec=0.6934, L_fair=0.0000
+2026-01-26 15:10:46,634 - DEBUG - Epoch 3: MGDA alpha=0.000, L_rec=0.6934, L_fair=0.0000
+2026-01-26 15:10:49,439 - DEBUG - Epoch 4: MGDA alpha=0.000, L_rec=0.6929, L_fair=0.0000
+2026-01-26 15:10:52,678 - DEBUG - Epoch 5: MGDA alpha=0.000, L_rec=0.6930, L_fair=0.0000
+2026-01-26 15:10:52,801 - INFO - Epoch 005 | Loss=0.0200 | Val Recall@20=0.0510 | Val NDCG@20=0.0390 | Val Fairness_Gap=0.0170
+2026-01-26 15:10:56,320 - DEBUG - Epoch 6: MGDA alpha=0.000, L_rec=0.6929, L_fair=0.0000
+2026-01-26 15:10:59,632 - DEBUG - Epoch 7: MGDA alpha=0.000, L_rec=0.6930, L_fair=0.0000
+2026-01-26 15:11:03,371 - DEBUG - Epoch 8: MGDA alpha=0.000, L_rec=0.6924, L_fair=0.0000
+2026-01-26 15:11:07,552 - DEBUG - Epoch 9: MGDA alpha=0.000, L_rec=0.6923, L_fair=0.0000
+2026-01-26 15:11:11,413 - DEBUG - Epoch 10: MGDA alpha=0.000, L_rec=0.6917, L_fair=0.0000
+2026-01-26 15:11:11,588 - INFO - Epoch 010 | Loss=0.0200 | Val Recall@20=0.0540 | Val NDCG@20=0.0410 | Val Fairness_Gap=0.0230
+2026-01-26 15:11:15,296 - DEBUG - Epoch 11: MGDA alpha=0.000, L_rec=0.6918, L_fair=0.0000
+2026-01-26 15:11:18,647 - DEBUG - Epoch 12: MGDA alpha=0.000, L_rec=0.6923, L_fair=0.0000
+2026-01-26 15:11:22,100 - DEBUG - Epoch 13: MGDA alpha=0.000, L_rec=0.6918, L_fair=0.0000
+2026-01-26 15:11:25,632 - DEBUG - Epoch 14: MGDA alpha=0.000, L_rec=0.6909, L_fair=0.0000
+2026-01-26 15:11:29,017 - DEBUG - Epoch 15: MGDA alpha=0.000, L_rec=0.6914, L_fair=0.0000
+2026-01-26 15:11:29,153 - INFO - Epoch 015 | Loss=0.0200 | Val Recall@20=0.0610 | Val NDCG@20=0.0480 | Val Fairness_Gap=0.0210
+2026-01-26 15:11:32,530 - DEBUG - Epoch 16: MGDA alpha=0.000, L_rec=0.6904, L_fair=0.0000
+2026-01-26 15:11:35,960 - DEBUG - Epoch 17: MGDA alpha=0.000, L_rec=0.6900, L_fair=0.0000
+2026-01-26 15:11:39,330 - DEBUG - Epoch 18: MGDA alpha=0.000, L_rec=0.6893, L_fair=0.0000
+2026-01-26 15:11:42,719 - DEBUG - Epoch 19: MGDA alpha=0.000, L_rec=0.6892, L_fair=0.0000
+2026-01-26 15:11:46,291 - DEBUG - Epoch 20: MGDA alpha=0.000, L_rec=0.6890, L_fair=0.0000
+2026-01-26 15:11:46,446 - INFO - Epoch 020 | Loss=0.0200 | Val Recall@20=0.0790 | Val NDCG@20=0.0620 | Val Fairness_Gap=0.0140
+2026-01-26 15:11:50,343 - DEBUG - Epoch 21: MGDA alpha=0.000, L_rec=0.6879, L_fair=0.0000
+2026-01-26 15:11:53,991 - DEBUG - Epoch 22: MGDA alpha=0.000, L_rec=0.6872, L_fair=0.0000
+2026-01-26 15:11:57,946 - DEBUG - Epoch 23: MGDA alpha=0.000, L_rec=0.6866, L_fair=0.0000
+2026-01-26 15:12:01,600 - DEBUG - Epoch 24: MGDA alpha=0.000, L_rec=0.6843, L_fair=0.0000
+2026-01-26 15:12:04,858 - DEBUG - Epoch 25: MGDA alpha=0.000, L_rec=0.6841, L_fair=0.0000
+2026-01-26 15:12:04,992 - INFO - Epoch 025 | Loss=0.0200 | Val Recall@20=0.1150 | Val NDCG@20=0.0920 | Val Fairness_Gap=0.0220
+2026-01-26 15:12:08,359 - DEBUG - Epoch 26: MGDA alpha=0.000, L_rec=0.6820, L_fair=0.0000
+2026-01-26 15:12:11,676 - DEBUG - Epoch 27: MGDA alpha=0.000, L_rec=0.6805, L_fair=0.0000
+2026-01-26 15:12:15,043 - DEBUG - Epoch 28: MGDA alpha=0.001, L_rec=0.6788, L_fair=0.0000
+2026-01-26 15:12:18,312 - DEBUG - Epoch 29: MGDA alpha=0.001, L_rec=0.6776, L_fair=0.0000
+2026-01-26 15:12:21,559 - DEBUG - Epoch 30: MGDA alpha=0.001, L_rec=0.6742, L_fair=0.0000
+2026-01-26 15:12:21,702 - INFO - Epoch 030 | Loss=0.0200 | Val Recall@20=0.1670 | Val NDCG@20=0.1350 | Val Fairness_Gap=0.0320
+2026-01-26 15:12:25,533 - DEBUG - Epoch 31: MGDA alpha=0.001, L_rec=0.6719, L_fair=0.0000
+2026-01-26 15:12:29,304 - DEBUG - Epoch 32: MGDA alpha=0.001, L_rec=0.6684, L_fair=0.0000
+2026-01-26 15:12:32,949 - DEBUG - Epoch 33: MGDA alpha=0.002, L_rec=0.6656, L_fair=0.0000
+2026-01-26 15:12:36,657 - DEBUG - Epoch 34: MGDA alpha=0.002, L_rec=0.6610, L_fair=0.0000
+2026-01-26 15:12:40,146 - DEBUG - Epoch 35: MGDA alpha=0.003, L_rec=0.6587, L_fair=0.0001
+2026-01-26 15:12:40,284 - INFO - Epoch 035 | Loss=0.0190 | Val Recall@20=0.2100 | Val NDCG@20=0.1660 | Val Fairness_Gap=0.0370
+2026-01-26 15:12:43,720 - DEBUG - Epoch 36: MGDA alpha=0.004, L_rec=0.6532, L_fair=0.0001
+2026-01-26 15:12:46,996 - DEBUG - Epoch 37: MGDA alpha=0.005, L_rec=0.6492, L_fair=0.0001
+2026-01-26 15:12:50,255 - DEBUG - Epoch 38: MGDA alpha=0.006, L_rec=0.6438, L_fair=0.0001
+2026-01-26 15:12:53,514 - DEBUG - Epoch 39: MGDA alpha=0.008, L_rec=0.6362, L_fair=0.0001
+2026-01-26 15:12:56,805 - DEBUG - Epoch 40: MGDA alpha=0.008, L_rec=0.6288, L_fair=0.0002
+2026-01-26 15:12:56,941 - INFO - Epoch 040 | Loss=0.0190 | Val Recall@20=0.2290 | Val NDCG@20=0.1840 | Val Fairness_Gap=0.0440
+2026-01-26 15:13:00,268 - DEBUG - Epoch 41: MGDA alpha=0.010, L_rec=0.6230, L_fair=0.0002
+2026-01-26 15:13:03,553 - DEBUG - Epoch 42: MGDA alpha=0.007, L_rec=0.6119, L_fair=0.0002
+2026-01-26 15:13:06,764 - DEBUG - Epoch 43: MGDA alpha=0.009, L_rec=0.6065, L_fair=0.0002
+2026-01-26 15:13:10,047 - DEBUG - Epoch 44: MGDA alpha=0.010, L_rec=0.5991, L_fair=0.0002
+2026-01-26 15:13:13,327 - DEBUG - Epoch 45: MGDA alpha=0.010, L_rec=0.5888, L_fair=0.0002
+2026-01-26 15:13:13,467 - INFO - Epoch 045 | Loss=0.0170 | Val Recall@20=0.2410 | Val NDCG@20=0.1970 | Val Fairness_Gap=0.0440
+2026-01-26 15:13:16,930 - DEBUG - Epoch 46: MGDA alpha=0.010, L_rec=0.5818, L_fair=0.0002
+2026-01-26 15:13:20,221 - DEBUG - Epoch 47: MGDA alpha=0.008, L_rec=0.5734, L_fair=0.0002
+2026-01-26 15:13:23,548 - DEBUG - Epoch 48: MGDA alpha=0.008, L_rec=0.5603, L_fair=0.0002
+2026-01-26 15:13:26,819 - DEBUG - Epoch 49: MGDA alpha=0.004, L_rec=0.5503, L_fair=0.0002
+2026-01-26 15:13:30,137 - DEBUG - Epoch 50: MGDA alpha=0.007, L_rec=0.5359, L_fair=0.0002
+2026-01-26 15:13:30,283 - INFO - Epoch 050 | Loss=0.0160 | Val Recall@20=0.2530 | Val NDCG@20=0.2060 | Val Fairness_Gap=0.0540
+2026-01-26 15:13:33,595 - DEBUG - Epoch 51: MGDA alpha=0.006, L_rec=0.5302, L_fair=0.0002
+2026-01-26 15:13:36,858 - DEBUG - Epoch 52: MGDA alpha=0.007, L_rec=0.5187, L_fair=0.0002
+2026-01-26 15:13:40,157 - DEBUG - Epoch 53: MGDA alpha=0.009, L_rec=0.5036, L_fair=0.0002
+2026-01-26 15:13:43,454 - DEBUG - Epoch 54: MGDA alpha=0.010, L_rec=0.4983, L_fair=0.0003
+2026-01-26 15:13:46,812 - DEBUG - Epoch 55: MGDA alpha=0.011, L_rec=0.4842, L_fair=0.0003
+2026-01-26 15:13:46,955 - INFO - Epoch 055 | Loss=0.0140 | Val Recall@20=0.2620 | Val NDCG@20=0.2140 | Val Fairness_Gap=0.0580
+2026-01-26 15:13:50,293 - DEBUG - Epoch 56: MGDA alpha=0.009, L_rec=0.4729, L_fair=0.0003
+2026-01-26 15:13:53,588 - DEBUG - Epoch 57: MGDA alpha=0.013, L_rec=0.4536, L_fair=0.0003
+2026-01-26 15:13:56,949 - DEBUG - Epoch 58: MGDA alpha=0.019, L_rec=0.4573, L_fair=0.0004
+2026-01-26 15:14:00,691 - DEBUG - Epoch 59: MGDA alpha=0.016, L_rec=0.4389, L_fair=0.0004
+2026-01-26 15:14:04,088 - DEBUG - Epoch 60: MGDA alpha=0.019, L_rec=0.4317, L_fair=0.0004
+2026-01-26 15:14:04,224 - INFO - Epoch 060 | Loss=0.0130 | Val Recall@20=0.2660 | Val NDCG@20=0.2180 | Val Fairness_Gap=0.0600
+2026-01-26 15:14:07,599 - DEBUG - Epoch 61: MGDA alpha=0.024, L_rec=0.4228, L_fair=0.0005
+2026-01-26 15:14:10,904 - DEBUG - Epoch 62: MGDA alpha=0.026, L_rec=0.3984, L_fair=0.0005
+2026-01-26 15:14:14,188 - DEBUG - Epoch 63: MGDA alpha=0.032, L_rec=0.3957, L_fair=0.0006
+2026-01-26 15:14:17,630 - DEBUG - Epoch 64: MGDA alpha=0.029, L_rec=0.3974, L_fair=0.0006
+2026-01-26 15:14:20,977 - DEBUG - Epoch 65: MGDA alpha=0.042, L_rec=0.3817, L_fair=0.0007
+2026-01-26 15:14:21,117 - INFO - Epoch 065 | Loss=0.0110 | Val Recall@20=0.2690 | Val NDCG@20=0.2220 | Val Fairness_Gap=0.0640
+2026-01-26 15:14:24,480 - DEBUG - Epoch 66: MGDA alpha=0.050, L_rec=0.3717, L_fair=0.0008
+2026-01-26 15:14:28,016 - DEBUG - Epoch 67: MGDA alpha=0.057, L_rec=0.3533, L_fair=0.0008
+2026-01-26 15:14:31,440 - DEBUG - Epoch 68: MGDA alpha=0.066, L_rec=0.3537, L_fair=0.0009
+2026-01-26 15:14:35,196 - DEBUG - Epoch 69: MGDA alpha=0.069, L_rec=0.3486, L_fair=0.0009
+2026-01-26 15:14:38,585 - DEBUG - Epoch 70: MGDA alpha=0.069, L_rec=0.3334, L_fair=0.0010
+2026-01-26 15:14:38,721 - INFO - Epoch 070 | Loss=0.0100 | Val Recall@20=0.2710 | Val NDCG@20=0.2230 | Val Fairness_Gap=0.0700
+2026-01-26 15:14:42,134 - DEBUG - Epoch 71: MGDA alpha=0.084, L_rec=0.3325, L_fair=0.0011
+2026-01-26 15:14:45,501 - DEBUG - Epoch 72: MGDA alpha=0.089, L_rec=0.3204, L_fair=0.0011
+2026-01-26 15:14:48,990 - DEBUG - Epoch 73: MGDA alpha=0.101, L_rec=0.3306, L_fair=0.0012
+2026-01-26 15:14:52,315 - DEBUG - Epoch 74: MGDA alpha=0.104, L_rec=0.3313, L_fair=0.0013
+2026-01-26 15:14:55,620 - DEBUG - Epoch 75: MGDA alpha=0.120, L_rec=0.2973, L_fair=0.0013
+2026-01-26 15:14:55,759 - INFO - Epoch 075 | Loss=0.0090 | Val Recall@20=0.2740 | Val NDCG@20=0.2240 | Val Fairness_Gap=0.0740
+2026-01-26 15:14:59,124 - DEBUG - Epoch 76: MGDA alpha=0.143, L_rec=0.3135, L_fair=0.0014
+2026-01-26 15:15:02,445 - DEBUG - Epoch 77: MGDA alpha=0.151, L_rec=0.3087, L_fair=0.0015
+2026-01-26 15:15:05,730 - DEBUG - Epoch 78: MGDA alpha=0.151, L_rec=0.2800, L_fair=0.0016
+2026-01-26 15:15:09,011 - DEBUG - Epoch 79: MGDA alpha=0.187, L_rec=0.2899, L_fair=0.0017
+2026-01-26 15:15:12,248 - DEBUG - Epoch 80: MGDA alpha=0.187, L_rec=0.2795, L_fair=0.0018
+2026-01-26 15:15:12,381 - INFO - Epoch 080 | Loss=0.0080 | Val Recall@20=0.2720 | Val NDCG@20=0.2230 | Val Fairness_Gap=0.0800
+2026-01-26 15:15:15,699 - DEBUG - Epoch 81: MGDA alpha=0.203, L_rec=0.2712, L_fair=0.0019
+2026-01-26 15:15:18,958 - DEBUG - Epoch 82: MGDA alpha=0.224, L_rec=0.2789, L_fair=0.0020
+2026-01-26 15:15:22,223 - DEBUG - Epoch 83: MGDA alpha=0.228, L_rec=0.2708, L_fair=0.0021
+2026-01-26 15:15:25,497 - DEBUG - Epoch 84: MGDA alpha=0.258, L_rec=0.2759, L_fair=0.0022
+2026-01-26 15:15:28,746 - DEBUG - Epoch 85: MGDA alpha=0.282, L_rec=0.2629, L_fair=0.0023
+2026-01-26 15:15:28,889 - INFO - Epoch 085 | Loss=0.0080 | Val Recall@20=0.2730 | Val NDCG@20=0.2240 | Val Fairness_Gap=0.0800
+2026-01-26 15:15:32,248 - DEBUG - Epoch 86: MGDA alpha=0.291, L_rec=0.2573, L_fair=0.0024
+2026-01-26 15:15:35,541 - DEBUG - Epoch 87: MGDA alpha=0.294, L_rec=0.2687, L_fair=0.0025
+2026-01-26 15:15:38,868 - DEBUG - Epoch 88: MGDA alpha=0.321, L_rec=0.2699, L_fair=0.0027
+2026-01-26 15:15:42,233 - DEBUG - Epoch 89: MGDA alpha=0.334, L_rec=0.2553, L_fair=0.0027
+2026-01-26 15:15:45,530 - DEBUG - Epoch 90: MGDA alpha=0.338, L_rec=0.2633, L_fair=0.0028
+2026-01-26 15:15:45,670 - INFO - Epoch 090 | Loss=0.0080 | Val Recall@20=0.2720 | Val NDCG@20=0.2240 | Val Fairness_Gap=0.0790
+2026-01-26 15:15:49,022 - DEBUG - Epoch 91: MGDA alpha=0.376, L_rec=0.2342, L_fair=0.0029
+2026-01-26 15:15:52,366 - DEBUG - Epoch 92: MGDA alpha=0.356, L_rec=0.2534, L_fair=0.0030
+2026-01-26 15:15:55,662 - DEBUG - Epoch 93: MGDA alpha=0.368, L_rec=0.2502, L_fair=0.0031
+2026-01-26 15:15:58,962 - DEBUG - Epoch 94: MGDA alpha=0.367, L_rec=0.2489, L_fair=0.0031
+2026-01-26 15:16:02,294 - DEBUG - Epoch 95: MGDA alpha=0.382, L_rec=0.2518, L_fair=0.0032
+2026-01-26 15:16:02,422 - INFO - Epoch 095 | Loss=0.0070 | Val Recall@20=0.2730 | Val NDCG@20=0.2250 | Val Fairness_Gap=0.0800
+2026-01-26 15:16:06,361 - DEBUG - Epoch 96: MGDA alpha=0.387, L_rec=0.2535, L_fair=0.0033
+2026-01-26 15:16:10,151 - DEBUG - Epoch 97: MGDA alpha=0.416, L_rec=0.2328, L_fair=0.0033
+2026-01-26 15:16:13,528 - DEBUG - Epoch 98: MGDA alpha=0.412, L_rec=0.2320, L_fair=0.0035
+2026-01-26 15:16:16,972 - DEBUG - Epoch 99: MGDA alpha=0.412, L_rec=0.2441, L_fair=0.0036
+2026-01-26 15:16:20,319 - DEBUG - Epoch 100: MGDA alpha=0.415, L_rec=0.2421, L_fair=0.0037
+2026-01-26 15:16:20,460 - INFO - Epoch 100 | Loss=0.0070 | Val Recall@20=0.2720 | Val NDCG@20=0.2250 | Val Fairness_Gap=0.0800
+2026-01-26 15:16:23,908 - DEBUG - Epoch 101: MGDA alpha=0.430, L_rec=0.2462, L_fair=0.0039
+2026-01-26 15:16:27,242 - DEBUG - Epoch 102: MGDA alpha=0.463, L_rec=0.2350, L_fair=0.0040
+2026-01-26 15:16:30,542 - DEBUG - Epoch 103: MGDA alpha=0.453, L_rec=0.2286, L_fair=0.0040
+2026-01-26 15:16:33,877 - DEBUG - Epoch 104: MGDA alpha=0.498, L_rec=0.2132, L_fair=0.0041
+2026-01-26 15:16:37,248 - DEBUG - Epoch 105: MGDA alpha=0.445, L_rec=0.2478, L_fair=0.0042
+2026-01-26 15:16:37,390 - INFO - Epoch 105 | Loss=0.0060 | Val Recall@20=0.2730 | Val NDCG@20=0.2260 | Val Fairness_Gap=0.0800
+2026-01-26 15:16:40,790 - DEBUG - Epoch 106: MGDA alpha=0.501, L_rec=0.2117, L_fair=0.0042
+2026-01-26 15:16:44,192 - DEBUG - Epoch 107: MGDA alpha=0.500, L_rec=0.2132, L_fair=0.0043
+2026-01-26 15:16:47,541 - DEBUG - Epoch 108: MGDA alpha=0.464, L_rec=0.2301, L_fair=0.0043
+2026-01-26 15:16:50,979 - DEBUG - Epoch 109: MGDA alpha=0.519, L_rec=0.2225, L_fair=0.0045
+2026-01-26 15:16:54,291 - DEBUG - Epoch 110: MGDA alpha=0.514, L_rec=0.2314, L_fair=0.0046
+2026-01-26 15:16:54,430 - INFO - Epoch 110 | Loss=0.0060 | Val Recall@20=0.2740 | Val NDCG@20=0.2260 | Val Fairness_Gap=0.0760
+2026-01-26 15:16:57,825 - DEBUG - Epoch 111: MGDA alpha=0.548, L_rec=0.2139, L_fair=0.0048
+2026-01-26 15:17:01,231 - DEBUG - Epoch 112: MGDA alpha=0.566, L_rec=0.2143, L_fair=0.0049
+2026-01-26 15:17:04,555 - DEBUG - Epoch 113: MGDA alpha=0.508, L_rec=0.2289, L_fair=0.0050
+2026-01-26 15:17:07,849 - DEBUG - Epoch 114: MGDA alpha=0.505, L_rec=0.2191, L_fair=0.0051
+2026-01-26 15:17:11,197 - DEBUG - Epoch 115: MGDA alpha=0.525, L_rec=0.2139, L_fair=0.0051
+2026-01-26 15:17:11,371 - INFO - Epoch 115 | Loss=0.0070 | Val Recall@20=0.2740 | Val NDCG@20=0.2270 | Val Fairness_Gap=0.0770
+2026-01-26 15:17:14,844 - DEBUG - Epoch 116: MGDA alpha=0.514, L_rec=0.2386, L_fair=0.0052
+2026-01-26 15:17:18,193 - DEBUG - Epoch 117: MGDA alpha=0.509, L_rec=0.2236, L_fair=0.0052
+2026-01-26 15:17:21,501 - DEBUG - Epoch 118: MGDA alpha=0.553, L_rec=0.2072, L_fair=0.0054
+2026-01-26 15:17:24,840 - DEBUG - Epoch 119: MGDA alpha=0.558, L_rec=0.2116, L_fair=0.0055
+2026-01-26 15:17:28,176 - DEBUG - Epoch 120: MGDA alpha=0.565, L_rec=0.2161, L_fair=0.0055
+2026-01-26 15:17:28,312 - INFO - Epoch 120 | Loss=0.0060 | Val Recall@20=0.2750 | Val NDCG@20=0.2280 | Val Fairness_Gap=0.0770
+2026-01-26 15:17:31,712 - DEBUG - Epoch 121: MGDA alpha=0.564, L_rec=0.2059, L_fair=0.0056
+2026-01-26 15:17:35,021 - DEBUG - Epoch 122: MGDA alpha=0.576, L_rec=0.1998, L_fair=0.0057
+2026-01-26 15:17:38,340 - DEBUG - Epoch 123: MGDA alpha=0.555, L_rec=0.2151, L_fair=0.0057
+2026-01-26 15:17:41,657 - DEBUG - Epoch 124: MGDA alpha=0.553, L_rec=0.2096, L_fair=0.0059
+2026-01-26 15:17:44,969 - DEBUG - Epoch 125: MGDA alpha=0.570, L_rec=0.2194, L_fair=0.0060
+2026-01-26 15:17:45,107 - INFO - Epoch 125 | Loss=0.0070 | Val Recall@20=0.2750 | Val NDCG@20=0.2270 | Val Fairness_Gap=0.0820
+2026-01-26 15:17:48,523 - DEBUG - Epoch 126: MGDA alpha=0.562, L_rec=0.2182, L_fair=0.0060
+2026-01-26 15:17:51,851 - DEBUG - Epoch 127: MGDA alpha=0.559, L_rec=0.2281, L_fair=0.0061
+2026-01-26 15:17:55,148 - DEBUG - Epoch 128: MGDA alpha=0.560, L_rec=0.2126, L_fair=0.0062
+2026-01-26 15:17:58,566 - DEBUG - Epoch 129: MGDA alpha=0.620, L_rec=0.1918, L_fair=0.0063
+2026-01-26 15:18:01,918 - DEBUG - Epoch 130: MGDA alpha=0.600, L_rec=0.1944, L_fair=0.0064
+2026-01-26 15:18:02,052 - INFO - Epoch 130 | Loss=0.0060 | Val Recall@20=0.2750 | Val NDCG@20=0.2270 | Val Fairness_Gap=0.0830
+2026-01-26 15:18:05,470 - DEBUG - Epoch 131: MGDA alpha=0.538, L_rec=0.2303, L_fair=0.0065
+2026-01-26 15:18:08,803 - DEBUG - Epoch 132: MGDA alpha=0.583, L_rec=0.2047, L_fair=0.0065
+2026-01-26 15:18:12,133 - DEBUG - Epoch 133: MGDA alpha=0.528, L_rec=0.2384, L_fair=0.0065
+2026-01-26 15:18:15,416 - DEBUG - Epoch 134: MGDA alpha=0.575, L_rec=0.2100, L_fair=0.0066
+2026-01-26 15:18:18,744 - DEBUG - Epoch 135: MGDA alpha=0.500, L_rec=0.2389, L_fair=0.0065
+2026-01-26 15:18:18,872 - INFO - Epoch 135 | Loss=0.0070 | Val Recall@20=0.2770 | Val NDCG@20=0.2280 | Val Fairness_Gap=0.0860
+2026-01-26 15:18:22,253 - DEBUG - Epoch 136: MGDA alpha=0.527, L_rec=0.2352, L_fair=0.0066
+2026-01-26 15:18:25,598 - DEBUG - Epoch 137: MGDA alpha=0.519, L_rec=0.2335, L_fair=0.0067
+2026-01-26 15:18:28,908 - DEBUG - Epoch 138: MGDA alpha=0.536, L_rec=0.2212, L_fair=0.0067
+2026-01-26 15:18:32,217 - DEBUG - Epoch 139: MGDA alpha=0.489, L_rec=0.2473, L_fair=0.0067
+2026-01-26 15:18:35,481 - DEBUG - Epoch 140: MGDA alpha=0.562, L_rec=0.2106, L_fair=0.0068
+2026-01-26 15:18:35,614 - INFO - Epoch 140 | Loss=0.0060 | Val Recall@20=0.2780 | Val NDCG@20=0.2300 | Val Fairness_Gap=0.0880
+2026-01-26 15:18:38,984 - DEBUG - Epoch 141: MGDA alpha=0.553, L_rec=0.2214, L_fair=0.0069
+2026-01-26 15:18:42,263 - DEBUG - Epoch 142: MGDA alpha=0.562, L_rec=0.2012, L_fair=0.0070
+2026-01-26 15:18:45,560 - DEBUG - Epoch 143: MGDA alpha=0.571, L_rec=0.2059, L_fair=0.0071
+2026-01-26 15:18:49,885 - DEBUG - Epoch 144: MGDA alpha=0.589, L_rec=0.1957, L_fair=0.0071
+2026-01-26 15:18:53,890 - DEBUG - Epoch 145: MGDA alpha=0.580, L_rec=0.1942, L_fair=0.0072
+2026-01-26 15:18:54,060 - INFO - Epoch 145 | Loss=0.0060 | Val Recall@20=0.2780 | Val NDCG@20=0.2310 | Val Fairness_Gap=0.0930
+2026-01-26 15:18:58,319 - DEBUG - Epoch 146: MGDA alpha=0.543, L_rec=0.2145, L_fair=0.0072
+2026-01-26 15:19:03,376 - DEBUG - Epoch 147: MGDA alpha=0.569, L_rec=0.1976, L_fair=0.0073
+2026-01-26 15:19:09,923 - DEBUG - Epoch 148: MGDA alpha=0.533, L_rec=0.2325, L_fair=0.0074
+2026-01-26 15:19:16,301 - DEBUG - Epoch 149: MGDA alpha=0.572, L_rec=0.2147, L_fair=0.0075
+2026-01-26 15:19:21,284 - DEBUG - Epoch 150: MGDA alpha=0.526, L_rec=0.2199, L_fair=0.0074
+2026-01-26 15:19:21,539 - INFO - Epoch 150 | Loss=0.0060 | Val Recall@20=0.2770 | Val NDCG@20=0.2300 | Val Fairness_Gap=0.0820
+2026-01-26 15:19:26,304 - DEBUG - Epoch 151: MGDA alpha=0.521, L_rec=0.2278, L_fair=0.0074
+2026-01-26 15:19:30,834 - DEBUG - Epoch 152: MGDA alpha=0.568, L_rec=0.1953, L_fair=0.0074
+2026-01-26 15:19:35,336 - DEBUG - Epoch 153: MGDA alpha=0.528, L_rec=0.2186, L_fair=0.0074
+2026-01-26 15:19:40,027 - DEBUG - Epoch 154: MGDA alpha=0.565, L_rec=0.2012, L_fair=0.0074
+2026-01-26 15:19:44,387 - DEBUG - Epoch 155: MGDA alpha=0.544, L_rec=0.2183, L_fair=0.0074
+2026-01-26 15:19:44,558 - INFO - Epoch 155 | Loss=0.0060 | Val Recall@20=0.2770 | Val NDCG@20=0.2290 | Val Fairness_Gap=0.0890
+2026-01-26 15:19:49,188 - DEBUG - Epoch 156: MGDA alpha=0.551, L_rec=0.2106, L_fair=0.0075
+2026-01-26 15:19:53,430 - DEBUG - Epoch 157: MGDA alpha=0.589, L_rec=0.1917, L_fair=0.0076
+2026-01-26 15:19:57,969 - DEBUG - Epoch 158: MGDA alpha=0.550, L_rec=0.2126, L_fair=0.0077
+2026-01-26 15:20:03,090 - DEBUG - Epoch 159: MGDA alpha=0.590, L_rec=0.2039, L_fair=0.0077
+2026-01-26 15:20:09,850 - DEBUG - Epoch 160: MGDA alpha=0.595, L_rec=0.2069, L_fair=0.0077
+2026-01-26 15:20:10,136 - INFO - Epoch 160 | Loss=0.0060 | Val Recall@20=0.2780 | Val NDCG@20=0.2290 | Val Fairness_Gap=0.0910
+2026-01-26 15:20:15,620 - DEBUG - Epoch 161: MGDA alpha=0.485, L_rec=0.2542, L_fair=0.0077
+2026-01-26 15:20:20,449 - DEBUG - Epoch 162: MGDA alpha=0.528, L_rec=0.2343, L_fair=0.0079
+2026-01-26 15:20:24,474 - DEBUG - Epoch 163: MGDA alpha=0.567, L_rec=0.2154, L_fair=0.0078
+2026-01-26 15:20:28,294 - DEBUG - Epoch 164: MGDA alpha=0.580, L_rec=0.2062, L_fair=0.0078
+2026-01-26 15:20:31,880 - DEBUG - Epoch 165: MGDA alpha=0.585, L_rec=0.1993, L_fair=0.0079
+2026-01-26 15:20:32,028 - INFO - Epoch 165 | Loss=0.0060 | Val Recall@20=0.2770 | Val NDCG@20=0.2280 | Val Fairness_Gap=0.0920
+2026-01-26 15:20:35,820 - DEBUG - Epoch 166: MGDA alpha=0.574, L_rec=0.2104, L_fair=0.0079
+2026-01-26 15:20:39,636 - DEBUG - Epoch 167: MGDA alpha=0.567, L_rec=0.2006, L_fair=0.0079
+2026-01-26 15:20:43,196 - DEBUG - Epoch 168: MGDA alpha=0.578, L_rec=0.1941, L_fair=0.0080
+2026-01-26 15:20:46,964 - DEBUG - Epoch 169: MGDA alpha=0.552, L_rec=0.2167, L_fair=0.0080
+2026-01-26 15:20:51,070 - DEBUG - Epoch 170: MGDA alpha=0.560, L_rec=0.2135, L_fair=0.0080
+2026-01-26 15:20:51,239 - INFO - Epoch 170 | Loss=0.0060 | Val Recall@20=0.2780 | Val NDCG@20=0.2290 | Val Fairness_Gap=0.0860
+2026-01-26 15:20:55,028 - DEBUG - Epoch 171: MGDA alpha=0.532, L_rec=0.2208, L_fair=0.0080
+2026-01-26 15:20:58,811 - DEBUG - Epoch 172: MGDA alpha=0.563, L_rec=0.2083, L_fair=0.0080
+2026-01-26 15:21:02,972 - DEBUG - Epoch 173: MGDA alpha=0.552, L_rec=0.2031, L_fair=0.0080
+2026-01-26 15:21:08,388 - DEBUG - Epoch 174: MGDA alpha=0.551, L_rec=0.2070, L_fair=0.0079
+2026-01-26 15:21:13,674 - DEBUG - Epoch 175: MGDA alpha=0.528, L_rec=0.2324, L_fair=0.0079
+2026-01-26 15:21:13,888 - INFO - Epoch 175 | Loss=0.0060 | Val Recall@20=0.2760 | Val NDCG@20=0.2270 | Val Fairness_Gap=0.0870
+2026-01-26 15:21:18,619 - DEBUG - Epoch 176: MGDA alpha=0.502, L_rec=0.2402, L_fair=0.0079
+2026-01-26 15:21:23,487 - DEBUG - Epoch 177: MGDA alpha=0.526, L_rec=0.2109, L_fair=0.0079
+2026-01-26 15:21:28,596 - DEBUG - Epoch 178: MGDA alpha=0.532, L_rec=0.2256, L_fair=0.0079
+2026-01-26 15:21:32,896 - DEBUG - Epoch 179: MGDA alpha=0.594, L_rec=0.2004, L_fair=0.0079
+2026-01-26 15:21:37,402 - DEBUG - Epoch 180: MGDA alpha=0.619, L_rec=0.1896, L_fair=0.0079
+2026-01-26 15:21:37,636 - INFO - Epoch 180 | Loss=0.0060 | Val Recall@20=0.2750 | Val NDCG@20=0.2280 | Val Fairness_Gap=0.0880
+2026-01-26 15:21:41,876 - DEBUG - Epoch 181: MGDA alpha=0.636, L_rec=0.1854, L_fair=0.0079
+2026-01-26 15:21:46,223 - DEBUG - Epoch 182: MGDA alpha=0.608, L_rec=0.2008, L_fair=0.0079
+2026-01-26 15:21:50,425 - DEBUG - Epoch 183: MGDA alpha=0.629, L_rec=0.1991, L_fair=0.0079
+2026-01-26 15:21:54,614 - DEBUG - Epoch 184: MGDA alpha=0.601, L_rec=0.2020, L_fair=0.0080
+2026-01-26 15:21:58,821 - DEBUG - Epoch 185: MGDA alpha=0.661, L_rec=0.1963, L_fair=0.0081
+2026-01-26 15:21:58,997 - INFO - Epoch 185 | Loss=0.0050 | Val Recall@20=0.2770 | Val NDCG@20=0.2300 | Val Fairness_Gap=0.0890
+2026-01-26 15:22:03,694 - DEBUG - Epoch 186: MGDA alpha=0.594, L_rec=0.2139, L_fair=0.0082
+2026-01-26 15:22:08,553 - DEBUG - Epoch 187: MGDA alpha=0.647, L_rec=0.2022, L_fair=0.0083
+2026-01-26 15:22:13,507 - DEBUG - Epoch 188: MGDA alpha=0.633, L_rec=0.1925, L_fair=0.0083
+2026-01-26 15:22:18,835 - DEBUG - Epoch 189: MGDA alpha=0.640, L_rec=0.2009, L_fair=0.0083
+2026-01-26 15:22:23,660 - DEBUG - Epoch 190: MGDA alpha=0.567, L_rec=0.2348, L_fair=0.0084
+2026-01-26 15:22:23,929 - INFO - Epoch 190 | Loss=0.0060 | Val Recall@20=0.2780 | Val NDCG@20=0.2300 | Val Fairness_Gap=0.0910
+2026-01-26 15:22:23,930 - INFO - Early stopping triggered
+2026-01-26 15:22:23,931 - INFO - Final Test Evaluation
+2026-01-26 15:22:24,153 - INFO - FINAL TEST RESULTS | Recall@20=0.2540 | NDCG@20=0.2860 | Val Fairness_Gap=0.0860
+2026-01-26 15:45:01,294 - INFO - Loading data from Dataset
+2026-01-26 15:45:01,522 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-26 15:45:02,645 - INFO - Starting RUN 27
+2026-01-26 15:45:02,645 - INFO - Starting Training:
+2026-01-26 15:45:06,691 - DEBUG - Epoch 1: MGDA alpha=0.000, L_rec=0.6937, L_fair=0.0000
+2026-01-26 15:45:09,587 - DEBUG - Epoch 2: MGDA alpha=0.000, L_rec=0.6933, L_fair=0.0000
+2026-01-26 15:45:12,426 - DEBUG - Epoch 3: MGDA alpha=0.000, L_rec=0.6931, L_fair=0.0000
+2026-01-26 15:45:15,326 - DEBUG - Epoch 4: MGDA alpha=0.000, L_rec=0.6931, L_fair=0.0000
+2026-01-26 15:45:18,430 - DEBUG - Epoch 5: MGDA alpha=0.000, L_rec=0.6923, L_fair=0.0000
+2026-01-26 15:45:18,543 - INFO - Epoch 005 | Loss=0.0200 | Val Recall@20=0.0530 | Val NDCG@20=0.0440 | Val Fairness_Gap=0.0260
+2026-01-26 15:45:21,963 - DEBUG - Epoch 6: MGDA alpha=0.000, L_rec=0.6926, L_fair=0.0000
+2026-01-26 15:45:25,382 - DEBUG - Epoch 7: MGDA alpha=0.000, L_rec=0.6920, L_fair=0.0000
+2026-01-26 15:45:28,825 - DEBUG - Epoch 8: MGDA alpha=0.000, L_rec=0.6927, L_fair=0.0000
+2026-01-26 15:45:32,221 - DEBUG - Epoch 9: MGDA alpha=0.000, L_rec=0.6927, L_fair=0.0000
+2026-01-26 15:45:35,514 - DEBUG - Epoch 10: MGDA alpha=0.000, L_rec=0.6921, L_fair=0.0000
+2026-01-26 15:45:35,651 - INFO - Epoch 010 | Loss=0.0200 | Val Recall@20=0.0550 | Val NDCG@20=0.0450 | Val Fairness_Gap=0.0220
+2026-01-26 15:45:39,091 - DEBUG - Epoch 11: MGDA alpha=0.000, L_rec=0.6912, L_fair=0.0000
+2026-01-26 15:45:42,495 - DEBUG - Epoch 12: MGDA alpha=0.000, L_rec=0.6919, L_fair=0.0000
+2026-01-26 15:45:45,804 - DEBUG - Epoch 13: MGDA alpha=0.000, L_rec=0.6915, L_fair=0.0000
+2026-01-26 15:45:49,036 - DEBUG - Epoch 14: MGDA alpha=0.000, L_rec=0.6908, L_fair=0.0000
+2026-01-26 15:45:52,297 - DEBUG - Epoch 15: MGDA alpha=0.000, L_rec=0.6901, L_fair=0.0000
+2026-01-26 15:45:52,432 - INFO - Epoch 015 | Loss=0.0200 | Val Recall@20=0.0670 | Val NDCG@20=0.0540 | Val Fairness_Gap=0.0210
+2026-01-26 15:45:55,799 - DEBUG - Epoch 16: MGDA alpha=0.000, L_rec=0.6900, L_fair=0.0000
+2026-01-26 15:45:59,060 - DEBUG - Epoch 17: MGDA alpha=0.000, L_rec=0.6893, L_fair=0.0000
+2026-01-26 15:46:02,366 - DEBUG - Epoch 18: MGDA alpha=0.000, L_rec=0.6897, L_fair=0.0000
+2026-01-26 15:46:05,634 - DEBUG - Epoch 19: MGDA alpha=0.000, L_rec=0.6889, L_fair=0.0000
+2026-01-26 15:46:09,270 - DEBUG - Epoch 20: MGDA alpha=0.000, L_rec=0.6873, L_fair=0.0000
+2026-01-26 15:46:09,402 - INFO - Epoch 020 | Loss=0.0200 | Val Recall@20=0.0860 | Val NDCG@20=0.0700 | Val Fairness_Gap=0.0230
+2026-01-26 15:46:13,129 - DEBUG - Epoch 21: MGDA alpha=0.000, L_rec=0.6870, L_fair=0.0000
+2026-01-26 15:46:16,550 - DEBUG - Epoch 22: MGDA alpha=0.000, L_rec=0.6855, L_fair=0.0000
+2026-01-26 15:46:19,750 - DEBUG - Epoch 23: MGDA alpha=0.000, L_rec=0.6848, L_fair=0.0000
+2026-01-26 15:46:22,936 - DEBUG - Epoch 24: MGDA alpha=0.000, L_rec=0.6836, L_fair=0.0000
+2026-01-26 15:46:26,155 - DEBUG - Epoch 25: MGDA alpha=0.000, L_rec=0.6819, L_fair=0.0000
+2026-01-26 15:46:26,299 - INFO - Epoch 025 | Loss=0.0200 | Val Recall@20=0.1320 | Val NDCG@20=0.1070 | Val Fairness_Gap=0.0300
+2026-01-26 15:46:29,589 - DEBUG - Epoch 26: MGDA alpha=0.000, L_rec=0.6797, L_fair=0.0000
+2026-01-26 15:46:32,785 - DEBUG - Epoch 27: MGDA alpha=0.000, L_rec=0.6782, L_fair=0.0000
+2026-01-26 15:46:36,048 - DEBUG - Epoch 28: MGDA alpha=0.000, L_rec=0.6764, L_fair=0.0000
+2026-01-26 15:46:39,212 - DEBUG - Epoch 29: MGDA alpha=0.000, L_rec=0.6728, L_fair=0.0000
+2026-01-26 15:46:42,416 - DEBUG - Epoch 30: MGDA alpha=0.000, L_rec=0.6709, L_fair=0.0000
+2026-01-26 15:46:42,556 - INFO - Epoch 030 | Loss=0.0200 | Val Recall@20=0.1930 | Val NDCG@20=0.1520 | Val Fairness_Gap=0.0650
+2026-01-26 15:46:45,809 - DEBUG - Epoch 31: MGDA alpha=0.000, L_rec=0.6685, L_fair=0.0000
+2026-01-26 15:46:49,064 - DEBUG - Epoch 32: MGDA alpha=0.000, L_rec=0.6645, L_fair=0.0000
+2026-01-26 15:46:52,254 - DEBUG - Epoch 33: MGDA alpha=0.000, L_rec=0.6598, L_fair=0.0000
+2026-01-26 15:46:55,452 - DEBUG - Epoch 34: MGDA alpha=0.945, L_rec=0.6548, L_fair=0.0002
+2026-01-26 15:46:58,616 - DEBUG - Epoch 35: MGDA alpha=0.943, L_rec=0.6508, L_fair=0.0011
+2026-01-26 15:46:58,745 - INFO - Epoch 035 | Loss=0.0190 | Val Recall@20=0.2210 | Val NDCG@20=0.1750 | Val Fairness_Gap=0.0800
+2026-01-26 15:47:02,036 - DEBUG - Epoch 36: MGDA alpha=0.949, L_rec=0.6447, L_fair=0.0019
+2026-01-26 15:47:05,462 - DEBUG - Epoch 37: MGDA alpha=0.989, L_rec=0.6378, L_fair=0.0034
+2026-01-26 15:47:08,665 - DEBUG - Epoch 38: MGDA alpha=0.986, L_rec=0.6299, L_fair=0.0054
+2026-01-26 15:47:11,924 - DEBUG - Epoch 39: MGDA alpha=0.993, L_rec=0.6213, L_fair=0.0080
+2026-01-26 15:47:15,127 - DEBUG - Epoch 40: MGDA alpha=0.994, L_rec=0.6163, L_fair=0.0112
+2026-01-26 15:47:15,261 - INFO - Epoch 040 | Loss=0.0180 | Val Recall@20=0.2410 | Val NDCG@20=0.1920 | Val Fairness_Gap=0.0950
+2026-01-26 15:47:18,555 - DEBUG - Epoch 41: MGDA alpha=0.994, L_rec=0.6119, L_fair=0.0143
+2026-01-26 15:47:21,697 - DEBUG - Epoch 42: MGDA alpha=0.992, L_rec=0.5950, L_fair=0.0164
+2026-01-26 15:47:24,923 - DEBUG - Epoch 43: MGDA alpha=0.991, L_rec=0.5902, L_fair=0.0183
+2026-01-26 15:47:28,097 - DEBUG - Epoch 44: MGDA alpha=0.990, L_rec=0.5801, L_fair=0.0197
+2026-01-26 15:47:31,243 - DEBUG - Epoch 45: MGDA alpha=0.988, L_rec=0.5725, L_fair=0.0204
+2026-01-26 15:47:31,372 - INFO - Epoch 045 | Loss=0.0170 | Val Recall@20=0.2510 | Val NDCG@20=0.2040 | Val Fairness_Gap=0.1010
+2026-01-26 15:47:34,660 - DEBUG - Epoch 46: MGDA alpha=0.983, L_rec=0.5571, L_fair=0.0214
+2026-01-26 15:47:37,956 - DEBUG - Epoch 47: MGDA alpha=0.982, L_rec=0.5477, L_fair=0.0225
+2026-01-26 15:47:41,263 - DEBUG - Epoch 48: MGDA alpha=0.976, L_rec=0.5367, L_fair=0.0233
+2026-01-26 15:47:44,374 - DEBUG - Epoch 49: MGDA alpha=0.983, L_rec=0.5236, L_fair=0.0247
+2026-01-26 15:47:47,551 - DEBUG - Epoch 50: MGDA alpha=0.989, L_rec=0.5138, L_fair=0.0275
+2026-01-26 15:47:47,677 - INFO - Epoch 050 | Loss=0.0150 | Val Recall@20=0.2610 | Val NDCG@20=0.2140 | Val Fairness_Gap=0.0990
+2026-01-26 15:47:51,091 - DEBUG - Epoch 51: MGDA alpha=0.986, L_rec=0.5039, L_fair=0.0305
+2026-01-26 15:47:54,285 - DEBUG - Epoch 52: MGDA alpha=0.988, L_rec=0.4939, L_fair=0.0331
+2026-01-26 15:47:57,453 - DEBUG - Epoch 53: MGDA alpha=0.987, L_rec=0.4836, L_fair=0.0366
+2026-01-26 15:48:00,638 - DEBUG - Epoch 54: MGDA alpha=0.985, L_rec=0.4599, L_fair=0.0403
+2026-01-26 15:48:03,852 - DEBUG - Epoch 55: MGDA alpha=0.985, L_rec=0.4517, L_fair=0.0442
+2026-01-26 15:48:03,990 - INFO - Epoch 055 | Loss=0.0130 | Val Recall@20=0.2650 | Val NDCG@20=0.2190 | Val Fairness_Gap=0.1020
+2026-01-26 15:48:07,267 - DEBUG - Epoch 56: MGDA alpha=0.989, L_rec=0.4490, L_fair=0.0478
+2026-01-26 15:48:10,429 - DEBUG - Epoch 57: MGDA alpha=0.991, L_rec=0.4481, L_fair=0.0523
+2026-01-26 15:48:13,595 - DEBUG - Epoch 58: MGDA alpha=0.989, L_rec=0.4265, L_fair=0.0569
+2026-01-26 15:48:16,809 - DEBUG - Epoch 59: MGDA alpha=0.991, L_rec=0.4107, L_fair=0.0613
+2026-01-26 15:48:19,972 - DEBUG - Epoch 60: MGDA alpha=0.988, L_rec=0.4021, L_fair=0.0652
+2026-01-26 15:48:20,116 - INFO - Epoch 060 | Loss=0.0120 | Val Recall@20=0.2690 | Val NDCG@20=0.2220 | Val Fairness_Gap=0.1050
+2026-01-26 15:48:23,400 - DEBUG - Epoch 61: MGDA alpha=0.990, L_rec=0.3908, L_fair=0.0698
+2026-01-26 15:48:26,564 - DEBUG - Epoch 62: MGDA alpha=0.993, L_rec=0.3789, L_fair=0.0744
+2026-01-26 15:48:29,732 - DEBUG - Epoch 63: MGDA alpha=0.990, L_rec=0.3755, L_fair=0.0788
+2026-01-26 15:48:32,941 - DEBUG - Epoch 64: MGDA alpha=0.990, L_rec=0.3724, L_fair=0.0833
+2026-01-26 15:48:36,101 - DEBUG - Epoch 65: MGDA alpha=0.996, L_rec=0.3657, L_fair=0.0879
+2026-01-26 15:48:36,244 - INFO - Epoch 065 | Loss=0.0110 | Val Recall@20=0.2710 | Val NDCG@20=0.2240 | Val Fairness_Gap=0.1050
+2026-01-26 15:48:39,611 - DEBUG - Epoch 66: MGDA alpha=0.992, L_rec=0.3485, L_fair=0.0926
+2026-01-26 15:48:42,840 - DEBUG - Epoch 67: MGDA alpha=0.992, L_rec=0.3396, L_fair=0.0974
+2026-01-26 15:48:46,086 - DEBUG - Epoch 68: MGDA alpha=0.993, L_rec=0.3459, L_fair=0.1019
+2026-01-26 15:48:49,422 - DEBUG - Epoch 69: MGDA alpha=0.997, L_rec=0.3220, L_fair=0.1069
+2026-01-26 15:48:52,587 - DEBUG - Epoch 70: MGDA alpha=0.998, L_rec=0.3292, L_fair=0.1123
+2026-01-26 15:48:52,715 - INFO - Epoch 070 | Loss=0.0090 | Val Recall@20=0.2710 | Val NDCG@20=0.2250 | Val Fairness_Gap=0.1050
+2026-01-26 15:48:56,104 - DEBUG - Epoch 71: MGDA alpha=0.995, L_rec=0.3243, L_fair=0.1182
+2026-01-26 15:48:59,273 - DEBUG - Epoch 72: MGDA alpha=0.993, L_rec=0.3217, L_fair=0.1241
+2026-01-26 15:49:03,579 - DEBUG - Epoch 73: MGDA alpha=0.996, L_rec=0.3052, L_fair=0.1293
+2026-01-26 15:49:07,532 - DEBUG - Epoch 74: MGDA alpha=0.997, L_rec=0.2786, L_fair=0.1340
+2026-01-26 15:49:11,544 - DEBUG - Epoch 75: MGDA alpha=0.995, L_rec=0.2894, L_fair=0.1385
+2026-01-26 15:49:11,710 - INFO - Epoch 075 | Loss=0.0090 | Val Recall@20=0.2730 | Val NDCG@20=0.2260 | Val Fairness_Gap=0.1060
+2026-01-26 15:49:15,833 - DEBUG - Epoch 76: MGDA alpha=0.997, L_rec=0.2908, L_fair=0.1428
+2026-01-26 15:49:19,974 - DEBUG - Epoch 77: MGDA alpha=0.995, L_rec=0.2741, L_fair=0.1466
+2026-01-26 15:49:24,047 - DEBUG - Epoch 78: MGDA alpha=0.997, L_rec=0.2801, L_fair=0.1520
+2026-01-26 15:49:28,178 - DEBUG - Epoch 79: MGDA alpha=0.995, L_rec=0.2818, L_fair=0.1564
+2026-01-26 15:49:32,526 - DEBUG - Epoch 80: MGDA alpha=0.998, L_rec=0.2877, L_fair=0.1614
+2026-01-26 15:49:32,720 - INFO - Epoch 080 | Loss=0.0080 | Val Recall@20=0.2740 | Val NDCG@20=0.2270 | Val Fairness_Gap=0.1130
+2026-01-26 15:49:38,091 - DEBUG - Epoch 81: MGDA alpha=0.998, L_rec=0.2837, L_fair=0.1674
+2026-01-26 15:49:42,628 - DEBUG - Epoch 82: MGDA alpha=0.997, L_rec=0.2675, L_fair=0.1715
+2026-01-26 15:49:46,495 - DEBUG - Epoch 83: MGDA alpha=0.996, L_rec=0.2835, L_fair=0.1756
+2026-01-26 15:49:50,460 - DEBUG - Epoch 84: MGDA alpha=0.997, L_rec=0.2728, L_fair=0.1795
+2026-01-26 15:49:54,442 - DEBUG - Epoch 85: MGDA alpha=0.996, L_rec=0.2606, L_fair=0.1846
+2026-01-26 15:49:54,614 - INFO - Epoch 085 | Loss=0.0070 | Val Recall@20=0.2720 | Val NDCG@20=0.2270 | Val Fairness_Gap=0.1160
+2026-01-26 15:49:58,629 - DEBUG - Epoch 86: MGDA alpha=0.997, L_rec=0.2456, L_fair=0.1897
+2026-01-26 15:50:02,659 - DEBUG - Epoch 87: MGDA alpha=0.998, L_rec=0.2516, L_fair=0.1946
+2026-01-26 15:50:06,452 - DEBUG - Epoch 88: MGDA alpha=0.998, L_rec=0.2679, L_fair=0.1981
+2026-01-26 15:50:10,514 - DEBUG - Epoch 89: MGDA alpha=0.996, L_rec=0.2529, L_fair=0.2021
+2026-01-26 15:50:14,355 - DEBUG - Epoch 90: MGDA alpha=0.997, L_rec=0.2355, L_fair=0.2080
+2026-01-26 15:50:14,525 - INFO - Epoch 090 | Loss=0.0070 | Val Recall@20=0.2750 | Val NDCG@20=0.2290 | Val Fairness_Gap=0.1180
+2026-01-26 15:50:18,646 - DEBUG - Epoch 91: MGDA alpha=0.998, L_rec=0.2479, L_fair=0.2117
+2026-01-26 15:50:22,530 - DEBUG - Epoch 92: MGDA alpha=0.998, L_rec=0.2361, L_fair=0.2154
+2026-01-26 15:50:26,417 - DEBUG - Epoch 93: MGDA alpha=1.000, L_rec=0.2543, L_fair=0.2200
+2026-01-26 15:50:30,379 - DEBUG - Epoch 94: MGDA alpha=0.997, L_rec=0.2459, L_fair=0.2257
+2026-01-26 15:50:34,236 - DEBUG - Epoch 95: MGDA alpha=0.999, L_rec=0.2347, L_fair=0.2304
+2026-01-26 15:50:34,420 - INFO - Epoch 095 | Loss=0.0070 | Val Recall@20=0.2720 | Val NDCG@20=0.2280 | Val Fairness_Gap=0.1120
+2026-01-26 15:50:38,502 - DEBUG - Epoch 96: MGDA alpha=0.996, L_rec=0.2399, L_fair=0.2331
+2026-01-26 15:50:42,295 - DEBUG - Epoch 97: MGDA alpha=0.999, L_rec=0.2413, L_fair=0.2358
+2026-01-26 15:50:46,250 - DEBUG - Epoch 98: MGDA alpha=0.999, L_rec=0.2151, L_fair=0.2376
+2026-01-26 15:50:49,966 - DEBUG - Epoch 99: MGDA alpha=0.997, L_rec=0.2173, L_fair=0.2393
+2026-01-26 15:50:54,091 - DEBUG - Epoch 100: MGDA alpha=0.999, L_rec=0.2315, L_fair=0.2436
+2026-01-26 15:50:54,263 - INFO - Epoch 100 | Loss=0.0070 | Val Recall@20=0.2740 | Val NDCG@20=0.2290 | Val Fairness_Gap=0.1140
+2026-01-26 15:50:58,173 - DEBUG - Epoch 101: MGDA alpha=0.999, L_rec=0.2321, L_fair=0.2454
+2026-01-26 15:51:02,188 - DEBUG - Epoch 102: MGDA alpha=0.998, L_rec=0.2398, L_fair=0.2477
+2026-01-26 15:51:05,818 - DEBUG - Epoch 103: MGDA alpha=0.994, L_rec=0.2078, L_fair=0.2511
+2026-01-26 15:51:09,813 - DEBUG - Epoch 104: MGDA alpha=0.999, L_rec=0.2321, L_fair=0.2537
+2026-01-26 15:51:13,791 - DEBUG - Epoch 105: MGDA alpha=0.997, L_rec=0.2338, L_fair=0.2566
+2026-01-26 15:51:14,012 - INFO - Epoch 105 | Loss=0.0070 | Val Recall@20=0.2730 | Val NDCG@20=0.2290 | Val Fairness_Gap=0.1120
+2026-01-26 15:51:18,779 - DEBUG - Epoch 106: MGDA alpha=0.999, L_rec=0.2150, L_fair=0.2594
+2026-01-26 15:51:22,668 - DEBUG - Epoch 107: MGDA alpha=0.999, L_rec=0.2138, L_fair=0.2631
+2026-01-26 15:51:26,550 - DEBUG - Epoch 108: MGDA alpha=0.996, L_rec=0.2376, L_fair=0.2634
+2026-01-26 15:51:30,542 - DEBUG - Epoch 109: MGDA alpha=0.997, L_rec=0.2343, L_fair=0.2657
+2026-01-26 15:51:34,351 - DEBUG - Epoch 110: MGDA alpha=0.996, L_rec=0.2110, L_fair=0.2679
+2026-01-26 15:51:34,533 - INFO - Epoch 110 | Loss=0.0070 | Val Recall@20=0.2740 | Val NDCG@20=0.2290 | Val Fairness_Gap=0.1100
+2026-01-26 15:51:38,598 - DEBUG - Epoch 111: MGDA alpha=1.000, L_rec=0.2138, L_fair=0.2700
+2026-01-26 15:51:42,521 - DEBUG - Epoch 112: MGDA alpha=1.000, L_rec=0.2229, L_fair=0.2709
+2026-01-26 15:51:46,498 - DEBUG - Epoch 113: MGDA alpha=0.998, L_rec=0.2282, L_fair=0.2738
+2026-01-26 15:51:50,371 - DEBUG - Epoch 114: MGDA alpha=0.999, L_rec=0.2266, L_fair=0.2764
+2026-01-26 15:51:54,122 - DEBUG - Epoch 115: MGDA alpha=0.998, L_rec=0.2096, L_fair=0.2791
+2026-01-26 15:51:54,288 - INFO - Epoch 115 | Loss=0.0060 | Val Recall@20=0.2750 | Val NDCG@20=0.2290 | Val Fairness_Gap=0.1100
+2026-01-26 15:51:58,205 - DEBUG - Epoch 116: MGDA alpha=0.997, L_rec=0.2314, L_fair=0.2819
+2026-01-26 15:52:02,072 - DEBUG - Epoch 117: MGDA alpha=0.996, L_rec=0.2251, L_fair=0.2842
+2026-01-26 15:52:05,509 - DEBUG - Epoch 118: MGDA alpha=0.999, L_rec=0.2027, L_fair=0.2865
+2026-01-26 15:52:08,924 - DEBUG - Epoch 119: MGDA alpha=0.996, L_rec=0.2336, L_fair=0.2872
+2026-01-26 15:52:12,304 - DEBUG - Epoch 120: MGDA alpha=0.995, L_rec=0.2039, L_fair=0.2888
+2026-01-26 15:52:12,458 - INFO - Epoch 120 | Loss=0.0060 | Val Recall@20=0.2750 | Val NDCG@20=0.2290 | Val Fairness_Gap=0.1040
+2026-01-26 15:52:15,992 - DEBUG - Epoch 121: MGDA alpha=0.997, L_rec=0.2088, L_fair=0.2899
+2026-01-26 15:52:19,344 - DEBUG - Epoch 122: MGDA alpha=1.000, L_rec=0.2360, L_fair=0.2922
+2026-01-26 15:52:22,727 - DEBUG - Epoch 123: MGDA alpha=0.994, L_rec=0.2179, L_fair=0.2913
+2026-01-26 15:52:26,186 - DEBUG - Epoch 124: MGDA alpha=0.995, L_rec=0.2243, L_fair=0.2916
+2026-01-26 15:52:29,561 - DEBUG - Epoch 125: MGDA alpha=1.000, L_rec=0.2015, L_fair=0.2949
+2026-01-26 15:52:29,705 - INFO - Epoch 125 | Loss=0.0060 | Val Recall@20=0.2750 | Val NDCG@20=0.2290 | Val Fairness_Gap=0.1040
+2026-01-26 15:52:33,260 - DEBUG - Epoch 126: MGDA alpha=0.997, L_rec=0.2116, L_fair=0.2991
+2026-01-26 15:52:36,674 - DEBUG - Epoch 127: MGDA alpha=0.999, L_rec=0.2294, L_fair=0.3013
+2026-01-26 15:52:40,100 - DEBUG - Epoch 128: MGDA alpha=0.995, L_rec=0.2180, L_fair=0.3022
+2026-01-26 15:52:43,596 - DEBUG - Epoch 129: MGDA alpha=0.995, L_rec=0.2161, L_fair=0.3039
+2026-01-26 15:52:47,064 - DEBUG - Epoch 130: MGDA alpha=1.000, L_rec=0.2074, L_fair=0.3059
+2026-01-26 15:52:47,229 - INFO - Epoch 130 | Loss=0.0070 | Val Recall@20=0.2720 | Val NDCG@20=0.2270 | Val Fairness_Gap=0.1080
+2026-01-26 15:52:50,744 - DEBUG - Epoch 131: MGDA alpha=0.998, L_rec=0.2077, L_fair=0.3074
+2026-01-26 15:52:55,542 - DEBUG - Epoch 132: MGDA alpha=1.000, L_rec=0.2198, L_fair=0.3094
+2026-01-26 15:52:59,181 - DEBUG - Epoch 133: MGDA alpha=0.997, L_rec=0.2106, L_fair=0.3107
+2026-01-26 15:53:02,903 - DEBUG - Epoch 134: MGDA alpha=0.998, L_rec=0.2171, L_fair=0.3125
+2026-01-26 15:53:06,357 - DEBUG - Epoch 135: MGDA alpha=0.996, L_rec=0.2294, L_fair=0.3119
+2026-01-26 15:53:06,491 - INFO - Epoch 135 | Loss=0.0060 | Val Recall@20=0.2730 | Val NDCG@20=0.2280 | Val Fairness_Gap=0.1070
+2026-01-26 15:53:10,268 - DEBUG - Epoch 136: MGDA alpha=0.996, L_rec=0.2144, L_fair=0.3130
+2026-01-26 15:53:13,884 - DEBUG - Epoch 137: MGDA alpha=0.999, L_rec=0.2076, L_fair=0.3156
+2026-01-26 15:53:17,804 - DEBUG - Epoch 138: MGDA alpha=0.998, L_rec=0.1942, L_fair=0.3163
+2026-01-26 15:53:21,797 - DEBUG - Epoch 139: MGDA alpha=0.999, L_rec=0.2054, L_fair=0.3163
+2026-01-26 15:53:25,559 - DEBUG - Epoch 140: MGDA alpha=0.999, L_rec=0.1955, L_fair=0.3174
+2026-01-26 15:53:25,715 - INFO - Epoch 140 | Loss=0.0060 | Val Recall@20=0.2740 | Val NDCG@20=0.2280 | Val Fairness_Gap=0.1090
+2026-01-26 15:53:25,716 - INFO - Early stopping triggered
+2026-01-26 15:53:25,716 - INFO - Final Test Evaluation
+2026-01-26 15:53:25,872 - INFO - FINAL TEST RESULTS | Recall@20=0.2490 | NDCG@20=0.2830 | Val Fairness_Gap=0.0950
+2026-01-26 16:02:11,118 - INFO - Loading data from Dataset
+2026-01-26 16:02:11,356 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-26 16:02:12,704 - INFO - Starting RUN 28
+2026-01-26 16:02:12,704 - INFO - Starting Training:
+2026-01-26 16:02:16,107 - DEBUG - Epoch 1: MGDA alpha=0.800, L_rec=0.6934, L_fair=0.0049
+2026-01-26 16:02:19,146 - DEBUG - Epoch 2: MGDA alpha=0.800, L_rec=0.6940, L_fair=0.0033
+2026-01-26 16:02:22,069 - DEBUG - Epoch 3: MGDA alpha=0.800, L_rec=0.6933, L_fair=0.0031
+2026-01-26 16:02:24,905 - DEBUG - Epoch 4: MGDA alpha=0.800, L_rec=0.6934, L_fair=0.0021
+2026-01-26 16:02:27,973 - DEBUG - Epoch 5: MGDA alpha=0.800, L_rec=0.6932, L_fair=0.0010
+2026-01-26 16:02:28,084 - INFO - Epoch 005 | Loss=0.0200 | Val Recall@20=0.0570 | Val NDCG@20=0.0450 | Val Fairness_Gap=0.0080
+2026-01-26 16:02:31,549 - DEBUG - Epoch 6: MGDA alpha=0.800, L_rec=0.6922, L_fair=0.0027
+2026-01-26 16:02:34,856 - DEBUG - Epoch 7: MGDA alpha=0.800, L_rec=0.6931, L_fair=0.0005
+2026-01-26 16:02:38,283 - DEBUG - Epoch 8: MGDA alpha=0.800, L_rec=0.6923, L_fair=0.0034
+2026-01-26 16:02:41,577 - DEBUG - Epoch 9: MGDA alpha=0.800, L_rec=0.6923, L_fair=0.0007
+2026-01-26 16:02:44,877 - DEBUG - Epoch 10: MGDA alpha=0.800, L_rec=0.6917, L_fair=0.0015
+2026-01-26 16:02:45,014 - INFO - Epoch 010 | Loss=0.0200 | Val Recall@20=0.0590 | Val NDCG@20=0.0460 | Val Fairness_Gap=0.0080
+2026-01-26 16:02:48,376 - DEBUG - Epoch 11: MGDA alpha=0.800, L_rec=0.6923, L_fair=0.0029
+2026-01-26 16:02:51,654 - DEBUG - Epoch 12: MGDA alpha=0.800, L_rec=0.6912, L_fair=0.0012
+2026-01-26 16:02:54,947 - DEBUG - Epoch 13: MGDA alpha=0.800, L_rec=0.6913, L_fair=0.0016
+2026-01-26 16:02:58,250 - DEBUG - Epoch 14: MGDA alpha=0.800, L_rec=0.6908, L_fair=0.0028
+2026-01-26 16:03:01,546 - DEBUG - Epoch 15: MGDA alpha=0.800, L_rec=0.6916, L_fair=0.0020
+2026-01-26 16:03:01,684 - INFO - Epoch 015 | Loss=0.0200 | Val Recall@20=0.0650 | Val NDCG@20=0.0510 | Val Fairness_Gap=0.0090
+2026-01-26 16:03:05,075 - DEBUG - Epoch 16: MGDA alpha=0.800, L_rec=0.6897, L_fair=0.0007
+2026-01-26 16:03:08,390 - DEBUG - Epoch 17: MGDA alpha=0.800, L_rec=0.6898, L_fair=0.0052
+2026-01-26 16:03:11,650 - DEBUG - Epoch 18: MGDA alpha=0.800, L_rec=0.6895, L_fair=0.0022
+2026-01-26 16:03:15,012 - DEBUG - Epoch 19: MGDA alpha=0.800, L_rec=0.6893, L_fair=0.0020
+2026-01-26 16:03:18,308 - DEBUG - Epoch 20: MGDA alpha=0.800, L_rec=0.6872, L_fair=0.0042
+2026-01-26 16:03:18,443 - INFO - Epoch 020 | Loss=0.0200 | Val Recall@20=0.0820 | Val NDCG@20=0.0660 | Val Fairness_Gap=0.0150
+2026-01-26 16:03:21,906 - DEBUG - Epoch 21: MGDA alpha=0.800, L_rec=0.6868, L_fair=0.0037
+2026-01-26 16:03:25,223 - DEBUG - Epoch 22: MGDA alpha=0.800, L_rec=0.6864, L_fair=0.0018
+2026-01-26 16:03:28,492 - DEBUG - Epoch 23: MGDA alpha=0.800, L_rec=0.6853, L_fair=0.0057
+2026-01-26 16:03:31,767 - DEBUG - Epoch 24: MGDA alpha=0.800, L_rec=0.6840, L_fair=0.0030
+2026-01-26 16:03:35,077 - DEBUG - Epoch 25: MGDA alpha=0.800, L_rec=0.6828, L_fair=0.0019
+2026-01-26 16:03:35,216 - INFO - Epoch 025 | Loss=0.0200 | Val Recall@20=0.1200 | Val NDCG@20=0.0970 | Val Fairness_Gap=0.0220
+2026-01-26 16:03:38,556 - DEBUG - Epoch 26: MGDA alpha=0.800, L_rec=0.6814, L_fair=0.0095
+2026-01-26 16:03:41,815 - DEBUG - Epoch 27: MGDA alpha=0.800, L_rec=0.6803, L_fair=0.0065
+2026-01-26 16:03:45,174 - DEBUG - Epoch 28: MGDA alpha=0.800, L_rec=0.6797, L_fair=0.0042
+2026-01-26 16:03:48,479 - DEBUG - Epoch 29: MGDA alpha=0.800, L_rec=0.6764, L_fair=0.0050
+2026-01-26 16:03:51,754 - DEBUG - Epoch 30: MGDA alpha=0.800, L_rec=0.6733, L_fair=0.0066
+2026-01-26 16:03:51,885 - INFO - Epoch 030 | Loss=0.0200 | Val Recall@20=0.1720 | Val NDCG@20=0.1360 | Val Fairness_Gap=0.0280
+2026-01-26 16:03:55,267 - DEBUG - Epoch 31: MGDA alpha=0.800, L_rec=0.6712, L_fair=0.0077
+2026-01-26 16:03:58,695 - DEBUG - Epoch 32: MGDA alpha=0.800, L_rec=0.6681, L_fair=0.0054
+2026-01-26 16:04:02,126 - DEBUG - Epoch 33: MGDA alpha=0.800, L_rec=0.6639, L_fair=0.0075
+2026-01-26 16:04:05,436 - DEBUG - Epoch 34: MGDA alpha=0.800, L_rec=0.6636, L_fair=0.0096
+2026-01-26 16:04:08,696 - DEBUG - Epoch 35: MGDA alpha=0.800, L_rec=0.6571, L_fair=0.0199
+2026-01-26 16:04:08,834 - INFO - Epoch 035 | Loss=0.0190 | Val Recall@20=0.2080 | Val NDCG@20=0.1630 | Val Fairness_Gap=0.0410
+2026-01-26 16:04:12,180 - DEBUG - Epoch 36: MGDA alpha=0.800, L_rec=0.6529, L_fair=0.0190
+2026-01-26 16:04:15,456 - DEBUG - Epoch 37: MGDA alpha=0.800, L_rec=0.6491, L_fair=0.0251
+2026-01-26 16:04:18,705 - DEBUG - Epoch 38: MGDA alpha=0.800, L_rec=0.6422, L_fair=0.0295
+2026-01-26 16:04:21,994 - DEBUG - Epoch 39: MGDA alpha=0.800, L_rec=0.6368, L_fair=0.0296
+2026-01-26 16:04:25,296 - DEBUG - Epoch 40: MGDA alpha=0.800, L_rec=0.6320, L_fair=0.0445
+2026-01-26 16:04:25,436 - INFO - Epoch 040 | Loss=0.0190 | Val Recall@20=0.2280 | Val NDCG@20=0.1800 | Val Fairness_Gap=0.0510
+2026-01-26 16:04:28,761 - DEBUG - Epoch 41: MGDA alpha=0.800, L_rec=0.6267, L_fair=0.0498
+2026-01-26 16:04:32,009 - DEBUG - Epoch 42: MGDA alpha=0.800, L_rec=0.6181, L_fair=0.0517
+2026-01-26 16:04:35,307 - DEBUG - Epoch 43: MGDA alpha=0.800, L_rec=0.6134, L_fair=0.0605
+2026-01-26 16:04:38,592 - DEBUG - Epoch 44: MGDA alpha=0.800, L_rec=0.6015, L_fair=0.0685
+2026-01-26 16:04:41,921 - DEBUG - Epoch 45: MGDA alpha=0.800, L_rec=0.5971, L_fair=0.0741
+2026-01-26 16:04:42,050 - INFO - Epoch 045 | Loss=0.0180 | Val Recall@20=0.2390 | Val NDCG@20=0.1920 | Val Fairness_Gap=0.0500
+2026-01-26 16:04:45,519 - DEBUG - Epoch 46: MGDA alpha=0.800, L_rec=0.5865, L_fair=0.0780
+2026-01-26 16:04:48,836 - DEBUG - Epoch 47: MGDA alpha=0.800, L_rec=0.5753, L_fair=0.0780
+2026-01-26 16:04:52,228 - DEBUG - Epoch 48: MGDA alpha=0.800, L_rec=0.5687, L_fair=0.0843
+2026-01-26 16:04:55,549 - DEBUG - Epoch 49: MGDA alpha=0.800, L_rec=0.5597, L_fair=0.0805
+2026-01-26 16:04:58,810 - DEBUG - Epoch 50: MGDA alpha=0.800, L_rec=0.5502, L_fair=0.0810
+2026-01-26 16:04:58,946 - INFO - Epoch 050 | Loss=0.0160 | Val Recall@20=0.2480 | Val NDCG@20=0.2020 | Val Fairness_Gap=0.0560
+2026-01-26 16:05:02,322 - DEBUG - Epoch 51: MGDA alpha=0.800, L_rec=0.5320, L_fair=0.0762
+2026-01-26 16:05:05,625 - DEBUG - Epoch 52: MGDA alpha=0.800, L_rec=0.5319, L_fair=0.0775
+2026-01-26 16:05:08,906 - DEBUG - Epoch 53: MGDA alpha=0.800, L_rec=0.5195, L_fair=0.0702
+2026-01-26 16:05:12,169 - DEBUG - Epoch 54: MGDA alpha=0.800, L_rec=0.5040, L_fair=0.0666
+2026-01-26 16:05:15,427 - DEBUG - Epoch 55: MGDA alpha=0.800, L_rec=0.4945, L_fair=0.0633
+2026-01-26 16:05:15,564 - INFO - Epoch 055 | Loss=0.0150 | Val Recall@20=0.2500 | Val NDCG@20=0.2050 | Val Fairness_Gap=0.0540
+2026-01-26 16:05:18,920 - DEBUG - Epoch 56: MGDA alpha=0.800, L_rec=0.4811, L_fair=0.0603
+2026-01-26 16:05:22,193 - DEBUG - Epoch 57: MGDA alpha=0.800, L_rec=0.4815, L_fair=0.0551
+2026-01-26 16:05:25,492 - DEBUG - Epoch 58: MGDA alpha=0.800, L_rec=0.4684, L_fair=0.0547
+2026-01-26 16:05:28,739 - DEBUG - Epoch 59: MGDA alpha=0.800, L_rec=0.4594, L_fair=0.0497
+2026-01-26 16:05:32,007 - DEBUG - Epoch 60: MGDA alpha=0.800, L_rec=0.4433, L_fair=0.0484
+2026-01-26 16:05:32,155 - INFO - Epoch 060 | Loss=0.0130 | Val Recall@20=0.2510 | Val NDCG@20=0.2070 | Val Fairness_Gap=0.0560
+2026-01-26 16:05:35,530 - DEBUG - Epoch 61: MGDA alpha=0.800, L_rec=0.4392, L_fair=0.0466
+2026-01-26 16:05:38,783 - DEBUG - Epoch 62: MGDA alpha=0.800, L_rec=0.4272, L_fair=0.0437
+2026-01-26 16:05:42,022 - DEBUG - Epoch 63: MGDA alpha=0.800, L_rec=0.4073, L_fair=0.0429
+2026-01-26 16:05:45,274 - DEBUG - Epoch 64: MGDA alpha=0.800, L_rec=0.4040, L_fair=0.0407
+2026-01-26 16:05:48,526 - DEBUG - Epoch 65: MGDA alpha=0.800, L_rec=0.3976, L_fair=0.0398
+2026-01-26 16:05:48,672 - INFO - Epoch 065 | Loss=0.0120 | Val Recall@20=0.2560 | Val NDCG@20=0.2100 | Val Fairness_Gap=0.0670
+2026-01-26 16:05:51,982 - DEBUG - Epoch 66: MGDA alpha=0.800, L_rec=0.3947, L_fair=0.0369
+2026-01-26 16:05:55,234 - DEBUG - Epoch 67: MGDA alpha=0.800, L_rec=0.3783, L_fair=0.0352
+2026-01-26 16:05:58,521 - DEBUG - Epoch 68: MGDA alpha=0.800, L_rec=0.3780, L_fair=0.0314
+2026-01-26 16:06:01,893 - DEBUG - Epoch 69: MGDA alpha=0.800, L_rec=0.3584, L_fair=0.0295
+2026-01-26 16:06:05,162 - DEBUG - Epoch 70: MGDA alpha=0.800, L_rec=0.3572, L_fair=0.0271
+2026-01-26 16:06:05,293 - INFO - Epoch 070 | Loss=0.0100 | Val Recall@20=0.2560 | Val NDCG@20=0.2080 | Val Fairness_Gap=0.0630
+2026-01-26 16:06:08,672 - DEBUG - Epoch 71: MGDA alpha=0.800, L_rec=0.3633, L_fair=0.0223
+2026-01-26 16:06:12,462 - DEBUG - Epoch 72: MGDA alpha=0.800, L_rec=0.3422, L_fair=0.0216
+2026-01-26 16:06:16,686 - DEBUG - Epoch 73: MGDA alpha=0.800, L_rec=0.3232, L_fair=0.0163
+2026-01-26 16:06:21,434 - DEBUG - Epoch 74: MGDA alpha=0.800, L_rec=0.3325, L_fair=0.0163
+2026-01-26 16:06:25,410 - DEBUG - Epoch 75: MGDA alpha=0.800, L_rec=0.3353, L_fair=0.0107
+2026-01-26 16:06:25,620 - INFO - Epoch 075 | Loss=0.0090 | Val Recall@20=0.2540 | Val NDCG@20=0.2060 | Val Fairness_Gap=0.0480
+2026-01-26 16:06:29,695 - DEBUG - Epoch 76: MGDA alpha=0.800, L_rec=0.3107, L_fair=0.0070
+2026-01-26 16:06:33,627 - DEBUG - Epoch 77: MGDA alpha=0.800, L_rec=0.3240, L_fair=0.0062
+2026-01-26 16:06:37,601 - DEBUG - Epoch 78: MGDA alpha=0.800, L_rec=0.3034, L_fair=0.0039
+2026-01-26 16:06:41,725 - DEBUG - Epoch 79: MGDA alpha=0.800, L_rec=0.3117, L_fair=0.0064
+2026-01-26 16:06:45,708 - DEBUG - Epoch 80: MGDA alpha=0.800, L_rec=0.3103, L_fair=0.0120
+2026-01-26 16:06:45,860 - INFO - Epoch 080 | Loss=0.0090 | Val Recall@20=0.2570 | Val NDCG@20=0.2080 | Val Fairness_Gap=0.0520
+2026-01-26 16:06:49,818 - DEBUG - Epoch 81: MGDA alpha=0.800, L_rec=0.2948, L_fair=0.0068
+2026-01-26 16:06:53,621 - DEBUG - Epoch 82: MGDA alpha=0.800, L_rec=0.2974, L_fair=0.0024
+2026-01-26 16:06:57,459 - DEBUG - Epoch 83: MGDA alpha=0.800, L_rec=0.2741, L_fair=0.0125
+2026-01-26 16:07:01,450 - DEBUG - Epoch 84: MGDA alpha=0.800, L_rec=0.2791, L_fair=0.0067
+2026-01-26 16:07:05,154 - DEBUG - Epoch 85: MGDA alpha=0.800, L_rec=0.2786, L_fair=0.0051
+2026-01-26 16:07:05,326 - INFO - Epoch 085 | Loss=0.0090 | Val Recall@20=0.2560 | Val NDCG@20=0.2080 | Val Fairness_Gap=0.0410
+2026-01-26 16:07:09,450 - DEBUG - Epoch 86: MGDA alpha=0.800, L_rec=0.2705, L_fair=0.0160
+2026-01-26 16:07:13,119 - DEBUG - Epoch 87: MGDA alpha=0.800, L_rec=0.2956, L_fair=0.0014
+2026-01-26 16:07:17,094 - DEBUG - Epoch 88: MGDA alpha=0.800, L_rec=0.2911, L_fair=0.0068
+2026-01-26 16:07:20,884 - DEBUG - Epoch 89: MGDA alpha=0.800, L_rec=0.2651, L_fair=0.0099
+2026-01-26 16:07:24,895 - DEBUG - Epoch 90: MGDA alpha=0.800, L_rec=0.2685, L_fair=0.0045
+2026-01-26 16:07:25,071 - INFO - Epoch 090 | Loss=0.0080 | Val Recall@20=0.2610 | Val NDCG@20=0.2120 | Val Fairness_Gap=0.0490
+2026-01-26 16:07:28,871 - DEBUG - Epoch 91: MGDA alpha=0.800, L_rec=0.2606, L_fair=0.0068
+2026-01-26 16:07:32,880 - DEBUG - Epoch 92: MGDA alpha=0.800, L_rec=0.2632, L_fair=0.0072
+2026-01-26 16:07:36,564 - DEBUG - Epoch 93: MGDA alpha=0.800, L_rec=0.2516, L_fair=0.0064
+2026-01-26 16:07:40,395 - DEBUG - Epoch 94: MGDA alpha=0.800, L_rec=0.2504, L_fair=0.0103
+2026-01-26 16:07:44,147 - DEBUG - Epoch 95: MGDA alpha=0.800, L_rec=0.2541, L_fair=0.0061
+2026-01-26 16:07:44,306 - INFO - Epoch 095 | Loss=0.0070 | Val Recall@20=0.2600 | Val NDCG@20=0.2110 | Val Fairness_Gap=0.0500
+2026-01-26 16:07:48,243 - DEBUG - Epoch 96: MGDA alpha=0.800, L_rec=0.2472, L_fair=0.0195
+2026-01-26 16:07:52,114 - DEBUG - Epoch 97: MGDA alpha=0.800, L_rec=0.2468, L_fair=0.0021
+2026-01-26 16:07:56,006 - DEBUG - Epoch 98: MGDA alpha=0.800, L_rec=0.2671, L_fair=0.0139
+2026-01-26 16:07:59,959 - DEBUG - Epoch 99: MGDA alpha=0.800, L_rec=0.2471, L_fair=0.0092
+2026-01-26 16:08:03,785 - DEBUG - Epoch 100: MGDA alpha=0.800, L_rec=0.2644, L_fair=0.0064
+2026-01-26 16:08:03,948 - INFO - Epoch 100 | Loss=0.0070 | Val Recall@20=0.2630 | Val NDCG@20=0.2120 | Val Fairness_Gap=0.0500
+2026-01-26 16:08:08,039 - DEBUG - Epoch 101: MGDA alpha=0.800, L_rec=0.2374, L_fair=0.0178
+2026-01-26 16:08:11,718 - DEBUG - Epoch 102: MGDA alpha=0.800, L_rec=0.2378, L_fair=0.0052
+2026-01-26 16:08:15,760 - DEBUG - Epoch 103: MGDA alpha=0.800, L_rec=0.2474, L_fair=0.0080
+2026-01-26 16:08:19,408 - DEBUG - Epoch 104: MGDA alpha=0.800, L_rec=0.2391, L_fair=0.0111
+2026-01-26 16:08:23,355 - DEBUG - Epoch 105: MGDA alpha=0.800, L_rec=0.2224, L_fair=0.0050
+2026-01-26 16:08:23,501 - INFO - Epoch 105 | Loss=0.0060 | Val Recall@20=0.2670 | Val NDCG@20=0.2140 | Val Fairness_Gap=0.0540
+2026-01-26 16:08:27,265 - DEBUG - Epoch 106: MGDA alpha=0.800, L_rec=0.2472, L_fair=0.0131
+2026-01-26 16:08:31,229 - DEBUG - Epoch 107: MGDA alpha=0.800, L_rec=0.2433, L_fair=0.0040
+2026-01-26 16:08:34,879 - DEBUG - Epoch 108: MGDA alpha=0.800, L_rec=0.2475, L_fair=0.0108
+2026-01-26 16:08:38,938 - DEBUG - Epoch 109: MGDA alpha=0.800, L_rec=0.2301, L_fair=0.0048
+2026-01-26 16:08:42,621 - DEBUG - Epoch 110: MGDA alpha=0.800, L_rec=0.2349, L_fair=0.0058
+2026-01-26 16:08:42,786 - INFO - Epoch 110 | Loss=0.0070 | Val Recall@20=0.2670 | Val NDCG@20=0.2150 | Val Fairness_Gap=0.0580
+2026-01-26 16:08:46,772 - DEBUG - Epoch 111: MGDA alpha=0.800, L_rec=0.2207, L_fair=0.0067
+2026-01-26 16:08:50,471 - DEBUG - Epoch 112: MGDA alpha=0.800, L_rec=0.2291, L_fair=0.0136
+2026-01-26 16:08:54,213 - DEBUG - Epoch 113: MGDA alpha=0.800, L_rec=0.2405, L_fair=0.0081
+2026-01-26 16:08:57,919 - DEBUG - Epoch 114: MGDA alpha=0.800, L_rec=0.1999, L_fair=0.0159
+2026-01-26 16:09:01,680 - DEBUG - Epoch 115: MGDA alpha=0.800, L_rec=0.2469, L_fair=0.0039
+2026-01-26 16:09:01,852 - INFO - Epoch 115 | Loss=0.0070 | Val Recall@20=0.2660 | Val NDCG@20=0.2140 | Val Fairness_Gap=0.0460
+2026-01-26 16:09:05,627 - DEBUG - Epoch 116: MGDA alpha=0.800, L_rec=0.2307, L_fair=0.0198
+2026-01-26 16:09:08,964 - DEBUG - Epoch 117: MGDA alpha=0.800, L_rec=0.2286, L_fair=0.0034
+2026-01-26 16:09:12,284 - DEBUG - Epoch 118: MGDA alpha=0.800, L_rec=0.2285, L_fair=0.0123
+2026-01-26 16:09:15,626 - DEBUG - Epoch 119: MGDA alpha=0.800, L_rec=0.2581, L_fair=0.0091
+2026-01-26 16:09:18,945 - DEBUG - Epoch 120: MGDA alpha=0.800, L_rec=0.2324, L_fair=0.0072
+2026-01-26 16:09:19,086 - INFO - Epoch 120 | Loss=0.0060 | Val Recall@20=0.2660 | Val NDCG@20=0.2130 | Val Fairness_Gap=0.0470
+2026-01-26 16:09:22,511 - DEBUG - Epoch 121: MGDA alpha=0.800, L_rec=0.2112, L_fair=0.0147
+2026-01-26 16:09:25,885 - DEBUG - Epoch 122: MGDA alpha=0.800, L_rec=0.2103, L_fair=0.0048
+2026-01-26 16:09:29,277 - DEBUG - Epoch 123: MGDA alpha=0.800, L_rec=0.2295, L_fair=0.0113
+2026-01-26 16:09:32,653 - DEBUG - Epoch 124: MGDA alpha=0.800, L_rec=0.2452, L_fair=0.0068
+2026-01-26 16:09:36,193 - DEBUG - Epoch 125: MGDA alpha=0.800, L_rec=0.2274, L_fair=0.0074
+2026-01-26 16:09:36,323 - INFO - Epoch 125 | Loss=0.0060 | Val Recall@20=0.2700 | Val NDCG@20=0.2170 | Val Fairness_Gap=0.0490
+2026-01-26 16:09:39,806 - DEBUG - Epoch 126: MGDA alpha=0.800, L_rec=0.2124, L_fair=0.0102
+2026-01-26 16:09:43,300 - DEBUG - Epoch 127: MGDA alpha=0.800, L_rec=0.2229, L_fair=0.0061
+2026-01-26 16:09:46,754 - DEBUG - Epoch 128: MGDA alpha=0.800, L_rec=0.2166, L_fair=0.0183
+2026-01-26 16:09:50,529 - DEBUG - Epoch 129: MGDA alpha=0.800, L_rec=0.2340, L_fair=0.0037
+2026-01-26 16:09:54,197 - DEBUG - Epoch 130: MGDA alpha=0.800, L_rec=0.2168, L_fair=0.0132
+2026-01-26 16:09:54,366 - INFO - Epoch 130 | Loss=0.0060 | Val Recall@20=0.2700 | Val NDCG@20=0.2170 | Val Fairness_Gap=0.0480
+2026-01-26 16:09:57,980 - DEBUG - Epoch 131: MGDA alpha=0.800, L_rec=0.2179, L_fair=0.0046
+2026-01-26 16:10:01,698 - DEBUG - Epoch 132: MGDA alpha=0.800, L_rec=0.2501, L_fair=0.0166
+2026-01-26 16:10:06,152 - DEBUG - Epoch 133: MGDA alpha=0.800, L_rec=0.2255, L_fair=0.0059
+2026-01-26 16:10:10,050 - DEBUG - Epoch 134: MGDA alpha=0.800, L_rec=0.2355, L_fair=0.0107
+2026-01-26 16:10:13,539 - DEBUG - Epoch 135: MGDA alpha=0.800, L_rec=0.2368, L_fair=0.0109
+2026-01-26 16:10:13,702 - INFO - Epoch 135 | Loss=0.0060 | Val Recall@20=0.2710 | Val NDCG@20=0.2180 | Val Fairness_Gap=0.0450
+2026-01-26 16:10:17,359 - DEBUG - Epoch 136: MGDA alpha=0.800, L_rec=0.2330, L_fair=0.0092
+2026-01-26 16:10:21,024 - DEBUG - Epoch 137: MGDA alpha=0.800, L_rec=0.1915, L_fair=0.0113
+2026-01-26 16:10:24,536 - DEBUG - Epoch 138: MGDA alpha=0.800, L_rec=0.2102, L_fair=0.0076
+2026-01-26 16:10:27,802 - DEBUG - Epoch 139: MGDA alpha=0.800, L_rec=0.2257, L_fair=0.0161
+2026-01-26 16:10:31,146 - DEBUG - Epoch 140: MGDA alpha=0.800, L_rec=0.2373, L_fair=0.0082
+2026-01-26 16:10:31,288 - INFO - Epoch 140 | Loss=0.0060 | Val Recall@20=0.2720 | Val NDCG@20=0.2180 | Val Fairness_Gap=0.0470
+2026-01-26 16:10:34,540 - DEBUG - Epoch 141: MGDA alpha=0.800, L_rec=0.2244, L_fair=0.0067
+2026-01-26 16:10:38,104 - DEBUG - Epoch 142: MGDA alpha=0.800, L_rec=0.2152, L_fair=0.0096
+2026-01-26 16:10:41,421 - DEBUG - Epoch 143: MGDA alpha=0.800, L_rec=0.2395, L_fair=0.0053
+2026-01-26 16:10:44,973 - DEBUG - Epoch 144: MGDA alpha=0.800, L_rec=0.2174, L_fair=0.0142
+2026-01-26 16:10:48,659 - DEBUG - Epoch 145: MGDA alpha=0.800, L_rec=0.2359, L_fair=0.0009
+2026-01-26 16:10:48,814 - INFO - Epoch 145 | Loss=0.0060 | Val Recall@20=0.2730 | Val NDCG@20=0.2190 | Val Fairness_Gap=0.0530
+2026-01-26 16:10:53,459 - DEBUG - Epoch 146: MGDA alpha=0.800, L_rec=0.1886, L_fair=0.0124
+2026-01-26 16:10:58,633 - DEBUG - Epoch 147: MGDA alpha=0.800, L_rec=0.2177, L_fair=0.0044
+2026-01-26 16:11:03,581 - DEBUG - Epoch 148: MGDA alpha=0.800, L_rec=0.2201, L_fair=0.0091
+2026-01-26 16:11:08,297 - DEBUG - Epoch 149: MGDA alpha=0.800, L_rec=0.2117, L_fair=0.0115
+2026-01-26 16:11:13,353 - DEBUG - Epoch 150: MGDA alpha=0.800, L_rec=0.2172, L_fair=0.0058
+2026-01-26 16:11:13,664 - INFO - Epoch 150 | Loss=0.0060 | Val Recall@20=0.2760 | Val NDCG@20=0.2210 | Val Fairness_Gap=0.0600
+2026-01-26 16:11:18,160 - DEBUG - Epoch 151: MGDA alpha=0.800, L_rec=0.2111, L_fair=0.0046
+2026-01-26 16:11:21,712 - DEBUG - Epoch 152: MGDA alpha=0.800, L_rec=0.2194, L_fair=0.0092
+2026-01-26 16:11:25,099 - DEBUG - Epoch 153: MGDA alpha=0.800, L_rec=0.1902, L_fair=0.0132
+2026-01-26 16:11:30,012 - DEBUG - Epoch 154: MGDA alpha=0.800, L_rec=0.2149, L_fair=0.0047
+2026-01-26 16:11:34,688 - DEBUG - Epoch 155: MGDA alpha=0.800, L_rec=0.2330, L_fair=0.0120
+2026-01-26 16:11:34,967 - INFO - Epoch 155 | Loss=0.0060 | Val Recall@20=0.2760 | Val NDCG@20=0.2220 | Val Fairness_Gap=0.0460
+2026-01-26 16:11:40,181 - DEBUG - Epoch 156: MGDA alpha=0.800, L_rec=0.2164, L_fair=0.0110
+2026-01-26 16:11:44,701 - DEBUG - Epoch 157: MGDA alpha=0.800, L_rec=0.2111, L_fair=0.0099
+2026-01-26 16:11:49,707 - DEBUG - Epoch 158: MGDA alpha=0.800, L_rec=0.2226, L_fair=0.0125
+2026-01-26 16:11:54,316 - DEBUG - Epoch 159: MGDA alpha=0.800, L_rec=0.1837, L_fair=0.0076
+2026-01-26 16:11:58,864 - DEBUG - Epoch 160: MGDA alpha=0.800, L_rec=0.2031, L_fair=0.0157
+2026-01-26 16:11:59,037 - INFO - Epoch 160 | Loss=0.0060 | Val Recall@20=0.2740 | Val NDCG@20=0.2210 | Val Fairness_Gap=0.0440
+2026-01-26 16:12:03,635 - DEBUG - Epoch 161: MGDA alpha=0.800, L_rec=0.2050, L_fair=0.0051
+2026-01-26 16:12:08,526 - DEBUG - Epoch 162: MGDA alpha=0.800, L_rec=0.2057, L_fair=0.0145
+2026-01-26 16:12:13,483 - DEBUG - Epoch 163: MGDA alpha=0.800, L_rec=0.2276, L_fair=0.0052
+2026-01-26 16:12:18,228 - DEBUG - Epoch 164: MGDA alpha=0.800, L_rec=0.1960, L_fair=0.0089
+2026-01-26 16:12:22,844 - DEBUG - Epoch 165: MGDA alpha=0.800, L_rec=0.2019, L_fair=0.0128
+2026-01-26 16:12:22,991 - INFO - Epoch 165 | Loss=0.0060 | Val Recall@20=0.2760 | Val NDCG@20=0.2210 | Val Fairness_Gap=0.0490
+2026-01-26 16:12:27,709 - DEBUG - Epoch 166: MGDA alpha=0.800, L_rec=0.2421, L_fair=0.0071
+2026-01-26 16:12:32,552 - DEBUG - Epoch 167: MGDA alpha=0.800, L_rec=0.2304, L_fair=0.0103
+2026-01-26 16:12:37,563 - DEBUG - Epoch 168: MGDA alpha=0.800, L_rec=0.1996, L_fair=0.0079
+2026-01-26 16:12:42,677 - DEBUG - Epoch 169: MGDA alpha=0.800, L_rec=0.2260, L_fair=0.0101
+2026-01-26 16:12:47,634 - DEBUG - Epoch 170: MGDA alpha=0.800, L_rec=0.2029, L_fair=0.0169
+2026-01-26 16:12:47,846 - INFO - Epoch 170 | Loss=0.0060 | Val Recall@20=0.2750 | Val NDCG@20=0.2200 | Val Fairness_Gap=0.0530
+2026-01-26 16:12:52,235 - DEBUG - Epoch 171: MGDA alpha=0.800, L_rec=0.2080, L_fair=0.0067
+2026-01-26 16:12:56,920 - DEBUG - Epoch 172: MGDA alpha=0.800, L_rec=0.2082, L_fair=0.0102
+2026-01-26 16:13:01,390 - DEBUG - Epoch 173: MGDA alpha=0.800, L_rec=0.1990, L_fair=0.0065
+2026-01-26 16:13:05,751 - DEBUG - Epoch 174: MGDA alpha=0.800, L_rec=0.2126, L_fair=0.0170
+2026-01-26 16:13:10,167 - DEBUG - Epoch 175: MGDA alpha=0.800, L_rec=0.1940, L_fair=0.0038
+2026-01-26 16:13:10,406 - INFO - Epoch 175 | Loss=0.0060 | Val Recall@20=0.2750 | Val NDCG@20=0.2190 | Val Fairness_Gap=0.0560
+2026-01-26 16:13:15,022 - DEBUG - Epoch 176: MGDA alpha=0.800, L_rec=0.2218, L_fair=0.0116
+2026-01-26 16:13:19,251 - DEBUG - Epoch 177: MGDA alpha=0.800, L_rec=0.2421, L_fair=0.0101
+2026-01-26 16:13:23,567 - DEBUG - Epoch 178: MGDA alpha=0.800, L_rec=0.2032, L_fair=0.0063
+2026-01-26 16:13:28,251 - DEBUG - Epoch 179: MGDA alpha=0.800, L_rec=0.2055, L_fair=0.0104
+2026-01-26 16:13:33,011 - DEBUG - Epoch 180: MGDA alpha=0.800, L_rec=0.2056, L_fair=0.0159
+2026-01-26 16:13:33,270 - INFO - Epoch 180 | Loss=0.0060 | Val Recall@20=0.2740 | Val NDCG@20=0.2200 | Val Fairness_Gap=0.0590
+2026-01-26 16:13:37,828 - DEBUG - Epoch 181: MGDA alpha=0.800, L_rec=0.2058, L_fair=0.0039
+2026-01-26 16:13:42,193 - DEBUG - Epoch 182: MGDA alpha=0.800, L_rec=0.1926, L_fair=0.0147
+2026-01-26 16:13:46,646 - DEBUG - Epoch 183: MGDA alpha=0.800, L_rec=0.2115, L_fair=0.0053
+2026-01-26 16:13:51,210 - DEBUG - Epoch 184: MGDA alpha=0.800, L_rec=0.2069, L_fair=0.0156
+2026-01-26 16:13:55,778 - DEBUG - Epoch 185: MGDA alpha=0.800, L_rec=0.2076, L_fair=0.0065
+2026-01-26 16:13:55,999 - INFO - Epoch 185 | Loss=0.0060 | Val Recall@20=0.2730 | Val NDCG@20=0.2180 | Val Fairness_Gap=0.0530
+2026-01-26 16:14:00,711 - DEBUG - Epoch 186: MGDA alpha=0.800, L_rec=0.2000, L_fair=0.0109
+2026-01-26 16:14:05,667 - DEBUG - Epoch 187: MGDA alpha=0.800, L_rec=0.2051, L_fair=0.0073
+2026-01-26 16:14:10,248 - DEBUG - Epoch 188: MGDA alpha=0.800, L_rec=0.2285, L_fair=0.0194
+2026-01-26 16:14:15,149 - DEBUG - Epoch 189: MGDA alpha=0.800, L_rec=0.2127, L_fair=0.0048
+2026-01-26 16:14:19,984 - DEBUG - Epoch 190: MGDA alpha=0.800, L_rec=0.2062, L_fair=0.0111
+2026-01-26 16:14:20,161 - INFO - Epoch 190 | Loss=0.0060 | Val Recall@20=0.2740 | Val NDCG@20=0.2190 | Val Fairness_Gap=0.0500
+2026-01-26 16:14:24,868 - DEBUG - Epoch 191: MGDA alpha=0.800, L_rec=0.2383, L_fair=0.0129
+2026-01-26 16:14:29,442 - DEBUG - Epoch 192: MGDA alpha=0.800, L_rec=0.2111, L_fair=0.0052
+2026-01-26 16:14:33,902 - DEBUG - Epoch 193: MGDA alpha=0.800, L_rec=0.2209, L_fair=0.0082
+2026-01-26 16:14:38,118 - DEBUG - Epoch 194: MGDA alpha=0.800, L_rec=0.2231, L_fair=0.0086
+2026-01-26 16:14:42,640 - DEBUG - Epoch 195: MGDA alpha=0.800, L_rec=0.2084, L_fair=0.0103
+2026-01-26 16:14:42,880 - INFO - Epoch 195 | Loss=0.0060 | Val Recall@20=0.2730 | Val NDCG@20=0.2200 | Val Fairness_Gap=0.0480
+2026-01-26 16:14:47,065 - DEBUG - Epoch 196: MGDA alpha=0.800, L_rec=0.2137, L_fair=0.0105
+2026-01-26 16:14:51,630 - DEBUG - Epoch 197: MGDA alpha=0.800, L_rec=0.2096, L_fair=0.0070
+2026-01-26 16:14:56,065 - DEBUG - Epoch 198: MGDA alpha=0.800, L_rec=0.2040, L_fair=0.0185
+2026-01-26 16:15:00,484 - DEBUG - Epoch 199: MGDA alpha=0.800, L_rec=0.2136, L_fair=0.0085
+2026-01-26 16:15:04,916 - DEBUG - Epoch 200: MGDA alpha=0.800, L_rec=0.2153, L_fair=0.0073
+2026-01-26 16:15:05,110 - INFO - Epoch 200 | Loss=0.0060 | Val Recall@20=0.2770 | Val NDCG@20=0.2220 | Val Fairness_Gap=0.0530
+2026-01-26 16:15:09,641 - DEBUG - Epoch 201: MGDA alpha=0.800, L_rec=0.1891, L_fair=0.0095
+2026-01-26 16:15:13,941 - DEBUG - Epoch 202: MGDA alpha=0.800, L_rec=0.1887, L_fair=0.0068
+2026-01-26 16:15:18,356 - DEBUG - Epoch 203: MGDA alpha=0.800, L_rec=0.2291, L_fair=0.0084
+2026-01-26 16:15:22,312 - DEBUG - Epoch 204: MGDA alpha=0.800, L_rec=0.2355, L_fair=0.0118
+2026-01-26 16:15:26,663 - DEBUG - Epoch 205: MGDA alpha=0.800, L_rec=0.1702, L_fair=0.0065
+2026-01-26 16:15:26,899 - INFO - Epoch 205 | Loss=0.0060 | Val Recall@20=0.2750 | Val NDCG@20=0.2210 | Val Fairness_Gap=0.0500
+2026-01-26 16:15:31,091 - DEBUG - Epoch 206: MGDA alpha=0.800, L_rec=0.1776, L_fair=0.0190
+2026-01-26 16:15:35,706 - DEBUG - Epoch 207: MGDA alpha=0.800, L_rec=0.2169, L_fair=0.0025
+2026-01-26 16:15:40,138 - DEBUG - Epoch 208: MGDA alpha=0.800, L_rec=0.1967, L_fair=0.0144
+2026-01-26 16:15:44,907 - DEBUG - Epoch 209: MGDA alpha=0.800, L_rec=0.1917, L_fair=0.0119
+2026-01-26 16:15:49,397 - DEBUG - Epoch 210: MGDA alpha=0.800, L_rec=0.2086, L_fair=0.0061
+2026-01-26 16:15:49,626 - INFO - Epoch 210 | Loss=0.0060 | Val Recall@20=0.2750 | Val NDCG@20=0.2210 | Val Fairness_Gap=0.0520
+2026-01-26 16:15:53,918 - DEBUG - Epoch 211: MGDA alpha=0.800, L_rec=0.1986, L_fair=0.0138
+2026-01-26 16:15:58,399 - DEBUG - Epoch 212: MGDA alpha=0.800, L_rec=0.2209, L_fair=0.0070
+2026-01-26 16:16:03,224 - DEBUG - Epoch 213: MGDA alpha=0.800, L_rec=0.2133, L_fair=0.0135
+2026-01-26 16:16:07,709 - DEBUG - Epoch 214: MGDA alpha=0.800, L_rec=0.2125, L_fair=0.0108
+2026-01-26 16:16:12,108 - DEBUG - Epoch 215: MGDA alpha=0.800, L_rec=0.2125, L_fair=0.0047
+2026-01-26 16:16:12,294 - INFO - Epoch 215 | Loss=0.0060 | Val Recall@20=0.2750 | Val NDCG@20=0.2230 | Val Fairness_Gap=0.0560
+2026-01-26 16:16:16,792 - DEBUG - Epoch 216: MGDA alpha=0.800, L_rec=0.2131, L_fair=0.0129
+2026-01-26 16:16:21,151 - DEBUG - Epoch 217: MGDA alpha=0.800, L_rec=0.2431, L_fair=0.0048
+2026-01-26 16:16:25,663 - DEBUG - Epoch 218: MGDA alpha=0.800, L_rec=0.2036, L_fair=0.0130
+2026-01-26 16:16:29,693 - DEBUG - Epoch 219: MGDA alpha=0.800, L_rec=0.1952, L_fair=0.0124
+2026-01-26 16:16:34,156 - DEBUG - Epoch 220: MGDA alpha=0.800, L_rec=0.2176, L_fair=0.0062
+2026-01-26 16:16:34,300 - INFO - Epoch 220 | Loss=0.0070 | Val Recall@20=0.2760 | Val NDCG@20=0.2230 | Val Fairness_Gap=0.0600
+2026-01-26 16:16:38,637 - DEBUG - Epoch 221: MGDA alpha=0.800, L_rec=0.1964, L_fair=0.0189
+2026-01-26 16:16:43,040 - DEBUG - Epoch 222: MGDA alpha=0.800, L_rec=0.2179, L_fair=0.0081
+2026-01-26 16:16:47,529 - DEBUG - Epoch 223: MGDA alpha=0.800, L_rec=0.1954, L_fair=0.0085
+2026-01-26 16:16:51,876 - DEBUG - Epoch 224: MGDA alpha=0.800, L_rec=0.2121, L_fair=0.0131
+2026-01-26 16:16:56,276 - DEBUG - Epoch 225: MGDA alpha=0.800, L_rec=0.2183, L_fair=0.0056
+2026-01-26 16:16:56,463 - INFO - Epoch 225 | Loss=0.0060 | Val Recall@20=0.2760 | Val NDCG@20=0.2230 | Val Fairness_Gap=0.0580
+2026-01-26 16:17:00,684 - DEBUG - Epoch 226: MGDA alpha=0.800, L_rec=0.2016, L_fair=0.0093
+2026-01-26 16:17:05,387 - DEBUG - Epoch 227: MGDA alpha=0.800, L_rec=0.2185, L_fair=0.0077
+2026-01-26 16:17:09,872 - DEBUG - Epoch 228: MGDA alpha=0.800, L_rec=0.2096, L_fair=0.0163
+2026-01-26 16:17:14,691 - DEBUG - Epoch 229: MGDA alpha=0.800, L_rec=0.1941, L_fair=0.0022
+2026-01-26 16:17:19,488 - DEBUG - Epoch 230: MGDA alpha=0.800, L_rec=0.2205, L_fair=0.0111
+2026-01-26 16:17:19,761 - INFO - Epoch 230 | Loss=0.0060 | Val Recall@20=0.2760 | Val NDCG@20=0.2240 | Val Fairness_Gap=0.0570
+2026-01-26 16:17:24,342 - DEBUG - Epoch 231: MGDA alpha=0.800, L_rec=0.1936, L_fair=0.0025
+2026-01-26 16:17:29,289 - DEBUG - Epoch 232: MGDA alpha=0.800, L_rec=0.1940, L_fair=0.0154
+2026-01-26 16:17:33,721 - DEBUG - Epoch 233: MGDA alpha=0.800, L_rec=0.2303, L_fair=0.0072
+2026-01-26 16:17:38,123 - DEBUG - Epoch 234: MGDA alpha=0.800, L_rec=0.1938, L_fair=0.0150
+2026-01-26 16:17:42,575 - DEBUG - Epoch 235: MGDA alpha=0.800, L_rec=0.2132, L_fair=0.0069
+2026-01-26 16:17:42,884 - INFO - Epoch 235 | Loss=0.0060 | Val Recall@20=0.2760 | Val NDCG@20=0.2230 | Val Fairness_Gap=0.0570
+2026-01-26 16:17:47,497 - DEBUG - Epoch 236: MGDA alpha=0.800, L_rec=0.1987, L_fair=0.0097
+2026-01-26 16:17:52,028 - DEBUG - Epoch 237: MGDA alpha=0.800, L_rec=0.2108, L_fair=0.0125
+2026-01-26 16:17:57,144 - DEBUG - Epoch 238: MGDA alpha=0.800, L_rec=0.2059, L_fair=0.0039
+2026-01-26 16:18:01,664 - DEBUG - Epoch 239: MGDA alpha=0.800, L_rec=0.2080, L_fair=0.0157
+2026-01-26 16:18:06,051 - DEBUG - Epoch 240: MGDA alpha=0.800, L_rec=0.1903, L_fair=0.0087
+2026-01-26 16:18:06,306 - INFO - Epoch 240 | Loss=0.0070 | Val Recall@20=0.2770 | Val NDCG@20=0.2250 | Val Fairness_Gap=0.0620
+2026-01-26 16:18:10,861 - DEBUG - Epoch 241: MGDA alpha=0.800, L_rec=0.2074, L_fair=0.0096
+2026-01-26 16:18:14,988 - DEBUG - Epoch 242: MGDA alpha=0.800, L_rec=0.1948, L_fair=0.0145
+2026-01-26 16:18:19,013 - DEBUG - Epoch 243: MGDA alpha=0.800, L_rec=0.2116, L_fair=0.0033
+2026-01-26 16:18:23,194 - DEBUG - Epoch 244: MGDA alpha=0.800, L_rec=0.2102, L_fair=0.0167
+2026-01-26 16:18:27,730 - DEBUG - Epoch 245: MGDA alpha=0.800, L_rec=0.2049, L_fair=0.0021
+2026-01-26 16:18:28,015 - INFO - Epoch 245 | Loss=0.0060 | Val Recall@20=0.2760 | Val NDCG@20=0.2240 | Val Fairness_Gap=0.0630
+2026-01-26 16:18:32,775 - DEBUG - Epoch 246: MGDA alpha=0.800, L_rec=0.1903, L_fair=0.0118
+2026-01-26 16:18:37,493 - DEBUG - Epoch 247: MGDA alpha=0.800, L_rec=0.1906, L_fair=0.0097
+2026-01-26 16:18:42,423 - DEBUG - Epoch 248: MGDA alpha=0.800, L_rec=0.2143, L_fair=0.0125
+2026-01-26 16:18:47,085 - DEBUG - Epoch 249: MGDA alpha=0.800, L_rec=0.1836, L_fair=0.0083
+2026-01-26 16:18:51,757 - DEBUG - Epoch 250: MGDA alpha=0.800, L_rec=0.1906, L_fair=0.0154
+2026-01-26 16:18:52,021 - INFO - Epoch 250 | Loss=0.0060 | Val Recall@20=0.2760 | Val NDCG@20=0.2250 | Val Fairness_Gap=0.0690
+2026-01-26 16:18:52,022 - INFO - Early stopping triggered
+2026-01-26 16:18:52,023 - INFO - Final Test Evaluation
+2026-01-26 16:18:52,288 - INFO - FINAL TEST RESULTS | Recall@20=0.2510 | NDCG@20=0.2780 | Val Fairness_Gap=0.0740

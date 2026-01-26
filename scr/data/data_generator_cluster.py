@@ -3,6 +3,9 @@ import random
 import os
 from collections import defaultdict
 import pandas as pd
+import utilities
+
+## run with: python -m data.data_generator_cluster
 
 np.random.seed(42)
 random.seed(42)
@@ -181,7 +184,7 @@ for uid in user_ids:
 reviews_df = pd.DataFrame(reviews, columns=['userID', 'locationID', 'rating'])
 
 # 4. SAVE
-save_dir = "files"
+save_dir = "data/files"
 os.makedirs(save_dir, exist_ok=True)
 
 users_path = os.path.join(save_dir, "users.csv")
@@ -191,6 +194,8 @@ reviews_path = os.path.join(save_dir, "reviews.csv")
 users_df.to_csv(users_path, index=False)
 locations_df.to_csv(locations_path, index=False)
 reviews_df.to_csv(reviews_path, index=False)
+
+utilities.save_dataset_info(users_df, locations_df, reviews_df, NUM_USERS, NUM_LOCATIONS)
 
 print(f"Synthetic travel dataset created in '{save_dir}/'")
 print(f"users.csv -> {len(users_df)} rows")

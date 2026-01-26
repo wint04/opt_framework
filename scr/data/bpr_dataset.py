@@ -5,9 +5,10 @@ import random
 
     
 class BPRDataset(Dataset):
-    def __init__(self, train_df, valid_items):
+    def __init__(self, train_df, valid_items, n_items):
         self.train_df = train_df.reset_index(drop=True)
-        self.valid_items = list(valid_items)
+        #self.valid_items = list(valid_items)
+        self.n_items = n_items
 
         self.user_pos_items = (
             train_df.groupby('user_idx')['item_idx']
@@ -24,7 +25,8 @@ class BPRDataset(Dataset):
         pos = int(row.item_idx)
 
         while True:
-            neg = random.choice(self.valid_items)
+            #neg = random.choice(self.valid_items)
+            neg = random.randrange(self.n_items)
             if neg not in self.user_pos_items[user]:
                 break
 
