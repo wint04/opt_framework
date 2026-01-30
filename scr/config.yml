@@ -5,6 +5,13 @@ user_fairness:
   fairness_weight: 0.1 
   fairness_k: 20 
   fairness_tau: 0.1 
+
+product_fairness:
+  enabled: true
+  fairness_weight: 0.1
+  fairness_k: 20
+  fairness_tau: 0.1
+
   
 learning_rate: 0.0001 
 embedding_dim: 50

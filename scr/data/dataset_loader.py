@@ -147,6 +147,32 @@ class TravelDataset:
         user_groups = dict(zip(users["user_idx"], users["group_id"]))
 
         return user_groups
+    
+    def get_item_groups(self, attribute="itemCluster"):
+        """
+        Loads item-level sensitive attributes (e.g., producer groups)
+        and maps them to the internal item indices used by the model.
+        """
+
+        items = pd.read_csv(f"{self.path}/locations.csv")
+
+        # Convert to zero-based to match original reviews before mapping
+        items["item_idx"] = items["locationID"] - 1
+
+        # Keep only items that survived filtering
+        items = items[items["item_idx"].isin(self.item_mapping.keys())]
+
+        # Apply EXACT SAME mapping used in load()
+        items["item_idx"] = items["item_idx"].map(self.item_mapping)
+
+        # Convert sensitive attribute to group IDs
+        items["group_id"] = items[attribute].astype("category").cat.codes
+
+        # Build final mapping
+        item_groups = dict(zip(items["item_idx"], items["group_id"]))
+
+        return item_groups
+
 
 
 

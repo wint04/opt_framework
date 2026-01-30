@@ -110,9 +110,38 @@ def compute_consumer_fairness_gap(user_ndcgs, user_groups):
 
     fairness_gap = max(group_values) - min(group_values)
     return float(fairness_gap)
+
+
+def compute_producer_fairness_gap(item_exposures, item_groups):
+    """
+    item_exposures: dict item_id -> exposure_value
+    item_groups: dict item_id -> group_id
+    """
+    group_scores = defaultdict(list)
+
+    # Assign each item's exposure to its group
+    for item, exposure in item_exposures.items():
+        g = item_groups[item]
+        group_scores[g].append(exposure)
+
+    # Compute average exposure per group
+    group_means = {
+        g: np.mean(scores) if len(scores) > 0 else 0.0
+        for g, scores in group_scores.items()
+    }
+
+    # Fairness gap = max difference between any two groups
+    group_values = list(group_means.values())
+    if len(group_values) <= 1:
+        return 0.0
+
+    fairness_gap = max(group_values) - min(group_values)
+    return float(fairness_gap)
+
+
     
 
-def evaluate_model(model, train_df, test_df, n_items, user_groups,
+def evaluate_model(model, train_df, test_df, n_items, user_groups, item_groups,
                    device="cpu", k=20):
 
     model.eval()
@@ -135,8 +164,9 @@ def evaluate_model(model, train_df, test_df, n_items, user_groups,
         scores = user_vecs @ all_item_vecs.t()
 
     recalls, ndcgs = [], []
-    user_ndcg_dict = {}  # needed for fairness metric
+    user_ndcg_dict = {}  # needed for consumer fairness
 
+    # ---- Ranking metrics ----
     for i, user in enumerate(users):
         gt_items = test_user_items[user]
 
@@ -160,12 +190,31 @@ def evaluate_model(model, train_df, test_df, n_items, user_groups,
         user_ndcg_dict[user] = ndcg
 
     # ---- Consumer Fairness Metric ----
-    fairness_gap = compute_consumer_fairness_gap(user_ndcg_dict, user_groups)
+    fairness_gap_user = compute_consumer_fairness_gap(user_ndcg_dict, user_groups)
+
+    # ---- Producer Fairness Metric ----
+    with torch.no_grad():
+        # exposure[item] = average softmax probability across users
+        exposure = torch.zeros(n_items, device=device)
+        for i, user in enumerate(users):
+            user_scores = scores[i]  # scores for all items
+            probs = torch.softmax(user_scores, dim=0)
+            exposure += probs
+        exposure /= len(users)
+
+    # Convert exposure tensor → dict {item_id: exposure_value}
+    item_exposures = {i: float(exposure[i].item()) for i in range(n_items)}
+
+    # item_groups is already a dict (item_id → group_id)
+    fairness_gap_prod = compute_producer_fairness_gap(item_exposures, item_groups)
+
 
     return (
         round(float(np.mean(recalls)), 3),
         round(float(np.mean(ndcgs)), 3),
-        round(fairness_gap, 3)
+        round(fairness_gap_user, 3),
+        round(fairness_gap_prod, 3)
     )
+
 
 

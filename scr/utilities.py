@@ -35,7 +35,7 @@ def get_logger():
 
     return logger
 
-def save_epoch_result(run_number, epoch, loss, recall, ndcg, fairness_gap, path="data/output/results.csv"):
+def save_epoch_result(run_number, epoch, loss, recall, ndcg, fairness_gap_user, fairness_gap_prod, path="data/output/results.csv"):
     run_id = f"{run_number}.{epoch}"
 
     new_row = {
@@ -45,7 +45,8 @@ def save_epoch_result(run_number, epoch, loss, recall, ndcg, fairness_gap, path=
         "loss": loss,
         "recall20": recall,
         "ndcg20": ndcg,
-        "fairness_gap": fairness_gap
+        "fairness_gap_user": fairness_gap_user,
+        "fairness_gap_prod": fairness_gap_prod
     }
 
     if os.path.isfile(path):
@@ -56,7 +57,7 @@ def save_epoch_result(run_number, epoch, loss, recall, ndcg, fairness_gap, path=
 
     df.to_csv(path, index=False)
 
-def save_run_result(run_number, total_epochs, last_loss, recall, ndcg, fairness_gap, path="data/output/end_results.csv"):
+def save_run_result(run_number, total_epochs, last_loss, recall, ndcg, fairness_gap_user, fairness_gap_prod, path="data/output/end_results.csv"):
 
     new_row = {
         "run_number": run_number,
@@ -64,7 +65,8 @@ def save_run_result(run_number, total_epochs, last_loss, recall, ndcg, fairness_
         "loss": last_loss,
         "recall20": recall,
         "ndcg20": ndcg,
-        "fairness_gap": fairness_gap
+        "fairness_gap_user": fairness_gap_user,
+        "fairness_gap_prod": fairness_gap_prod
     }
 
     if os.path.isfile(path):
@@ -182,7 +184,7 @@ def get_last_dataset_number(path="data/output/dataset_info.csv"):
 
     return int(df["dataset_number"].max())
 
-def save_run_info(run_number, brp, user_fairness, total_epochs, last_loss, recall, ndcg, fairness_gap, path="data/output/run_info.csv"):
+def save_run_info(run_number, brp, user_fairness, total_epochs, last_loss, recall, ndcg, fairness_gap_user, fairness_gap_prod, path="data/output/run_info.csv"):
 
     dataset_number = get_last_dataset_number()
 
@@ -195,7 +197,8 @@ def save_run_info(run_number, brp, user_fairness, total_epochs, last_loss, recal
         "loss": last_loss,
         "recall20": recall,
         "ndcg20": ndcg,
-        "fairness_gap": fairness_gap
+        "fairness_gap_user": fairness_gap_user,
+        "fairness_gap_prod": fairness_gap_prod
     }
 
     if os.path.isfile(path):
