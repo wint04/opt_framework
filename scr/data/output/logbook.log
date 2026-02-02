@@ -1602,3 +1602,284 @@ Early stopping triggered at epoch 21
 2026-01-30 13:33:18,382 - INFO - Early stopping triggered
 2026-01-30 13:33:18,383 - INFO - Final Test Evaluation
 2026-01-30 13:33:18,519 - INFO - FINAL TEST RESULTS | Recall@20=0.1870 | NDCG@20=0.2010 | Val Fairness_Gap_User=0.0730 | Val Fairness_Gap_Prod=0.0010
+2026-01-30 15:35:35,028 - INFO - Loading data from Dataset
+2026-01-30 15:35:35,301 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-30 15:35:36,745 - INFO - Starting RUN 30
+2026-01-30 15:35:36,745 - INFO - Starting Training:
+2026-01-30 15:42:38,496 - INFO - Loading data from Dataset
+2026-01-30 15:42:38,737 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-30 15:42:40,003 - INFO - Starting RUN 30
+2026-01-30 15:42:40,004 - INFO - Starting Training:
+2026-01-30 15:46:16,290 - INFO - Loading data from Dataset
+2026-01-30 15:46:16,528 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-30 15:46:17,575 - INFO - Starting RUN 30
+2026-01-30 15:46:17,576 - INFO - Starting Training:
+2026-01-30 15:46:41,384 - INFO - Loading data from Dataset
+2026-01-30 15:46:41,613 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-30 15:46:42,638 - INFO - Starting RUN 30
+2026-01-30 15:46:42,638 - INFO - Starting Training:
+2026-01-30 15:49:16,043 - INFO - Loading data from Dataset
+2026-01-30 15:49:16,286 - INFO - Setting up BPR-Dataset and MF-Model
+2026-01-30 15:49:17,346 - INFO - Starting RUN 30
+2026-01-30 15:49:17,346 - INFO - Starting Training:
+2026-01-30 15:49:26,186 - DEBUG - Epoch 1: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6943, L_fair=0.0054, L_prod_fair=0.0001
+2026-01-30 15:49:31,520 - DEBUG - Epoch 2: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6938, L_fair=0.0041, L_prod_fair=0.0001
+2026-01-30 15:49:35,928 - DEBUG - Epoch 3: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6932, L_fair=0.0028, L_prod_fair=0.0001
+2026-01-30 15:49:40,022 - DEBUG - Epoch 4: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6925, L_fair=0.0017, L_prod_fair=0.0001
+2026-01-30 15:49:44,086 - DEBUG - Epoch 5: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6943, L_fair=0.0014, L_prod_fair=0.0001
+2026-01-30 15:49:44,359 - INFO - Epoch 005 | Loss=0.0200 | Val Recall@20=0.0570 | Val NDCG@20=0.0430 | Val Fairness_Gap_User=0.0360 | Val Fairness_Gap_Prod=0.0010
+2026-01-30 15:49:48,552 - DEBUG - Epoch 6: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6922, L_fair=0.0019, L_prod_fair=0.0001
+2026-01-30 15:49:52,981 - DEBUG - Epoch 7: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6928, L_fair=0.0015, L_prod_fair=0.0001
+2026-01-30 15:49:57,031 - DEBUG - Epoch 8: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6926, L_fair=0.0019, L_prod_fair=0.0001
+2026-01-30 15:50:01,146 - DEBUG - Epoch 9: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6914, L_fair=0.0015, L_prod_fair=0.0001
+2026-01-30 15:50:05,184 - DEBUG - Epoch 10: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6920, L_fair=0.0017, L_prod_fair=0.0001
+2026-01-30 15:50:05,497 - INFO - Epoch 010 | Loss=0.0200 | Val Recall@20=0.0590 | Val NDCG@20=0.0450 | Val Fairness_Gap_User=0.0300 | Val Fairness_Gap_Prod=0.0010
+2026-01-30 15:50:10,379 - DEBUG - Epoch 11: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6927, L_fair=0.0018, L_prod_fair=0.0001
+2026-01-30 15:50:14,784 - DEBUG - Epoch 12: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6920, L_fair=0.0013, L_prod_fair=0.0001
+2026-01-30 15:50:18,885 - DEBUG - Epoch 13: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6910, L_fair=0.0024, L_prod_fair=0.0001
+2026-01-30 15:50:22,986 - DEBUG - Epoch 14: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6917, L_fair=0.0009, L_prod_fair=0.0001
+2026-01-30 15:50:27,043 - DEBUG - Epoch 15: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6908, L_fair=0.0032, L_prod_fair=0.0002
+2026-01-30 15:50:27,293 - INFO - Epoch 015 | Loss=0.0200 | Val Recall@20=0.0670 | Val NDCG@20=0.0510 | Val Fairness_Gap_User=0.0290 | Val Fairness_Gap_Prod=0.0010
+2026-01-30 15:50:31,458 - DEBUG - Epoch 16: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6909, L_fair=0.0010, L_prod_fair=0.0002
+2026-01-30 15:50:35,492 - DEBUG - Epoch 17: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6898, L_fair=0.0016, L_prod_fair=0.0002
+2026-01-30 15:50:39,591 - DEBUG - Epoch 18: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6893, L_fair=0.0021, L_prod_fair=0.0003
+2026-01-30 15:50:43,630 - DEBUG - Epoch 19: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6896, L_fair=0.0020, L_prod_fair=0.0003
+2026-01-30 15:50:47,725 - DEBUG - Epoch 20: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6893, L_fair=0.0036, L_prod_fair=0.0004
+2026-01-30 15:50:47,947 - INFO - Epoch 020 | Loss=0.0200 | Val Recall@20=0.0870 | Val NDCG@20=0.0670 | Val Fairness_Gap_User=0.0330 | Val Fairness_Gap_Prod=0.0020
+2026-01-30 15:50:52,134 - DEBUG - Epoch 21: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6876, L_fair=0.0021, L_prod_fair=0.0005
+2026-01-30 15:50:56,309 - DEBUG - Epoch 22: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6874, L_fair=0.0021, L_prod_fair=0.0006
+2026-01-30 15:51:00,544 - DEBUG - Epoch 23: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6869, L_fair=0.0057, L_prod_fair=0.0007
+2026-01-30 15:51:04,592 - DEBUG - Epoch 24: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6858, L_fair=0.0025, L_prod_fair=0.0008
+2026-01-30 15:51:08,674 - DEBUG - Epoch 25: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6849, L_fair=0.0013, L_prod_fair=0.0010
+2026-01-30 15:51:08,987 - INFO - Epoch 025 | Loss=0.0200 | Val Recall@20=0.1180 | Val NDCG@20=0.0950 | Val Fairness_Gap_User=0.0380 | Val Fairness_Gap_Prod=0.0050
+2026-01-30 15:51:13,228 - DEBUG - Epoch 26: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6824, L_fair=0.0091, L_prod_fair=0.0012
+2026-01-30 15:51:17,330 - DEBUG - Epoch 27: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6805, L_fair=0.0071, L_prod_fair=0.0015
+2026-01-30 15:51:21,480 - DEBUG - Epoch 28: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6796, L_fair=0.0063, L_prod_fair=0.0018
+2026-01-30 15:51:27,851 - DEBUG - Epoch 29: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6777, L_fair=0.0037, L_prod_fair=0.0021
+2026-01-30 15:51:32,648 - DEBUG - Epoch 30: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6753, L_fair=0.0055, L_prod_fair=0.0025
+2026-01-30 15:51:32,954 - INFO - Epoch 030 | Loss=0.0200 | Val Recall@20=0.1650 | Val NDCG@20=0.1350 | Val Fairness_Gap_User=0.0450 | Val Fairness_Gap_Prod=0.0110
+2026-01-30 15:51:37,211 - DEBUG - Epoch 31: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6731, L_fair=0.0097, L_prod_fair=0.0030
+2026-01-30 15:51:41,293 - DEBUG - Epoch 32: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6708, L_fair=0.0107, L_prod_fair=0.0035
+2026-01-30 15:51:45,336 - DEBUG - Epoch 33: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6675, L_fair=0.0065, L_prod_fair=0.0042
+2026-01-30 15:51:49,368 - DEBUG - Epoch 34: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6634, L_fair=0.0101, L_prod_fair=0.0049
+2026-01-30 15:51:53,492 - DEBUG - Epoch 35: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6603, L_fair=0.0065, L_prod_fair=0.0057
+2026-01-30 15:51:53,738 - INFO - Epoch 035 | Loss=0.0190 | Val Recall@20=0.2010 | Val NDCG@20=0.1620 | Val Fairness_Gap_User=0.0490 | Val Fairness_Gap_Prod=0.0160
+2026-01-30 15:51:57,886 - DEBUG - Epoch 36: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6566, L_fair=0.0149, L_prod_fair=0.0066
+2026-01-30 15:52:02,076 - DEBUG - Epoch 37: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6513, L_fair=0.0175, L_prod_fair=0.0078
+2026-01-30 15:52:06,183 - DEBUG - Epoch 38: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6472, L_fair=0.0201, L_prod_fair=0.0090
+2026-01-30 15:52:10,249 - DEBUG - Epoch 39: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6397, L_fair=0.0209, L_prod_fair=0.0104
+2026-01-30 15:52:14,273 - DEBUG - Epoch 40: MGDA user_alpha=0.167, MGDA prod_alpha=0.167, L_rec=0.6352, L_fair=0.0267, L_prod_fair=0.0118
+2026-01-30 15:52:14,510 - INFO - Epoch 040 | Loss=0.0190 | Val Recall@20=0.2210 | Val NDCG@20=0.1810 | Val Fairness_Gap_User=0.0530 | Val Fairness_Gap_Prod=0.0210
+2026-01-30 15:52:18,668 - DEBUG - Epoch 41: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.6289, L_fair=0.0299, L_prod_fair=0.0135
+2026-01-30 15:52:22,799 - DEBUG - Epoch 42: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.6220, L_fair=0.0373, L_prod_fair=0.0154
+2026-01-30 15:52:26,897 - DEBUG - Epoch 43: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.6128, L_fair=0.0433, L_prod_fair=0.0175
+2026-01-30 15:52:30,952 - DEBUG - Epoch 44: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.6075, L_fair=0.0416, L_prod_fair=0.0196
+2026-01-30 15:52:35,018 - DEBUG - Epoch 45: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.5980, L_fair=0.0565, L_prod_fair=0.0216
+2026-01-30 15:52:35,259 - INFO - Epoch 045 | Loss=0.0180 | Val Recall@20=0.2320 | Val NDCG@20=0.1920 | Val Fairness_Gap_User=0.0570 | Val Fairness_Gap_Prod=0.0270
+2026-01-30 15:52:39,407 - DEBUG - Epoch 46: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.5887, L_fair=0.0527, L_prod_fair=0.0237
+2026-01-30 15:52:43,534 - DEBUG - Epoch 47: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.5784, L_fair=0.0623, L_prod_fair=0.0256
+2026-01-30 15:52:47,603 - DEBUG - Epoch 48: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.5734, L_fair=0.0574, L_prod_fair=0.0273
+2026-01-30 15:52:51,633 - DEBUG - Epoch 49: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.5588, L_fair=0.0643, L_prod_fair=0.0292
+2026-01-30 15:52:55,658 - DEBUG - Epoch 50: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.5495, L_fair=0.0615, L_prod_fair=0.0305
+2026-01-30 15:52:55,896 - INFO - Epoch 050 | Loss=0.0160 | Val Recall@20=0.2370 | Val NDCG@20=0.1980 | Val Fairness_Gap_User=0.0640 | Val Fairness_Gap_Prod=0.0310
+2026-01-30 15:53:00,056 - DEBUG - Epoch 51: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.5387, L_fair=0.0584, L_prod_fair=0.0317
+2026-01-30 15:53:04,180 - DEBUG - Epoch 52: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.5296, L_fair=0.0606, L_prod_fair=0.0330
+2026-01-30 15:53:08,343 - DEBUG - Epoch 53: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.5152, L_fair=0.0563, L_prod_fair=0.0337
+2026-01-30 15:53:12,436 - DEBUG - Epoch 54: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.5041, L_fair=0.0530, L_prod_fair=0.0343
+2026-01-30 15:53:16,487 - DEBUG - Epoch 55: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.5031, L_fair=0.0533, L_prod_fair=0.0351
+2026-01-30 15:53:16,720 - INFO - Epoch 055 | Loss=0.0150 | Val Recall@20=0.2430 | Val NDCG@20=0.2030 | Val Fairness_Gap_User=0.0680 | Val Fairness_Gap_Prod=0.0350
+2026-01-30 15:53:21,189 - DEBUG - Epoch 56: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.4894, L_fair=0.0492, L_prod_fair=0.0354
+2026-01-30 15:53:25,386 - DEBUG - Epoch 57: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.4810, L_fair=0.0467, L_prod_fair=0.0359
+2026-01-30 15:53:29,449 - DEBUG - Epoch 58: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.4664, L_fair=0.0470, L_prod_fair=0.0363
+2026-01-30 15:53:33,507 - DEBUG - Epoch 59: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.4563, L_fair=0.0440, L_prod_fair=0.0365
+2026-01-30 15:53:37,602 - DEBUG - Epoch 60: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.4560, L_fair=0.0441, L_prod_fair=0.0366
+2026-01-30 15:53:37,837 - INFO - Epoch 060 | Loss=0.0130 | Val Recall@20=0.2480 | Val NDCG@20=0.2050 | Val Fairness_Gap_User=0.0640 | Val Fairness_Gap_Prod=0.0360
+2026-01-30 15:53:42,086 - DEBUG - Epoch 61: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.4260, L_fair=0.0452, L_prod_fair=0.0373
+2026-01-30 15:53:46,155 - DEBUG - Epoch 62: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.4147, L_fair=0.0434, L_prod_fair=0.0374
+2026-01-30 15:53:50,203 - DEBUG - Epoch 63: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.4072, L_fair=0.0421, L_prod_fair=0.0379
+2026-01-30 15:53:54,462 - DEBUG - Epoch 64: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.4114, L_fair=0.0432, L_prod_fair=0.0378
+2026-01-30 15:53:58,646 - DEBUG - Epoch 65: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.4055, L_fair=0.0417, L_prod_fair=0.0385
+2026-01-30 15:53:58,863 - INFO - Epoch 065 | Loss=0.0110 | Val Recall@20=0.2500 | Val NDCG@20=0.2060 | Val Fairness_Gap_User=0.0600 | Val Fairness_Gap_Prod=0.0360
+2026-01-30 15:54:03,730 - DEBUG - Epoch 66: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.3903, L_fair=0.0402, L_prod_fair=0.0383
+2026-01-30 15:54:08,312 - DEBUG - Epoch 67: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.3779, L_fair=0.0411, L_prod_fair=0.0388
+2026-01-30 15:54:12,371 - DEBUG - Epoch 68: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.3689, L_fair=0.0382, L_prod_fair=0.0387
+2026-01-30 15:54:16,462 - DEBUG - Epoch 69: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.3770, L_fair=0.0377, L_prod_fair=0.0391
+2026-01-30 15:54:20,551 - DEBUG - Epoch 70: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.3518, L_fair=0.0368, L_prod_fair=0.0385
+2026-01-30 15:54:20,784 - INFO - Epoch 070 | Loss=0.0110 | Val Recall@20=0.2490 | Val NDCG@20=0.2060 | Val Fairness_Gap_User=0.0590 | Val Fairness_Gap_Prod=0.0350
+2026-01-30 15:54:26,308 - DEBUG - Epoch 71: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.3459, L_fair=0.0342, L_prod_fair=0.0391
+2026-01-30 15:54:31,669 - DEBUG - Epoch 72: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.3445, L_fair=0.0331, L_prod_fair=0.0386
+2026-01-30 15:54:36,811 - DEBUG - Epoch 73: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.3199, L_fair=0.0311, L_prod_fair=0.0391
+2026-01-30 15:54:42,015 - DEBUG - Epoch 74: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.3335, L_fair=0.0299, L_prod_fair=0.0386
+2026-01-30 15:54:48,880 - DEBUG - Epoch 75: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.3260, L_fair=0.0260, L_prod_fair=0.0390
+2026-01-30 15:54:49,295 - INFO - Epoch 075 | Loss=0.0090 | Val Recall@20=0.2510 | Val NDCG@20=0.2070 | Val Fairness_Gap_User=0.0560 | Val Fairness_Gap_Prod=0.0350
+2026-01-30 15:54:54,581 - DEBUG - Epoch 76: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.3058, L_fair=0.0239, L_prod_fair=0.0385
+2026-01-30 15:54:59,712 - DEBUG - Epoch 77: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.3134, L_fair=0.0211, L_prod_fair=0.0390
+2026-01-30 15:55:04,576 - DEBUG - Epoch 78: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.3097, L_fair=0.0184, L_prod_fair=0.0390
+2026-01-30 15:55:09,764 - DEBUG - Epoch 79: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2969, L_fair=0.0193, L_prod_fair=0.0396
+2026-01-30 15:55:14,612 - DEBUG - Epoch 80: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2824, L_fair=0.0134, L_prod_fair=0.0391
+2026-01-30 15:55:14,925 - INFO - Epoch 080 | Loss=0.0080 | Val Recall@20=0.2480 | Val NDCG@20=0.2040 | Val Fairness_Gap_User=0.0500 | Val Fairness_Gap_Prod=0.0340
+2026-01-30 15:55:20,078 - DEBUG - Epoch 81: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2982, L_fair=0.0131, L_prod_fair=0.0394
+2026-01-30 15:55:24,897 - DEBUG - Epoch 82: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2833, L_fair=0.0091, L_prod_fair=0.0391
+2026-01-30 15:55:29,845 - DEBUG - Epoch 83: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2740, L_fair=0.0062, L_prod_fair=0.0398
+2026-01-30 15:55:34,724 - DEBUG - Epoch 84: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2817, L_fair=0.0041, L_prod_fair=0.0391
+2026-01-30 15:55:39,782 - DEBUG - Epoch 85: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2701, L_fair=0.0137, L_prod_fair=0.0403
+2026-01-30 15:55:40,017 - INFO - Epoch 085 | Loss=0.0080 | Val Recall@20=0.2530 | Val NDCG@20=0.2100 | Val Fairness_Gap_User=0.0490 | Val Fairness_Gap_Prod=0.0350
+2026-01-30 15:55:45,009 - DEBUG - Epoch 86: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2780, L_fair=0.0031, L_prod_fair=0.0397
+2026-01-30 15:55:50,031 - DEBUG - Epoch 87: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2682, L_fair=0.0036, L_prod_fair=0.0400
+2026-01-30 15:55:54,955 - DEBUG - Epoch 88: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2583, L_fair=0.0054, L_prod_fair=0.0399
+2026-01-30 15:55:59,943 - DEBUG - Epoch 89: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2529, L_fair=0.0047, L_prod_fair=0.0402
+2026-01-30 15:56:04,933 - DEBUG - Epoch 90: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2732, L_fair=0.0056, L_prod_fair=0.0397
+2026-01-30 15:56:05,246 - INFO - Epoch 090 | Loss=0.0080 | Val Recall@20=0.2540 | Val NDCG@20=0.2070 | Val Fairness_Gap_User=0.0450 | Val Fairness_Gap_Prod=0.0310
+2026-01-30 15:56:10,152 - DEBUG - Epoch 91: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2648, L_fair=0.0118, L_prod_fair=0.0410
+2026-01-30 15:56:14,993 - DEBUG - Epoch 92: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2603, L_fair=0.0028, L_prod_fair=0.0404
+2026-01-30 15:56:19,830 - DEBUG - Epoch 93: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2567, L_fair=0.0150, L_prod_fair=0.0415
+2026-01-30 15:56:24,846 - DEBUG - Epoch 94: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2638, L_fair=0.0015, L_prod_fair=0.0406
+2026-01-30 15:56:29,646 - DEBUG - Epoch 95: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2546, L_fair=0.0056, L_prod_fair=0.0405
+2026-01-30 15:56:30,031 - INFO - Epoch 095 | Loss=0.0070 | Val Recall@20=0.2590 | Val NDCG@20=0.2110 | Val Fairness_Gap_User=0.0460 | Val Fairness_Gap_Prod=0.0310
+2026-01-30 15:56:35,046 - DEBUG - Epoch 96: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2414, L_fair=0.0106, L_prod_fair=0.0414
+2026-01-30 15:56:39,794 - DEBUG - Epoch 97: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2603, L_fair=0.0027, L_prod_fair=0.0409
+2026-01-30 15:56:44,887 - DEBUG - Epoch 98: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2315, L_fair=0.0072, L_prod_fair=0.0412
+2026-01-30 15:56:49,679 - DEBUG - Epoch 99: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2272, L_fair=0.0058, L_prod_fair=0.0411
+2026-01-30 15:56:54,741 - DEBUG - Epoch 100: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2423, L_fair=0.0082, L_prod_fair=0.0415
+2026-01-30 15:56:55,013 - INFO - Epoch 100 | Loss=0.0070 | Val Recall@20=0.2590 | Val NDCG@20=0.2130 | Val Fairness_Gap_User=0.0430 | Val Fairness_Gap_Prod=0.0310
+2026-01-30 15:57:00,000 - DEBUG - Epoch 101: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2296, L_fair=0.0048, L_prod_fair=0.0413
+2026-01-30 15:57:05,060 - DEBUG - Epoch 102: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2351, L_fair=0.0084, L_prod_fair=0.0426
+2026-01-30 15:57:10,131 - DEBUG - Epoch 103: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2375, L_fair=0.0064, L_prod_fair=0.0416
+2026-01-30 15:57:15,168 - DEBUG - Epoch 104: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2522, L_fair=0.0092, L_prod_fair=0.0423
+2026-01-30 15:57:20,017 - DEBUG - Epoch 105: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2592, L_fair=0.0031, L_prod_fair=0.0422
+2026-01-30 15:57:20,378 - INFO - Epoch 105 | Loss=0.0080 | Val Recall@20=0.2580 | Val NDCG@20=0.2120 | Val Fairness_Gap_User=0.0540 | Val Fairness_Gap_Prod=0.0300
+2026-01-30 15:57:25,253 - DEBUG - Epoch 106: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2193, L_fair=0.0128, L_prod_fair=0.0431
+2026-01-30 15:57:30,029 - DEBUG - Epoch 107: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2480, L_fair=0.0066, L_prod_fair=0.0424
+2026-01-30 15:57:34,655 - DEBUG - Epoch 108: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2133, L_fair=0.0081, L_prod_fair=0.0435
+2026-01-30 15:57:39,401 - DEBUG - Epoch 109: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2145, L_fair=0.0050, L_prod_fair=0.0428
+2026-01-30 15:57:44,169 - DEBUG - Epoch 110: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2494, L_fair=0.0079, L_prod_fair=0.0442
+2026-01-30 15:57:44,449 - INFO - Epoch 110 | Loss=0.0070 | Val Recall@20=0.2590 | Val NDCG@20=0.2130 | Val Fairness_Gap_User=0.0550 | Val Fairness_Gap_Prod=0.0320
+2026-01-30 15:57:49,588 - DEBUG - Epoch 111: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2152, L_fair=0.0058, L_prod_fair=0.0435
+2026-01-30 15:57:53,950 - DEBUG - Epoch 112: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2310, L_fair=0.0057, L_prod_fair=0.0447
+2026-01-30 15:57:58,252 - DEBUG - Epoch 113: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2432, L_fair=0.0060, L_prod_fair=0.0441
+2026-01-30 15:58:02,642 - DEBUG - Epoch 114: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2266, L_fair=0.0098, L_prod_fair=0.0458
+2026-01-30 15:58:07,206 - DEBUG - Epoch 115: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2322, L_fair=0.0044, L_prod_fair=0.0450
+2026-01-30 15:58:07,467 - INFO - Epoch 115 | Loss=0.0070 | Val Recall@20=0.2640 | Val NDCG@20=0.2150 | Val Fairness_Gap_User=0.0440 | Val Fairness_Gap_Prod=0.0290
+2026-01-30 15:58:11,978 - DEBUG - Epoch 116: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2172, L_fair=0.0125, L_prod_fair=0.0462
+2026-01-30 15:58:16,324 - DEBUG - Epoch 117: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2239, L_fair=0.0013, L_prod_fair=0.0450
+2026-01-30 15:58:20,621 - DEBUG - Epoch 118: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2123, L_fair=0.0222, L_prod_fair=0.0471
+2026-01-30 15:58:25,104 - DEBUG - Epoch 119: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2152, L_fair=0.0058, L_prod_fair=0.0465
+2026-01-30 15:58:29,430 - DEBUG - Epoch 120: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2132, L_fair=0.0096, L_prod_fair=0.0456
+2026-01-30 15:58:29,688 - INFO - Epoch 120 | Loss=0.0070 | Val Recall@20=0.2660 | Val NDCG@20=0.2150 | Val Fairness_Gap_User=0.0540 | Val Fairness_Gap_Prod=0.0290
+2026-01-30 15:58:34,088 - DEBUG - Epoch 121: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2220, L_fair=0.0104, L_prod_fair=0.0469
+2026-01-30 15:58:38,418 - DEBUG - Epoch 122: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2358, L_fair=0.0045, L_prod_fair=0.0461
+2026-01-30 15:58:42,782 - DEBUG - Epoch 123: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2181, L_fair=0.0149, L_prod_fair=0.0478
+2026-01-30 15:58:47,050 - DEBUG - Epoch 124: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2329, L_fair=0.0064, L_prod_fair=0.0469
+2026-01-30 15:58:51,322 - DEBUG - Epoch 125: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2253, L_fair=0.0080, L_prod_fair=0.0462
+2026-01-30 15:58:51,568 - INFO - Epoch 125 | Loss=0.0060 | Val Recall@20=0.2690 | Val NDCG@20=0.2160 | Val Fairness_Gap_User=0.0520 | Val Fairness_Gap_Prod=0.0270
+2026-01-30 15:58:55,999 - DEBUG - Epoch 126: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2031, L_fair=0.0097, L_prod_fair=0.0475
+2026-01-30 15:59:00,362 - DEBUG - Epoch 127: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2370, L_fair=0.0024, L_prod_fair=0.0468
+2026-01-30 15:59:05,025 - DEBUG - Epoch 128: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2125, L_fair=0.0150, L_prod_fair=0.0484
+2026-01-30 15:59:09,924 - DEBUG - Epoch 129: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2409, L_fair=0.0065, L_prod_fair=0.0476
+2026-01-30 15:59:14,312 - DEBUG - Epoch 130: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2386, L_fair=0.0072, L_prod_fair=0.0477
+2026-01-30 15:59:14,570 - INFO - Epoch 130 | Loss=0.0060 | Val Recall@20=0.2690 | Val NDCG@20=0.2160 | Val Fairness_Gap_User=0.0510 | Val Fairness_Gap_Prod=0.0260
+2026-01-30 15:59:18,952 - DEBUG - Epoch 131: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2132, L_fair=0.0128, L_prod_fair=0.0489
+2026-01-30 15:59:23,388 - DEBUG - Epoch 132: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.1986, L_fair=0.0057, L_prod_fair=0.0484
+2026-01-30 15:59:27,765 - DEBUG - Epoch 133: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2276, L_fair=0.0054, L_prod_fair=0.0485
+2026-01-30 15:59:32,352 - DEBUG - Epoch 134: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2240, L_fair=0.0091, L_prod_fair=0.0494
+2026-01-30 15:59:36,683 - DEBUG - Epoch 135: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.1930, L_fair=0.0055, L_prod_fair=0.0482
+2026-01-30 15:59:36,936 - INFO - Epoch 135 | Loss=0.0060 | Val Recall@20=0.2680 | Val NDCG@20=0.2160 | Val Fairness_Gap_User=0.0590 | Val Fairness_Gap_Prod=0.0250
+2026-01-30 15:59:41,582 - DEBUG - Epoch 136: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2289, L_fair=0.0161, L_prod_fair=0.0500
+2026-01-30 15:59:46,360 - DEBUG - Epoch 137: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2158, L_fair=0.0067, L_prod_fair=0.0494
+2026-01-30 15:59:50,905 - DEBUG - Epoch 138: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2124, L_fair=0.0057, L_prod_fair=0.0487
+2026-01-30 15:59:55,420 - DEBUG - Epoch 139: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2304, L_fair=0.0125, L_prod_fair=0.0502
+2026-01-30 15:59:59,763 - DEBUG - Epoch 140: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2008, L_fair=0.0032, L_prod_fair=0.0495
+2026-01-30 16:00:00,041 - INFO - Epoch 140 | Loss=0.0060 | Val Recall@20=0.2680 | Val NDCG@20=0.2160 | Val Fairness_Gap_User=0.0530 | Val Fairness_Gap_Prod=0.0250
+2026-01-30 16:00:04,545 - DEBUG - Epoch 141: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2395, L_fair=0.0108, L_prod_fair=0.0496
+2026-01-30 16:00:08,856 - DEBUG - Epoch 142: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2118, L_fair=0.0087, L_prod_fair=0.0509
+2026-01-30 16:00:13,705 - DEBUG - Epoch 143: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2200, L_fair=0.0071, L_prod_fair=0.0506
+2026-01-30 16:00:19,595 - DEBUG - Epoch 144: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2267, L_fair=0.0056, L_prod_fair=0.0504
+2026-01-30 16:00:25,269 - DEBUG - Epoch 145: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2037, L_fair=0.0080, L_prod_fair=0.0513
+2026-01-30 16:00:25,518 - INFO - Epoch 145 | Loss=0.0070 | Val Recall@20=0.2680 | Val NDCG@20=0.2170 | Val Fairness_Gap_User=0.0550 | Val Fairness_Gap_Prod=0.0270
+2026-01-30 16:00:30,113 - DEBUG - Epoch 146: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2400, L_fair=0.0100, L_prod_fair=0.0516
+2026-01-30 16:00:34,897 - DEBUG - Epoch 147: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2166, L_fair=0.0054, L_prod_fair=0.0515
+2026-01-30 16:00:39,340 - DEBUG - Epoch 148: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.1971, L_fair=0.0094, L_prod_fair=0.0522
+2026-01-30 16:00:43,459 - DEBUG - Epoch 149: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2237, L_fair=0.0058, L_prod_fair=0.0515
+2026-01-30 16:00:47,577 - DEBUG - Epoch 150: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2204, L_fair=0.0118, L_prod_fair=0.0523
+2026-01-30 16:00:47,812 - INFO - Epoch 150 | Loss=0.0060 | Val Recall@20=0.2680 | Val NDCG@20=0.2160 | Val Fairness_Gap_User=0.0510 | Val Fairness_Gap_Prod=0.0270
+2026-01-30 16:00:52,180 - DEBUG - Epoch 151: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2127, L_fair=0.0040, L_prod_fair=0.0518
+2026-01-30 16:00:56,386 - DEBUG - Epoch 152: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2118, L_fair=0.0103, L_prod_fair=0.0517
+2026-01-30 16:01:00,594 - DEBUG - Epoch 153: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2058, L_fair=0.0070, L_prod_fair=0.0515
+2026-01-30 16:01:04,743 - DEBUG - Epoch 154: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2165, L_fair=0.0121, L_prod_fair=0.0534
+2026-01-30 16:01:08,858 - DEBUG - Epoch 155: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2018, L_fair=0.0034, L_prod_fair=0.0527
+2026-01-30 16:01:09,062 - INFO - Epoch 155 | Loss=0.0060 | Val Recall@20=0.2700 | Val NDCG@20=0.2170 | Val Fairness_Gap_User=0.0520 | Val Fairness_Gap_Prod=0.0270
+2026-01-30 16:01:13,242 - DEBUG - Epoch 156: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.1953, L_fair=0.0174, L_prod_fair=0.0542
+2026-01-30 16:01:17,447 - DEBUG - Epoch 157: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2033, L_fair=0.0025, L_prod_fair=0.0537
+2026-01-30 16:01:22,551 - DEBUG - Epoch 158: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2040, L_fair=0.0106, L_prod_fair=0.0529
+2026-01-30 16:01:26,643 - DEBUG - Epoch 159: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2132, L_fair=0.0084, L_prod_fair=0.0549
+2026-01-30 16:01:30,697 - DEBUG - Epoch 160: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.1968, L_fair=0.0048, L_prod_fair=0.0537
+2026-01-30 16:01:30,905 - INFO - Epoch 160 | Loss=0.0060 | Val Recall@20=0.2710 | Val NDCG@20=0.2170 | Val Fairness_Gap_User=0.0540 | Val Fairness_Gap_Prod=0.0260
+2026-01-30 16:01:35,035 - DEBUG - Epoch 161: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2243, L_fair=0.0113, L_prod_fair=0.0551
+2026-01-30 16:01:39,169 - DEBUG - Epoch 162: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.1867, L_fair=0.0036, L_prod_fair=0.0540
+2026-01-30 16:01:43,330 - DEBUG - Epoch 163: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2142, L_fair=0.0156, L_prod_fair=0.0560
+2026-01-30 16:01:47,624 - DEBUG - Epoch 164: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2289, L_fair=0.0078, L_prod_fair=0.0552
+2026-01-30 16:01:51,706 - DEBUG - Epoch 165: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2035, L_fair=0.0083, L_prod_fair=0.0553
+2026-01-30 16:01:51,967 - INFO - Epoch 165 | Loss=0.0060 | Val Recall@20=0.2740 | Val NDCG@20=0.2190 | Val Fairness_Gap_User=0.0600 | Val Fairness_Gap_Prod=0.0270
+2026-01-30 16:01:56,133 - DEBUG - Epoch 166: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.1962, L_fair=0.0076, L_prod_fair=0.0553
+2026-01-30 16:02:00,523 - DEBUG - Epoch 167: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2266, L_fair=0.0114, L_prod_fair=0.0565
+2026-01-30 16:02:04,719 - DEBUG - Epoch 168: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2111, L_fair=0.0044, L_prod_fair=0.0559
+2026-01-30 16:02:09,193 - DEBUG - Epoch 169: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2313, L_fair=0.0132, L_prod_fair=0.0571
+2026-01-30 16:02:13,457 - DEBUG - Epoch 170: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2297, L_fair=0.0040, L_prod_fair=0.0563
+2026-01-30 16:02:13,720 - INFO - Epoch 170 | Loss=0.0060 | Val Recall@20=0.2730 | Val NDCG@20=0.2180 | Val Fairness_Gap_User=0.0540 | Val Fairness_Gap_Prod=0.0270
+2026-01-30 16:02:18,027 - DEBUG - Epoch 171: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2482, L_fair=0.0080, L_prod_fair=0.0560
+2026-01-30 16:02:22,074 - DEBUG - Epoch 172: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2067, L_fair=0.0066, L_prod_fair=0.0565
+2026-01-30 16:02:26,128 - DEBUG - Epoch 173: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2109, L_fair=0.0112, L_prod_fair=0.0570
+2026-01-30 16:02:30,119 - DEBUG - Epoch 174: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2015, L_fair=0.0070, L_prod_fair=0.0565
+2026-01-30 16:02:34,158 - DEBUG - Epoch 175: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2077, L_fair=0.0131, L_prod_fair=0.0577
+2026-01-30 16:02:34,414 - INFO - Epoch 175 | Loss=0.0070 | Val Recall@20=0.2720 | Val NDCG@20=0.2200 | Val Fairness_Gap_User=0.0540 | Val Fairness_Gap_Prod=0.0270
+2026-01-30 16:02:38,705 - DEBUG - Epoch 176: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2199, L_fair=0.0031, L_prod_fair=0.0567
+2026-01-30 16:02:43,742 - DEBUG - Epoch 177: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2194, L_fair=0.0185, L_prod_fair=0.0585
+2026-01-30 16:02:47,810 - DEBUG - Epoch 178: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2140, L_fair=0.0035, L_prod_fair=0.0573
+2026-01-30 16:02:51,838 - DEBUG - Epoch 179: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2214, L_fair=0.0097, L_prod_fair=0.0567
+2026-01-30 16:02:55,845 - DEBUG - Epoch 180: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2253, L_fair=0.0101, L_prod_fair=0.0583
+2026-01-30 16:02:56,078 - INFO - Epoch 180 | Loss=0.0050 | Val Recall@20=0.2730 | Val NDCG@20=0.2190 | Val Fairness_Gap_User=0.0600 | Val Fairness_Gap_Prod=0.0270
+2026-01-30 16:03:00,245 - DEBUG - Epoch 181: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2226, L_fair=0.0057, L_prod_fair=0.0580
+2026-01-30 16:03:04,260 - DEBUG - Epoch 182: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2034, L_fair=0.0098, L_prod_fair=0.0575
+2026-01-30 16:03:08,344 - DEBUG - Epoch 183: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2205, L_fair=0.0118, L_prod_fair=0.0587
+2026-01-30 16:03:12,327 - DEBUG - Epoch 184: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2232, L_fair=0.0063, L_prod_fair=0.0582
+2026-01-30 16:03:16,387 - DEBUG - Epoch 185: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2036, L_fair=0.0120, L_prod_fair=0.0590
+2026-01-30 16:03:16,620 - INFO - Epoch 185 | Loss=0.0060 | Val Recall@20=0.2730 | Val NDCG@20=0.2200 | Val Fairness_Gap_User=0.0590 | Val Fairness_Gap_Prod=0.0270
+2026-01-30 16:03:20,723 - DEBUG - Epoch 186: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.1970, L_fair=0.0047, L_prod_fair=0.0584
+2026-01-30 16:03:24,914 - DEBUG - Epoch 187: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2084, L_fair=0.0062, L_prod_fair=0.0583
+2026-01-30 16:03:28,965 - DEBUG - Epoch 188: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.1967, L_fair=0.0122, L_prod_fair=0.0599
+2026-01-30 16:03:33,055 - DEBUG - Epoch 189: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.1856, L_fair=0.0013, L_prod_fair=0.0594
+2026-01-30 16:03:37,084 - DEBUG - Epoch 190: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2224, L_fair=0.0189, L_prod_fair=0.0613
+2026-01-30 16:03:37,333 - INFO - Epoch 190 | Loss=0.0070 | Val Recall@20=0.2730 | Val NDCG@20=0.2180 | Val Fairness_Gap_User=0.0550 | Val Fairness_Gap_Prod=0.0280
+2026-01-30 16:03:41,419 - DEBUG - Epoch 191: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2197, L_fair=0.0080, L_prod_fair=0.0606
+2026-01-30 16:03:45,484 - DEBUG - Epoch 192: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2132, L_fair=0.0074, L_prod_fair=0.0594
+2026-01-30 16:03:49,496 - DEBUG - Epoch 193: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.1996, L_fair=0.0141, L_prod_fair=0.0617
+2026-01-30 16:03:53,541 - DEBUG - Epoch 194: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.1909, L_fair=0.0043, L_prod_fair=0.0604
+2026-01-30 16:03:57,758 - DEBUG - Epoch 195: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2004, L_fair=0.0120, L_prod_fair=0.0597
+2026-01-30 16:03:57,998 - INFO - Epoch 195 | Loss=0.0060 | Val Recall@20=0.2740 | Val NDCG@20=0.2190 | Val Fairness_Gap_User=0.0550 | Val Fairness_Gap_Prod=0.0260
+2026-01-30 16:04:02,171 - DEBUG - Epoch 196: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2051, L_fair=0.0068, L_prod_fair=0.0613
+2026-01-30 16:04:06,231 - DEBUG - Epoch 197: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2098, L_fair=0.0049, L_prod_fair=0.0605
+2026-01-30 16:04:10,272 - DEBUG - Epoch 198: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2264, L_fair=0.0136, L_prod_fair=0.0624
+2026-01-30 16:04:14,366 - DEBUG - Epoch 199: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2145, L_fair=0.0054, L_prod_fair=0.0617
+2026-01-30 16:04:18,403 - DEBUG - Epoch 200: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.1710, L_fair=0.0102, L_prod_fair=0.0607
+2026-01-30 16:04:18,644 - INFO - Epoch 200 | Loss=0.0060 | Val Recall@20=0.2720 | Val NDCG@20=0.2180 | Val Fairness_Gap_User=0.0590 | Val Fairness_Gap_Prod=0.0260
+2026-01-30 16:04:22,822 - DEBUG - Epoch 201: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2268, L_fair=0.0105, L_prod_fair=0.0626
+2026-01-30 16:04:26,884 - DEBUG - Epoch 202: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2166, L_fair=0.0077, L_prod_fair=0.0617
+2026-01-30 16:04:30,959 - DEBUG - Epoch 203: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2149, L_fair=0.0103, L_prod_fair=0.0629
+2026-01-30 16:04:35,056 - DEBUG - Epoch 204: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2055, L_fair=0.0065, L_prod_fair=0.0619
+2026-01-30 16:04:39,134 - DEBUG - Epoch 205: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2076, L_fair=0.0121, L_prod_fair=0.0634
+2026-01-30 16:04:39,405 - INFO - Epoch 205 | Loss=0.0070 | Val Recall@20=0.2720 | Val NDCG@20=0.2190 | Val Fairness_Gap_User=0.0620 | Val Fairness_Gap_Prod=0.0280
+2026-01-30 16:04:43,494 - DEBUG - Epoch 206: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2096, L_fair=0.0042, L_prod_fair=0.0624
+2026-01-30 16:04:47,520 - DEBUG - Epoch 207: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2011, L_fair=0.0150, L_prod_fair=0.0641
+2026-01-30 16:04:51,488 - DEBUG - Epoch 208: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2128, L_fair=0.0054, L_prod_fair=0.0632
+2026-01-30 16:04:55,516 - DEBUG - Epoch 209: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2176, L_fair=0.0080, L_prod_fair=0.0630
+2026-01-30 16:04:59,544 - DEBUG - Epoch 210: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.1961, L_fair=0.0112, L_prod_fair=0.0645
+2026-01-30 16:04:59,781 - INFO - Epoch 210 | Loss=0.0060 | Val Recall@20=0.2730 | Val NDCG@20=0.2190 | Val Fairness_Gap_User=0.0630 | Val Fairness_Gap_Prod=0.0280
+2026-01-30 16:05:03,949 - DEBUG - Epoch 211: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2160, L_fair=0.0052, L_prod_fair=0.0637
+2026-01-30 16:05:07,990 - DEBUG - Epoch 212: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.1875, L_fair=0.0112, L_prod_fair=0.0631
+2026-01-30 16:05:12,038 - DEBUG - Epoch 213: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.1985, L_fair=0.0078, L_prod_fair=0.0645
+2026-01-30 16:05:16,109 - DEBUG - Epoch 214: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2081, L_fair=0.0079, L_prod_fair=0.0632
+2026-01-30 16:05:20,151 - DEBUG - Epoch 215: MGDA user_alpha=0.667, MGDA prod_alpha=0.167, L_rec=0.2165, L_fair=0.0101, L_prod_fair=0.0649
+2026-01-30 16:05:20,372 - INFO - Epoch 215 | Loss=0.0060 | Val Recall@20=0.2720 | Val NDCG@20=0.2180 | Val Fairness_Gap_User=0.0660 | Val Fairness_Gap_Prod=0.0270
+2026-01-30 16:05:20,372 - INFO - Early stopping triggered
+2026-01-30 16:05:20,372 - INFO - Final Test Evaluation
+2026-01-30 16:05:20,613 - INFO - FINAL TEST RESULTS | Recall@20=0.2470 | NDCG@20=0.2680 | Val Fairness_Gap_User=0.0640 | Val Fairness_Gap_Prod=0.0270

@@ -173,47 +173,31 @@ def run_training(logger, config):
             if product_fairness:
                 model.train()
 
-                # # a) Proxy rec loss: use ONE batch from loader (cheap)
-                # users, pos_items, neg_items = next(iter(loader))
-                # users = torch.tensor(users, dtype=torch.long, device=device)
-                # pos_items = torch.tensor(pos_items, dtype=torch.long, device=device)
-                # neg_items = torch.tensor(neg_items, dtype=torch.long, device=device)
-
-                # pos_scores = model(users, pos_items)
-                # neg_scores = model(users, neg_items)
-
-                # L_rec = bpr_loss(
-                #     pos_scores,
-                #     neg_scores,
-                #     model.user_emb(users),
-                #     model.item_emb(pos_items),
-                #     model.item_emb(neg_items),
-                #     lambda_reg
-                # )
-
-                # b) Fairness loss on ALL items (or a subset)
                 all_users = torch.arange(n_users, device=device)
                 all_items = torch.arange(n_items, device=device)
 
-                exposure_values = product_fairness_module.compute_smooth_exposure(
-                    model=model,
-                    users=all_users,
-                    all_items=all_items,
-                    tau=product_fairness_tau,
-                    device=device
-                )
+                # ---- 1) Compute differentiable DCG-style exposure ---- 
+                exposure_values = product_fairness_module.compute_position_exposure( 
+                    model=model, 
+                    users=all_users, 
+                    all_items=all_items, 
+                    smooth_rank=smooth_rank, # <-- NEW: pass smooth_rank module 
+                    tau=product_fairness_tau, # <-- NEW: soft-rank temperature 
+                    device=device 
+                    )
 
+                # ---- 2) Compute normalized exposure per group (paper definition) ----
                 group_exposure = product_fairness_module.compute_group_exposure(
                     exposure_values,
                     item_groups_tensor
                 )
 
+                # ---- 3) Compute producer fairness loss (pairwise group differences) ----
                 L_prod_fair = product_fairness_module.producer_fairness_loss(group_exposure)
+
+                # ---- 4) Add to MGDA objective list ----
                 losses.append(L_prod_fair)
 
-                # alpha_prod, L_mgda_prod = mgda_optimizer.mgda_two_objectives(
-                #     L_rec, L_prod_fair, model, opt
-                # )
             alphas, L_mgda = mgda_optimizer.mgda_multi_objective(losses, model, opt)
             logger.debug(
                 f"Epoch {epoch}: MGDA user_alpha={alphas[0]:.3f}, "

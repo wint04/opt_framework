@@ -194,20 +194,33 @@ def evaluate_model(model, train_df, test_df, n_items, user_groups, item_groups,
 
     # ---- Producer Fairness Metric ----
     with torch.no_grad():
-        # exposure[item] = average softmax probability across users
         exposure = torch.zeros(n_items, device=device)
+
         for i, user in enumerate(users):
-            user_scores = scores[i]  # scores for all items
-            probs = torch.softmax(user_scores, dim=0)
-            exposure += probs
+            user_scores = scores[i]  # [n_items]
+
+            # ranks: highest score → rank 1
+            sorted_idx = torch.argsort(user_scores, descending=True)
+            ranks = torch.zeros_like(sorted_idx)
+            ranks[sorted_idx] = torch.arange(1, n_items + 1, device=device)
+
+            # DCG exposure
+            dcg = 1.0 / torch.log2(1.0 + ranks.float())
+            exposure += dcg
+
         exposure /= len(users)
 
-    # Convert exposure tensor → dict {item_id: exposure_value}
+    # Convert exposure tensor → dict
     item_exposures = {i: float(exposure[i].item()) for i in range(n_items)}
 
-    # item_groups is already a dict (item_id → group_id)
-    fairness_gap_prod = compute_producer_fairness_gap(item_exposures, item_groups)
+    # Compute normalized group exposure (paper definition)
+    group_scores = defaultdict(list)
+    for item, exp in item_exposures.items():
+        g = item_groups[item]
+        group_scores[g].append(exp)
 
+    group_means = {g: np.mean(vals) for g, vals in group_scores.items()}
+    fairness_gap_prod = max(group_means.values()) - min(group_means.values())
 
     return (
         round(float(np.mean(recalls)), 3),
